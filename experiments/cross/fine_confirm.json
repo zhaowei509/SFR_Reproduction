@@ -1,0 +1,784 @@
+{
+ "study": "fine_confirm",
+ "device": "cuda",
+ "seconds": 10000,
+ "until": 1797471800,
+ "per_case": 620,
+ "max_fail": 3,
+ "raw": true,
+ "aim": "Post-diagnostic independent validation on 6 fresh seeds, at the finest resolution already studied for each problem. Compare the main fixed trigger with tau scaled in proportion to dt squared. Matched initial basis, physical minimum interval, penalty and all other inputs. Primary: lower space-time errors. Report times, update counts and failures.",
+ "blocks": [
+  [
+   "FineB",
+   {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "steps": 20000
+   },
+   {
+    "omp": [
+     "omp",
+     {
+      "gap": 40,
+      "sigma": 0.06,
+      "r": 1,
+      "keep": 1,
+      "K": 500,
+      "backend": "relative9999",
+      "tau": 1e-21
+     }
+    ],
+    "scaled": [
+     "omp",
+     {
+      "gap": 40,
+      "sigma": 0.06,
+      "r": 1,
+      "keep": 1,
+      "K": 500,
+      "backend": "relative9999",
+      "tau": 2.5e-22
+     }
+    ]
+   }
+  ],
+  [
+   "FineA",
+   {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 500,
+    "steps": 4000
+   },
+   {
+    "omp": [
+     "omp",
+     {
+      "gap": 40,
+      "sigma": 0.12,
+      "r": 1,
+      "keep": 1,
+      "K": 500,
+      "backend": "relative9999",
+      "tau": 1e-20
+     }
+    ],
+    "scaled": [
+     "omp",
+     {
+      "gap": 40,
+      "sigma": 0.12,
+      "r": 1,
+      "keep": 1,
+      "K": 500,
+      "backend": "relative9999",
+      "tau": 6.25e-22
+     }
+    ]
+   }
+  ],
+  [
+   "FineT",
+   {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "steps": 16000
+   },
+   {
+    "omp": [
+     "omp",
+     {
+      "gap": 80,
+      "sigma": 0.08,
+      "r": 1,
+      "keep": 1,
+      "K": 500,
+      "backend": "relative9999",
+      "tau": 1e-20
+     }
+    ],
+    "scaled": [
+     "omp",
+     {
+      "gap": 80,
+      "sigma": 0.08,
+      "r": 1,
+      "keep": 1,
+      "K": 500,
+      "backend": "relative9999",
+      "tau": 2.5e-21
+     }
+    ]
+   }
+  ]
+ ],
+ "seeds": [
+  369296,
+  502116,
+  853628,
+  451852,
+  829129,
+  800268
+ ],
+ "source": {
+  "sdtm_omp.py": "b196fd86be58b1dd0ad4661650d9855db6a282129317a3e69935766d1bc9b3fc",
+  "sdtm_run.py": "374107ff1f99bf66a19b6333e75994fab6dde0c682b7e72674add615fd3b272b",
+  "sdtm_check.py": "414c23ac5891face947fe6c9c08a7d02d7cb6c6eef557206882fe50944080edd",
+  "select_cols.py": "822f2e27693ff95e07f932c11a8c2e9f9a6da58ca57244641feafd71a80e5773",
+  "features.py": "41a770281707f7f71b40474e2e6ea8eddf40aab93999ce00b4f633d8e14ceffd",
+  "reference.py": "2a1182664167b5276d1794ae3eef66a26a383c39007c89c70ef945e06f898ba9",
+  "residual_omp.py": "b9ffbc27cc9fce84b8ef9a9895f20bce1425e68646b3ec74284c492da557c9d8"
+ },
+ "cases": [
+  {
+   "id": "FineB_369296_omp",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "steps": 20000,
+    "seed": 369296,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "FineB_369296_scaled",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "steps": 20000,
+    "seed": 369296,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 2.5e-22
+   }
+  },
+  {
+   "id": "FineA_369296_scaled",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 500,
+    "steps": 4000,
+    "seed": 369296,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 6.25e-22
+   }
+  },
+  {
+   "id": "FineA_369296_omp",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 500,
+    "steps": 4000,
+    "seed": 369296,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "FineT_369296_omp",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "steps": 16000,
+    "seed": 369296,
+    "arm": "omp",
+    "gap": 80,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "FineT_369296_scaled",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "steps": 16000,
+    "seed": 369296,
+    "arm": "omp",
+    "gap": 80,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 2.5e-21
+   }
+  },
+  {
+   "id": "FineA_502116_omp",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 500,
+    "steps": 4000,
+    "seed": 502116,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "FineA_502116_scaled",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 500,
+    "steps": 4000,
+    "seed": 502116,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 6.25e-22
+   }
+  },
+  {
+   "id": "FineT_502116_scaled",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "steps": 16000,
+    "seed": 502116,
+    "arm": "omp",
+    "gap": 80,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 2.5e-21
+   }
+  },
+  {
+   "id": "FineT_502116_omp",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "steps": 16000,
+    "seed": 502116,
+    "arm": "omp",
+    "gap": 80,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "FineB_502116_scaled",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "steps": 20000,
+    "seed": 502116,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 2.5e-22
+   }
+  },
+  {
+   "id": "FineB_502116_omp",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "steps": 20000,
+    "seed": 502116,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "FineT_853628_omp",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "steps": 16000,
+    "seed": 853628,
+    "arm": "omp",
+    "gap": 80,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "FineT_853628_scaled",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "steps": 16000,
+    "seed": 853628,
+    "arm": "omp",
+    "gap": 80,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 2.5e-21
+   }
+  },
+  {
+   "id": "FineB_853628_omp",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "steps": 20000,
+    "seed": 853628,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "FineB_853628_scaled",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "steps": 20000,
+    "seed": 853628,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 2.5e-22
+   }
+  },
+  {
+   "id": "FineA_853628_scaled",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 500,
+    "steps": 4000,
+    "seed": 853628,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 6.25e-22
+   }
+  },
+  {
+   "id": "FineA_853628_omp",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 500,
+    "steps": 4000,
+    "seed": 853628,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "FineB_451852_scaled",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "steps": 20000,
+    "seed": 451852,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 2.5e-22
+   }
+  },
+  {
+   "id": "FineB_451852_omp",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "steps": 20000,
+    "seed": 451852,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "FineA_451852_omp",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 500,
+    "steps": 4000,
+    "seed": 451852,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "FineA_451852_scaled",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 500,
+    "steps": 4000,
+    "seed": 451852,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 6.25e-22
+   }
+  },
+  {
+   "id": "FineT_451852_scaled",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "steps": 16000,
+    "seed": 451852,
+    "arm": "omp",
+    "gap": 80,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 2.5e-21
+   }
+  },
+  {
+   "id": "FineT_451852_omp",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "steps": 16000,
+    "seed": 451852,
+    "arm": "omp",
+    "gap": 80,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "FineA_829129_scaled",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 500,
+    "steps": 4000,
+    "seed": 829129,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 6.25e-22
+   }
+  },
+  {
+   "id": "FineA_829129_omp",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 500,
+    "steps": 4000,
+    "seed": 829129,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "FineT_829129_omp",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "steps": 16000,
+    "seed": 829129,
+    "arm": "omp",
+    "gap": 80,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "FineT_829129_scaled",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "steps": 16000,
+    "seed": 829129,
+    "arm": "omp",
+    "gap": 80,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 2.5e-21
+   }
+  },
+  {
+   "id": "FineB_829129_omp",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "steps": 20000,
+    "seed": 829129,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "FineB_829129_scaled",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "steps": 20000,
+    "seed": 829129,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 2.5e-22
+   }
+  },
+  {
+   "id": "FineT_800268_scaled",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "steps": 16000,
+    "seed": 800268,
+    "arm": "omp",
+    "gap": 80,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 2.5e-21
+   }
+  },
+  {
+   "id": "FineT_800268_omp",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "steps": 16000,
+    "seed": 800268,
+    "arm": "omp",
+    "gap": 80,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "FineB_800268_scaled",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "steps": 20000,
+    "seed": 800268,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 2.5e-22
+   }
+  },
+  {
+   "id": "FineB_800268_omp",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "steps": 20000,
+    "seed": 800268,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "FineA_800268_omp",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 500,
+    "steps": 4000,
+    "seed": 800268,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "FineA_800268_scaled",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 500,
+    "steps": 4000,
+    "seed": 800268,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 6.25e-22
+   }
+  }
+ ]
+}

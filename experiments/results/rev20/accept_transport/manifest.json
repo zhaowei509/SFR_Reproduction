@@ -1,0 +1,165 @@
+{
+ "source": {
+  "cross/sdtm_run.py": "374107ff1f99bf66a19b6333e75994fab6dde0c682b7e72674add615fd3b272b",
+  "cross/sdtm_omp.py": "b196fd86be58b1dd0ad4661650d9855db6a282129317a3e69935766d1bc9b3fc",
+  "cross/residual_omp.py": "b9ffbc27cc9fce84b8ef9a9895f20bce1425e68646b3ec74284c492da557c9d8",
+  "cross/reference.py": "2a1182664167b5276d1794ae3eef66a26a383c39007c89c70ef945e06f898ba9",
+  "cross/extra_run.py": "96653c10f932efa8b85f6f956432ce98e8a7ae7b48adff5207eaefbf96cda0c3",
+  "cross/extra_truth.py": "e9c3eccb935bc7637885ba62a75ce2a03f0e6f982a7453cf136a32bbbe82e62d",
+  "cross/rev20/accept20.py": "28a02edbb7da2886867c1bf42b9d644364e38594e91ffb9de70f1099db468d04",
+  "cross/rev20/study.py": "2d8ba46b06b6377bfe55e110ebe5cbba30edea048415864910e713047eeaaeb3"
+ },
+ "plan": [
+  {
+   "id": "transport_910081_sfr",
+   "seed": 910081,
+   "problem": "transport",
+   "rule": "sfr"
+  },
+  {
+   "id": "transport_910081_gate",
+   "seed": 910081,
+   "problem": "transport",
+   "rule": "gate"
+  },
+  {
+   "id": "transport_910099_gate",
+   "seed": 910099,
+   "problem": "transport",
+   "rule": "gate"
+  },
+  {
+   "id": "transport_910099_sfr",
+   "seed": 910099,
+   "problem": "transport",
+   "rule": "sfr"
+  },
+  {
+   "id": "transport_910109_sfr",
+   "seed": 910109,
+   "problem": "transport",
+   "rule": "sfr"
+  },
+  {
+   "id": "transport_910109_gate",
+   "seed": 910109,
+   "problem": "transport",
+   "rule": "gate"
+  },
+  {
+   "id": "transport_910121_gate",
+   "seed": 910121,
+   "problem": "transport",
+   "rule": "gate"
+  },
+  {
+   "id": "transport_910121_sfr",
+   "seed": 910121,
+   "problem": "transport",
+   "rule": "sfr"
+  },
+  {
+   "id": "transport_910141_sfr",
+   "seed": 910141,
+   "problem": "transport",
+   "rule": "sfr"
+  },
+  {
+   "id": "transport_910141_gate",
+   "seed": 910141,
+   "problem": "transport",
+   "rule": "gate"
+  }
+ ],
+ "tests": {
+  "smoke": "RK4/BDF4-2 targets, values, loss, test fields and derivatives identical for accept-all versus native and reject-all versus Fixed",
+  "solver": "18afadce4cd44f09bd7777063f7a0676905ca09dab24a5fcb93c4ca6ea2b7905",
+  "solution": "245a5531a10e7279be760b06fcd43825ee4cec16d5d2a38374e2f80c3d027444",
+  "derivative": "1e34937ac7dec390270b031082eb0ad4d3b91904f2841dd30abf0b325ccf760c"
+ },
+ "started": 1797701993.84641,
+ "status": "complete",
+ "runs": [
+  {
+   "status": "completed",
+   "est": 2.8900410383749574e-07,
+   "seconds": 24.71100959996693,
+   "updates": 54,
+   "id": "transport_910081_sfr",
+   "sha": "4d4cb46affc6c4a759d16301b9f8c16fd0e3eb92c2ccdf3cb2df642dac420cdb"
+  },
+  {
+   "status": "completed",
+   "est": 5.398123170215498e-07,
+   "seconds": 26.283058000029996,
+   "updates": 60,
+   "id": "transport_910081_gate",
+   "sha": "b2665925f46cc9c28852f73ef0a0993376fb45d0bfa0807f2532b780c30b1265"
+  },
+  {
+   "status": "completed",
+   "est": 4.960997545021794e-06,
+   "seconds": 26.509256099932827,
+   "updates": 66,
+   "id": "transport_910099_gate",
+   "sha": "d1da303b64035e24309e846635a8936f11f5806469113243d320c2af0e2cd7fb"
+  },
+  {
+   "status": "completed",
+   "est": 2.850738393079924e-07,
+   "seconds": 24.903628299944103,
+   "updates": 52,
+   "id": "transport_910099_sfr",
+   "sha": "314f168768ad9755d6e8edc6f7993d8dd0b8d1f0f02baaa064fd381068b974fe"
+  },
+  {
+   "status": "completed",
+   "est": 2.981113435443167e-07,
+   "seconds": 25.68945329997223,
+   "updates": 54,
+   "id": "transport_910109_sfr",
+   "sha": "5db11151034ced84281fe4c92bc5a006270cfbb5c93b213d18e71e700bd6dc8a"
+  },
+  {
+   "status": "completed",
+   "est": 5.728595445524122e-07,
+   "seconds": 26.66756470000837,
+   "updates": 61,
+   "id": "transport_910109_gate",
+   "sha": "dd6d783637ea1e938b30e8e7481ee40d41ce9dd36eb9469b9bdb7692f32139f1"
+  },
+  {
+   "status": "completed",
+   "est": 4.5521971695916613e-07,
+   "seconds": 26.769768199999817,
+   "updates": 61,
+   "id": "transport_910121_gate",
+   "sha": "0832e982cf4dff3b9efdf950ad46875372ed6de698a232cf47deb003e901545a"
+  },
+  {
+   "status": "completed",
+   "est": 2.6921060403773456e-07,
+   "seconds": 25.268704199930653,
+   "updates": 51,
+   "id": "transport_910121_sfr",
+   "sha": "cd786e24aa4a7e61915d73866ce78fe6e85fc687a53963928e25f0aae04f21bc"
+  },
+  {
+   "status": "completed",
+   "est": 3.2581561502394543e-07,
+   "seconds": 27.028113199979998,
+   "updates": 67,
+   "id": "transport_910141_sfr",
+   "sha": "9c25f9b70436efe29cdaeef3455016f050ae32a2104b0b83304934a5ae2f857e"
+  },
+  {
+   "status": "completed",
+   "est": 3.7005740652992317e-07,
+   "seconds": 27.124623500043526,
+   "updates": 72,
+   "id": "transport_910141_gate",
+   "sha": "fba15dc8756b0d746897ac0c11942e4651651f52d126fd3c5f0f5258cd2532b8"
+  }
+ ],
+ "finished": 1797702256.744085
+}

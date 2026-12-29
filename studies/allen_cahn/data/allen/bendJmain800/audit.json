@@ -1,0 +1,246 @@
+{
+ "checked": 30,
+ "runs": {
+  "Fixed_998801": {
+   "relative_delta": 2.220446049250313e-16,
+   "model_gaps": [
+    2.3592239273284576e-15,
+    1.0658141036401503e-14
+   ],
+   "raw": "04628e7ed55a465a8561de3bf9b98b102d652db2d94c0a90a8a31ea15af8e13a"
+  },
+  "SFR_998801": {
+   "relative_delta": 2.220446049250313e-16,
+   "model_gaps": [
+    5.126565838509123e-12,
+    3.7873038039037965e-12
+   ],
+   "raw": "eef21da38c58f8f097158dd8bc46b9698d9ef1fc985a73b3a847df6aa4d27723"
+  },
+  "RMSNorm_998801": {
+   "relative_delta": 0.0,
+   "model_gaps": [
+    5.126565838509123e-12,
+    8.459899447643693e-13
+   ],
+   "raw": "f88b7c2bb459eba362fe1d8f46a478256275eaafcbf0aeb4cd45678bacfdddd7"
+  },
+  "RMSNorm_998802": {
+   "relative_delta": 3.3306690738754696e-16,
+   "model_gaps": [
+    3.820943561549939e-12,
+    2.0907719999740948e-12
+   ],
+   "raw": "d42e65481a2b76d06fda53107caf1430f6da222b0413e8343e9e45bbf2aef653"
+  },
+  "SFR_998802": {
+   "relative_delta": 2.220446049250313e-16,
+   "model_gaps": [
+    3.820943561549939e-12,
+    9.516831767086842e-13
+   ],
+   "raw": "c9a70bc2edc435c502432645f9fe64b413596466fb8fb8a9b7f9fa43593f1482"
+  },
+  "Fixed_998802": {
+   "relative_delta": 2.220446049250313e-16,
+   "model_gaps": [
+    1.4432899320127035e-15,
+    2.5646151868841116e-14
+   ],
+   "raw": "a4c0ada69f84d68bd069b10c60ad666dc2a5dcd5fdcf20ca1824986f996d75f8"
+  },
+  "SFR_998803": {
+   "relative_delta": 2.220446049250313e-16,
+   "model_gaps": [
+    3.226752198770555e-12,
+    1.007416372544867e-12
+   ],
+   "raw": "24f304486a10d543899f7dafe9799f0be19633ec158fd921e906dc87eed7a13a"
+  },
+  "RMSNorm_998803": {
+   "relative_delta": 4.440892098500626e-16,
+   "model_gaps": [
+    3.226752198770555e-12,
+    1.4557244298885053e-12
+   ],
+   "raw": "be3fa532f73c0e8c3acdcc454a8b98e9829107021018fa2b69283db4da750cd9"
+  },
+  "Fixed_998803": {
+   "relative_delta": 2.220446049250313e-16,
+   "model_gaps": [
+    1.8596235662471372e-15,
+    1.176836406102666e-14
+   ],
+   "raw": "d85b4e3c1f298ceb30218cd303ddef87748d053d34a3ca0510b6daf85b463f01"
+  },
+  "SFR_998804": {
+   "relative_delta": 2.220446049250313e-16,
+   "model_gaps": [
+    3.0517810500896303e-12,
+    1.7614798508702734e-12
+   ],
+   "raw": "8bab88605b08d9e568005665f214ddf15fb6d09e3027a523a1e730eef7aa184b"
+  },
+  "Fixed_998804": {
+   "relative_delta": 0.0,
+   "model_gaps": [
+    1.2212453270876722e-15,
+    8.881784197001252e-15
+   ],
+   "raw": "1de2a365dde67341a4a71bb1ad7828d326a1e570ace714a73c4787e01c62dbb6"
+  },
+  "RMSNorm_998804": {
+   "relative_delta": 5.551115123125783e-16,
+   "model_gaps": [
+    3.0517810500896303e-12,
+    2.9172220195050613e-12
+   ],
+   "raw": "7e515ce04c527c2d64795d5add059db386babb687284951b71a045c9c3fcac8d"
+  },
+  "RMSNorm_998805": {
+   "relative_delta": 0.0,
+   "model_gaps": [
+    3.737454790098127e-12,
+    2.348343741687131e-12
+   ],
+   "raw": "ad95b68e0ea20974ded7b44603162abf3cd2a6f600a1dffbe72006fd4877f4c4"
+  },
+  "Fixed_998805": {
+   "relative_delta": 2.220446049250313e-16,
+   "model_gaps": [
+    2.4147350785597155e-15,
+    1.3433698597964394e-14
+   ],
+   "raw": "525c59ea89c6813d1e9ada3682658d758fd10b521fd0c21bbbf20b536bfebd89"
+  },
+  "SFR_998805": {
+   "relative_delta": 6.661338147750939e-16,
+   "model_gaps": [
+    3.737454790098127e-12,
+    3.2933655802480644e-12
+   ],
+   "raw": "7b943d4553ada22ed2cb8bfbaccb3c547e662aebeee03d62f63b20b5333d5e41"
+  },
+  "SFR_998806": {
+   "relative_delta": 2.220446049250313e-16,
+   "model_gaps": [
+    5.7767124417296145e-12,
+    3.800959547106686e-12
+   ],
+   "raw": "bd489f33cf0480700bd661939e5e9df28aa1e0a3b0fd7a7464e5fcb52193e951"
+  },
+  "Fixed_998806": {
+   "relative_delta": 0.0,
+   "model_gaps": [
+    2.6367796834847468e-15,
+    1.3988810110276972e-14
+   ],
+   "raw": "472380ad7e4bf0645ad4407be850cc6219a8ab26a3f1be7c8af4f7626fece7c6"
+  },
+  "RMSNorm_998806": {
+   "relative_delta": 4.440892098500626e-16,
+   "model_gaps": [
+    5.7767124417296145e-12,
+    1.6684431614066852e-12
+   ],
+   "raw": "7c7413fb8bb790ce30d2bcd17fe18a97653cd954c7f84e139db118328b3df674"
+  },
+  "RMSNorm_998807": {
+   "relative_delta": 2.220446049250313e-16,
+   "model_gaps": [
+    6.803446694902959e-12,
+    1.9234613901630837e-12
+   ],
+   "raw": "12a519a42ec6fbc97815353dfa2d2d04411a87806958ee80dffad9a24708674b"
+  },
+  "Fixed_998807": {
+   "relative_delta": 0.0,
+   "model_gaps": [
+    2.0643209364124004e-15,
+    1.3100631690576847e-14
+   ],
+   "raw": "9f4470b9b30d94f34211b80ef8769c3f053e363d3195a048d36483c0edbfc244"
+  },
+  "SFR_998807": {
+   "relative_delta": 2.220446049250313e-16,
+   "model_gaps": [
+    6.803446694902959e-12,
+    4.026556865710518e-12
+   ],
+   "raw": "b1b94564d4e41697972cd1d83f70511069569f860ae0cff2d68fa9860699668b"
+  },
+  "Fixed_998808": {
+   "relative_delta": 2.220446049250313e-16,
+   "model_gaps": [
+    2.4424906541753444e-15,
+    1.6431300764452317e-14
+   ],
+   "raw": "4cb1474bd1251d2d57b4369b2afbd0023fb06cf5bdd21a4dddfcbd0526b67753"
+  },
+  "RMSNorm_998808": {
+   "relative_delta": 2.220446049250313e-16,
+   "model_gaps": [
+    2.62367905179417e-12,
+    4.104272477434279e-12
+   ],
+   "raw": "f8011acdbecc8f7a6b71f67141f24fae906ed7114e59d82b506ccffd3cd48a12"
+  },
+  "SFR_998808": {
+   "relative_delta": 6.661338147750939e-16,
+   "model_gaps": [
+    2.62367905179417e-12,
+    2.62412314100402e-12
+   ],
+   "raw": "e82064aa16ea84da21e4dc7ae8842ead521a9ea897114821a40c9a84bf9d72c5"
+  },
+  "Fixed_998809": {
+   "relative_delta": 0.0,
+   "model_gaps": [
+    2.040034807748725e-15,
+    1.3433698597964394e-14
+   ],
+   "raw": "a17baaba252900036bd08c3ae38d074d3527f61002c52b1f732025b1c5b99f91"
+  },
+  "SFR_998809": {
+   "relative_delta": 2.220446049250313e-16,
+   "model_gaps": [
+    2.3744339827658223e-12,
+    1.219246925643347e-12
+   ],
+   "raw": "fb23e21642fb8d394cd698992caabc8a156ab0d2c7ad773e76d19a9eedd547f2"
+  },
+  "RMSNorm_998809": {
+   "relative_delta": 4.440892098500626e-16,
+   "model_gaps": [
+    2.3744339827658223e-12,
+    2.013500477460184e-12
+   ],
+   "raw": "2f7e1dd7a1da24fa6de79733dfc6e66267268c68c9ea87935379a3fe3fafd717"
+  },
+  "RMSNorm_998810": {
+   "relative_delta": 0.0,
+   "model_gaps": [
+    2.7746693831431912e-12,
+    2.2781776465308212e-12
+   ],
+   "raw": "90dc7cdb878a952bb3ff72a5def86a0035e5f9c4014fe396ada4c4983d82d435"
+  },
+  "SFR_998810": {
+   "relative_delta": 3.3306690738754696e-16,
+   "model_gaps": [
+    2.7746693831431912e-12,
+    2.4795721031978246e-12
+   ],
+   "raw": "976a7da90fd3d12926a344f84c78cd3642f07323cbcf189e3b6aae65abb7c28a"
+  },
+  "Fixed_998810": {
+   "relative_delta": 2.220446049250313e-16,
+   "model_gaps": [
+    1.2212453270876722e-15,
+    9.103828801926284e-15
+   ],
+   "raw": "aae21a3c654c6e9e53cd75236b3c79ef7f726b193f5c50c8d3f98ef4096496e1"
+  }
+ },
+ "sha": "a1a463dd907b87d55607b77766580f806352941eb33d2e63ac40e3ba8eddac44"
+}

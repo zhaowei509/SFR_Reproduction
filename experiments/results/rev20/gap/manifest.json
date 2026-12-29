@@ -1,0 +1,251 @@
+{
+ "source": {
+  "cross/rev20/advqr20.py": "9c7f135e398223931cfb01194ccb5f0bccc23db013d6d9f09b76dc27a0320722",
+  "cross/sdtm_run.py": "374107ff1f99bf66a19b6333e75994fab6dde0c682b7e72674add615fd3b272b",
+  "cross/sdtm_omp.py": "b196fd86be58b1dd0ad4661650d9855db6a282129317a3e69935766d1bc9b3fc",
+  "cross/residual_omp.py": "b9ffbc27cc9fce84b8ef9a9895f20bce1425e68646b3ec74284c492da557c9d8",
+  "cross/rev20/modes20.py": "cdc7df4ae1afb0f45b2bcfc0566d8339f1c3aab2cb6b3105db7f8a12939699eb",
+  "cross/rev20/gap20.py": "1556ec0cde39ba3dcf363d8f85e505dc10f3a4ae6f90edf4f02f2dadcbaed7b3",
+  "cross/rev20/study.py": "2d8ba46b06b6377bfe55e110ebe5cbba30edea048415864910e713047eeaaeb3"
+ },
+ "plan": [
+  {
+   "id": "g823001_m10",
+   "arm": "base",
+   "seed": 823001,
+   "steps": 8000,
+   "width": 500,
+   "n": 4097,
+   "tau": 1e-20,
+   "gap": 10
+  },
+  {
+   "id": "g823001_m1",
+   "arm": "base",
+   "seed": 823001,
+   "steps": 8000,
+   "width": 500,
+   "n": 4097,
+   "tau": 1e-20,
+   "gap": 1
+  },
+  {
+   "id": "g823013_m1",
+   "arm": "base",
+   "seed": 823013,
+   "steps": 8000,
+   "width": 500,
+   "n": 4097,
+   "tau": 1e-20,
+   "gap": 1
+  },
+  {
+   "id": "g823013_m10",
+   "arm": "base",
+   "seed": 823013,
+   "steps": 8000,
+   "width": 500,
+   "n": 4097,
+   "tau": 1e-20,
+   "gap": 10
+  },
+  {
+   "id": "g823027_m10",
+   "arm": "base",
+   "seed": 823027,
+   "steps": 8000,
+   "width": 500,
+   "n": 4097,
+   "tau": 1e-20,
+   "gap": 10
+  },
+  {
+   "id": "g823027_m1",
+   "arm": "base",
+   "seed": 823027,
+   "steps": 8000,
+   "width": 500,
+   "n": 4097,
+   "tau": 1e-20,
+   "gap": 1
+  },
+  {
+   "id": "g823033_m1",
+   "arm": "base",
+   "seed": 823033,
+   "steps": 8000,
+   "width": 500,
+   "n": 4097,
+   "tau": 1e-20,
+   "gap": 1
+  },
+  {
+   "id": "g823033_m10",
+   "arm": "base",
+   "seed": 823033,
+   "steps": 8000,
+   "width": 500,
+   "n": 4097,
+   "tau": 1e-20,
+   "gap": 10
+  },
+  {
+   "id": "g823051_m10",
+   "arm": "base",
+   "seed": 823051,
+   "steps": 8000,
+   "width": 500,
+   "n": 4097,
+   "tau": 1e-20,
+   "gap": 10
+  },
+  {
+   "id": "g823051_m1",
+   "arm": "base",
+   "seed": 823051,
+   "steps": 8000,
+   "width": 500,
+   "n": 4097,
+   "tau": 1e-20,
+   "gap": 1
+  }
+ ],
+ "tests": {
+  "solver": "18afadce4cd44f09bd7777063f7a0676905ca09dab24a5fcb93c4ca6ea2b7905",
+  "device": "NVIDIA GeForce RTX 4060 Ti",
+  "grad": 1.0668062658490837e-10,
+  "bdf": 8.881784197001252e-16,
+  "modal": [
+   1.032069770104371e-10,
+   4.146113252239339e-11,
+   4.570967953335666e-11,
+   1.830251021083691e-10,
+   1.6726143297347818e-10,
+   1.6538559457613146e-10,
+   1.3471578315964472e-10
+  ],
+  "response": {
+   "1000": {
+    "maximum": 7.143988518623505,
+    "n": 8,
+    "j": 3,
+    "k": 0
+   },
+   "2000": {
+    "maximum": 7.143988518623505,
+    "n": 8,
+    "j": 3,
+    "k": 0
+   },
+   "4000": {
+    "maximum": 7.143988518623505,
+    "n": 8,
+    "j": 3,
+    "k": 0
+   },
+   "8000": {
+    "maximum": 7.143988518623505,
+    "n": 8,
+    "j": 3,
+    "k": 0
+   }
+  },
+  "rcond": 0.0,
+  "source": "e9040263f8b5d405bcad92c7f55a862a1dd613ad8ecfebac66b8857afb55774f"
+ },
+ "started": 1797697921.018038,
+ "status": "complete",
+ "runs": [
+  {
+   "status": "completed",
+   "est": 1.7381369912238864e-06,
+   "seconds": 24.90420550003182,
+   "updates": 8,
+   "full": 0,
+   "id": "g823001_m10",
+   "sha": "ba3abc43ee0c5be63293a80f18c6100c19b9b6b881752f5411471df8ad376365"
+  },
+  {
+   "status": "completed",
+   "est": 1.2759230071431412e-06,
+   "seconds": 25.147233600029722,
+   "updates": 11,
+   "full": 0,
+   "id": "g823001_m1",
+   "sha": "2cbb11500dbaa9f8f513325d6b308609e9c7957539be696fcccf409221392a9c"
+  },
+  {
+   "status": "completed",
+   "est": 7.375859898001168e-07,
+   "seconds": 25.45643109991215,
+   "updates": 9,
+   "full": 0,
+   "id": "g823013_m1",
+   "sha": "277bfcf278c5ca0101a1cb54bd4f9a569f184c67f7c1cff09eef417b9e90e76b"
+  },
+  {
+   "status": "completed",
+   "est": 1.1190552083287993e-06,
+   "seconds": 24.437268499983475,
+   "updates": 6,
+   "full": 0,
+   "id": "g823013_m10",
+   "sha": "cc55e058ffc77b126bbaeef765eb144e544853e54d6cf8af90c7a9a55022eeeb"
+  },
+  {
+   "status": "completed",
+   "est": 1.8400449908242578e-06,
+   "seconds": 24.722190900007263,
+   "updates": 7,
+   "full": 0,
+   "id": "g823027_m10",
+   "sha": "67da9ec3985bea383611fe0e9897d5a96c550e5d7f8c0150da33abef96b6cb5b"
+  },
+  {
+   "status": "completed",
+   "est": 1.547134759088663e-06,
+   "seconds": 25.26424729998689,
+   "updates": 9,
+   "full": 0,
+   "id": "g823027_m1",
+   "sha": "56c780f61d1acda27698f04dbdfdad79f760c32bfa989317e95b45178692e498"
+  },
+  {
+   "status": "completed",
+   "est": 1.1618680764278542e-06,
+   "seconds": 25.388535500038415,
+   "updates": 10,
+   "full": 0,
+   "id": "g823033_m1",
+   "sha": "dc9ca30c9a53228499954372de7e31e551a38e9bfb2707d74ebd3a8e316fee87"
+  },
+  {
+   "status": "completed",
+   "est": 1.4722563207633446e-06,
+   "seconds": 25.08700089994818,
+   "updates": 6,
+   "full": 0,
+   "id": "g823033_m10",
+   "sha": "cf2db0f03c0c4318b3191883b1f8abdede4b3738cd1348fdc8ba57799c23b837"
+  },
+  {
+   "status": "completed",
+   "est": 1.692147499775452e-06,
+   "seconds": 26.156470299931243,
+   "updates": 7,
+   "full": 0,
+   "id": "g823051_m10",
+   "sha": "9e2329de76f9ca15dddfe6485972249da3063b26f5120068363a0e66c078c836"
+  },
+  {
+   "status": "completed",
+   "est": 1.231448493682945e-06,
+   "seconds": 25.76185400004033,
+   "updates": 10,
+   "full": 0,
+   "id": "g823051_m1",
+   "sha": "bb4bae58644a3233fc906c7e513eed68de59e5a918f3f225f73bc1796c1d6fe4"
+  }
+ ],
+ "finished": 1797698184.3861194
+}

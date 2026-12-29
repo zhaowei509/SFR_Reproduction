@@ -1,0 +1,139 @@
+{
+ "source": {
+  "cross/sdtm_run.py": "374107ff1f99bf66a19b6333e75994fab6dde0c682b7e72674add615fd3b272b",
+  "cross/sdtm_omp.py": "b196fd86be58b1dd0ad4661650d9855db6a282129317a3e69935766d1bc9b3fc",
+  "cross/residual_omp.py": "b9ffbc27cc9fce84b8ef9a9895f20bce1425e68646b3ec74284c492da557c9d8",
+  "cross/extra_run.py": "96653c10f932efa8b85f6f956432ce98e8a7ae7b48adff5207eaefbf96cda0c3",
+  "cross/jcp21/retain.py": "0ef68d3b8b46faeb435083e24e3747caddd36b32581849a6edb736c09fc70c7b",
+  "cross/jcp21/copy_audit.py": "62cf7d81d712f62ac9bed4cbfc337fe8480ab6f1f0ac94c3e06a186a5337ea3d",
+  "cross/jcp21/study.py": "2d8ba46b06b6377bfe55e110ebe5cbba30edea048415864910e713047eeaaeb3"
+ },
+ "plan": [
+  {
+   "id": "audit_Bt500_987745_omp",
+   "source_id": "Bt500_987745_omp",
+   "batch": "main500"
+  },
+  {
+   "id": "audit_Bt500_902468_omp",
+   "source_id": "Bt500_902468_omp",
+   "batch": "main500"
+  },
+  {
+   "id": "audit_Bt500_142378_omp",
+   "source_id": "Bt500_142378_omp",
+   "batch": "main500"
+  },
+  {
+   "id": "audit_At500_987745_omp",
+   "source_id": "At500_987745_omp",
+   "batch": "main500"
+  },
+  {
+   "id": "audit_At500_902468_omp",
+   "source_id": "At500_902468_omp",
+   "batch": "main500"
+  },
+  {
+   "id": "audit_At500_142378_omp",
+   "source_id": "At500_142378_omp",
+   "batch": "main500"
+  },
+  {
+   "id": "audit_Tt500_987745_omp",
+   "source_id": "Tt500_987745_omp",
+   "batch": "main500"
+  },
+  {
+   "id": "audit_Tt500_902468_omp",
+   "source_id": "Tt500_902468_omp",
+   "batch": "main500"
+  },
+  {
+   "id": "audit_Tt500_142378_omp",
+   "source_id": "Tt500_142378_omp",
+   "batch": "main500"
+  }
+ ],
+ "tests": {
+  "solver": "18afadce4cd44f09bd7777063f7a0676905ca09dab24a5fcb93c4ca6ea2b7905",
+  "device": "NVIDIA GeForce RTX 4060 Ti"
+ },
+ "started": 1797746676.9955604,
+ "status": "complete",
+ "runs": [
+  {
+   "status": "completed",
+   "est": 3.3751342502867846e-09,
+   "seconds": 72.9541211000178,
+   "updates": 74,
+   "id": "audit_Bt500_987745_omp",
+   "sha": "1d9029b100ad36d912e680b607e297a21f4ca57a2ecc4b460174fc76a9388574"
+  },
+  {
+   "status": "completed",
+   "est": 3.2066510330102626e-09,
+   "seconds": 60.00770930002909,
+   "updates": 54,
+   "id": "audit_Bt500_902468_omp",
+   "sha": "b07a0c968659425746ce897bf06f9cfae1b619c15687ed95495b02217f20b885"
+  },
+  {
+   "status": "completed",
+   "est": 3.5011192807661344e-09,
+   "seconds": 71.2830487000756,
+   "updates": 73,
+   "id": "audit_Bt500_142378_omp",
+   "sha": "ef5f4e73162ff75b578babc60490944760c8e894b7243009c278cbd5b6d29a1f"
+  },
+  {
+   "status": "completed",
+   "est": 1.6625690650168177e-08,
+   "seconds": 18.90381739998702,
+   "updates": 26,
+   "id": "audit_At500_987745_omp",
+   "sha": "50f27457602c68ad1107f1f5e18f554ce26a2ac8216cb6ca5c5a571f7fb53c94"
+  },
+  {
+   "status": "completed",
+   "est": 1.6150648584290908e-08,
+   "seconds": 20.452819900005125,
+   "updates": 29,
+   "id": "audit_At500_902468_omp",
+   "sha": "5b1243327e74bdc2cc1eb3f3fd24ced35357353b0a4a268369878895c0821090"
+  },
+  {
+   "status": "completed",
+   "est": 1.7573643223568074e-08,
+   "seconds": 17.40512679994572,
+   "updates": 24,
+   "id": "audit_At500_142378_omp",
+   "sha": "a5e7a9e05f920fc17d59d0af54e547d13ed43b2a9c997c1cf801687d4e63865e"
+  },
+  {
+   "status": "completed",
+   "est": 2.6667515547256927e-07,
+   "seconds": 51.50114649999887,
+   "updates": 50,
+   "id": "audit_Tt500_987745_omp",
+   "sha": "cbfda811832cfff8d6dd62049400ac4e31bb26a9122d9345976f06995f90c678"
+  },
+  {
+   "status": "completed",
+   "est": 2.986576768681819e-07,
+   "seconds": 60.02963180001825,
+   "updates": 62,
+   "id": "audit_Tt500_902468_omp",
+   "sha": "36f06980530287c0b2baebd7465ec236e27aa7fd7f3eeee55e67e00125a12739"
+  },
+  {
+   "status": "completed",
+   "est": 2.890370593600449e-07,
+   "seconds": 57.81662789999973,
+   "updates": 58,
+   "id": "audit_Tt500_142378_omp",
+   "sha": "db3bd3deef1bdacbc5768b5ea7d8eb2a2424d02511ffa84a397b39b6b85a5944"
+  }
+ ],
+ "finished": 1797747108.7802732
+}

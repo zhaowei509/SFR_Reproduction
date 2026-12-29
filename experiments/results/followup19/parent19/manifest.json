@@ -1,0 +1,23 @@
+{
+ "source": "376a9b79f920c20ed84382d240cc17f27857edf1e01d4f26bb54d0d1bd405468",
+ "plan": "312ef6e90525a1069df2e6a070cee25977ab8f2b0b4a184a39ce16360ecf4544",
+ "expected": "b729808d26199c14ca053b31855a2162565365ee6aa0c3d006afcbbd4b9e6eb3",
+ "device": "cuda",
+ "solver": "18afadce4cd44f09bd7777063f7a0676905ca09dab24a5fcb93c4ca6ea2b7905",
+ "case_ids": [
+  "Bt500_987745_omp",
+  "At500_987745_omp",
+  "Tt500_987745_omp",
+  "At500_902468_omp",
+  "Tt500_902468_omp",
+  "Bt500_902468_omp",
+  "Tt500_142378_omp",
+  "Bt500_142378_omp",
+  "At500_142378_omp"
+ ],
+ "draws": 64,
+ "smoke": false,
+ "torch": "2.4.1+cu121",
+ "numpy": "2.1.2",
+ "start": 1797653475.9108527
+}

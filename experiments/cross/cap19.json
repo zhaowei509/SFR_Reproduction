@@ -1,0 +1,451 @@
+{
+ "study": "cap19",
+ "device": "cuda",
+ "seconds": 4800,
+ "until": 1797779851,
+ "per_case": 300,
+ "max_fail": 3,
+ "raw": true,
+ "aim": "All pre-specified, no selection. FFT-R at main500 cap, 2x and 4x with the same initial dictionary and spectral threshold. Pair with unchanged SFR on four new seeds. Report every arm, error, resets, wall time and any failures. No simultaneous timing jobs.",
+ "seeds": [
+  621913,
+  621929,
+  621931,
+  621937
+ ],
+ "source": {
+  "sdtm_omp.py": "b196fd86be58b1dd0ad4661650d9855db6a282129317a3e69935766d1bc9b3fc",
+  "sdtm_run.py": "374107ff1f99bf66a19b6333e75994fab6dde0c682b7e72674add615fd3b272b",
+  "sdtm_check.py": "414c23ac5891face947fe6c9c08a7d02d7cb6c6eef557206882fe50944080edd",
+  "select_cols.py": "822f2e27693ff95e07f932c11a8c2e9f9a6da58ca57244641feafd71a80e5773",
+  "features.py": "41a770281707f7f71b40474e2e6ea8eddf40aab93999ce00b4f633d8e14ceffd",
+  "reference.py": "2a1182664167b5276d1794ae3eef66a26a383c39007c89c70ef945e06f898ba9",
+  "residual_omp.py": "b9ffbc27cc9fce84b8ef9a9895f20bce1425e68646b3ec74284c492da557c9d8"
+ },
+ "cases": [
+  {
+   "id": "b_621913_cap14",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 621913,
+    "arm": "fft",
+    "cap": 14,
+    "fft_tol": 1e-10
+   }
+  },
+  {
+   "id": "b_621913_cap28",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 621913,
+    "arm": "fft",
+    "cap": 28,
+    "fft_tol": 1e-10
+   }
+  },
+  {
+   "id": "b_621913_sfr",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 621913,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "b_621913_cap56",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 621913,
+    "arm": "fft",
+    "cap": 56,
+    "fft_tol": 1e-10
+   }
+  },
+  {
+   "id": "t_621913_cap48",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "seed": 621913,
+    "arm": "fft",
+    "cap": 48,
+    "fft_tol": 1e-08
+   }
+  },
+  {
+   "id": "t_621913_sfr",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "seed": 621913,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "t_621913_cap24",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "seed": 621913,
+    "arm": "fft",
+    "cap": 24,
+    "fft_tol": 1e-08
+   }
+  },
+  {
+   "id": "t_621913_cap12",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "seed": 621913,
+    "arm": "fft",
+    "cap": 12,
+    "fft_tol": 1e-08
+   }
+  },
+  {
+   "id": "t_621929_sfr",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "seed": 621929,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "t_621929_cap12",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "seed": 621929,
+    "arm": "fft",
+    "cap": 12,
+    "fft_tol": 1e-08
+   }
+  },
+  {
+   "id": "t_621929_cap48",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "seed": 621929,
+    "arm": "fft",
+    "cap": 48,
+    "fft_tol": 1e-08
+   }
+  },
+  {
+   "id": "t_621929_cap24",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "seed": 621929,
+    "arm": "fft",
+    "cap": 24,
+    "fft_tol": 1e-08
+   }
+  },
+  {
+   "id": "b_621929_cap28",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 621929,
+    "arm": "fft",
+    "cap": 28,
+    "fft_tol": 1e-10
+   }
+  },
+  {
+   "id": "b_621929_cap56",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 621929,
+    "arm": "fft",
+    "cap": 56,
+    "fft_tol": 1e-10
+   }
+  },
+  {
+   "id": "b_621929_cap14",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 621929,
+    "arm": "fft",
+    "cap": 14,
+    "fft_tol": 1e-10
+   }
+  },
+  {
+   "id": "b_621929_sfr",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 621929,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "b_621931_cap56",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 621931,
+    "arm": "fft",
+    "cap": 56,
+    "fft_tol": 1e-10
+   }
+  },
+  {
+   "id": "b_621931_sfr",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 621931,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "b_621931_cap28",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 621931,
+    "arm": "fft",
+    "cap": 28,
+    "fft_tol": 1e-10
+   }
+  },
+  {
+   "id": "b_621931_cap14",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 621931,
+    "arm": "fft",
+    "cap": 14,
+    "fft_tol": 1e-10
+   }
+  },
+  {
+   "id": "t_621931_cap12",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "seed": 621931,
+    "arm": "fft",
+    "cap": 12,
+    "fft_tol": 1e-08
+   }
+  },
+  {
+   "id": "t_621931_cap24",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "seed": 621931,
+    "arm": "fft",
+    "cap": 24,
+    "fft_tol": 1e-08
+   }
+  },
+  {
+   "id": "t_621931_sfr",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "seed": 621931,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "t_621931_cap48",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "seed": 621931,
+    "arm": "fft",
+    "cap": 48,
+    "fft_tol": 1e-08
+   }
+  },
+  {
+   "id": "t_621937_cap24",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "seed": 621937,
+    "arm": "fft",
+    "cap": 24,
+    "fft_tol": 1e-08
+   }
+  },
+  {
+   "id": "t_621937_cap48",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "seed": 621937,
+    "arm": "fft",
+    "cap": 48,
+    "fft_tol": 1e-08
+   }
+  },
+  {
+   "id": "t_621937_cap12",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "seed": 621937,
+    "arm": "fft",
+    "cap": 12,
+    "fft_tol": 1e-08
+   }
+  },
+  {
+   "id": "t_621937_sfr",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "seed": 621937,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "b_621937_sfr",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 621937,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "b_621937_cap14",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 621937,
+    "arm": "fft",
+    "cap": 14,
+    "fft_tol": 1e-10
+   }
+  },
+  {
+   "id": "b_621937_cap56",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 621937,
+    "arm": "fft",
+    "cap": 56,
+    "fft_tol": 1e-10
+   }
+  },
+  {
+   "id": "b_621937_cap28",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 621937,
+    "arm": "fft",
+    "cap": 28,
+    "fft_tol": 1e-10
+   }
+  }
+ ]
+}

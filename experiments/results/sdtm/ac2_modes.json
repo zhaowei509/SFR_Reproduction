@@ -1,0 +1,31 @@
+{
+  "reference": "Fourier sine Galerkin RK4",
+  "modes": 63,
+  "steps": 8000,
+  "T": 10,
+  "eps": 0.1,
+  "n": 128,
+  "space47": {
+    "maximum": 3.219646771412954e-15,
+    "relative": 8.526305406656404e-16
+  },
+  "time16000": {
+    "maximum": 1.0325074129013956e-14,
+    "relative": 4.793672978618681e-15
+  },
+  "strang2000": {
+    "maximum": 1.4095390949986353e-06,
+    "relative": 6.930633474335674e-07
+  },
+  "strang4000": {
+    "maximum": 3.523877356026439e-07,
+    "relative": 1.7326706814058584e-07
+  },
+  "richardson": {
+    "maximum": 8.023026687453694e-12,
+    "relative": 2.572284502349849e-12
+  },
+  "peak": 0.9923616081675969,
+  "seconds": 5.267351199989207,
+  "sha256": "74f216e8ed4e6e88b8c5944d79cdb7c31f9014e62d0a4b568e09fbac1854a5a7"
+}

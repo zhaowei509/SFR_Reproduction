@@ -1,0 +1,278 @@
+{
+ "source": {
+  "cross/rev20/burg20.py": "682e7cf0b8c280361ddebb9ca7ba2ccdff7eaa7be7e81a31fd0f041186d6a003",
+  "cross/rev20/prefix20.py": "c6859d1ede48f5772ab63d02812d99ca48823ce2d29edd7e87d91d6d161c2e3d",
+  "cross/rev20/study.py": "2d8ba46b06b6377bfe55e110ebe5cbba30edea048415864910e713047eeaaeb3"
+ },
+ "plan": [
+  {
+   "id": "sfr_365110",
+   "seed": 365110,
+   "rule": "sfr"
+  },
+  {
+   "id": "coef_365110",
+   "seed": 365110,
+   "rule": "coef"
+  },
+  {
+   "id": "fresh_365110",
+   "seed": 365110,
+   "rule": "fresh"
+  },
+  {
+   "id": "random_365110",
+   "seed": 365110,
+   "rule": "random"
+  },
+  {
+   "id": "coef_134828",
+   "seed": 134828,
+   "rule": "coef"
+  },
+  {
+   "id": "random_134828",
+   "seed": 134828,
+   "rule": "random"
+  },
+  {
+   "id": "sfr_134828",
+   "seed": 134828,
+   "rule": "sfr"
+  },
+  {
+   "id": "fresh_134828",
+   "seed": 134828,
+   "rule": "fresh"
+  },
+  {
+   "id": "random_988312",
+   "seed": 988312,
+   "rule": "random"
+  },
+  {
+   "id": "fresh_988312",
+   "seed": 988312,
+   "rule": "fresh"
+  },
+  {
+   "id": "coef_988312",
+   "seed": 988312,
+   "rule": "coef"
+  },
+  {
+   "id": "sfr_988312",
+   "seed": 988312,
+   "rule": "sfr"
+  },
+  {
+   "id": "fresh_226657",
+   "seed": 226657,
+   "rule": "fresh"
+  },
+  {
+   "id": "sfr_226657",
+   "seed": 226657,
+   "rule": "sfr"
+  },
+  {
+   "id": "random_226657",
+   "seed": 226657,
+   "rule": "random"
+  },
+  {
+   "id": "coef_226657",
+   "seed": 226657,
+   "rule": "coef"
+  },
+  {
+   "id": "sfr_347090",
+   "seed": 347090,
+   "rule": "sfr"
+  },
+  {
+   "id": "coef_347090",
+   "seed": 347090,
+   "rule": "coef"
+  },
+  {
+   "id": "fresh_347090",
+   "seed": 347090,
+   "rule": "fresh"
+  },
+  {
+   "id": "random_347090",
+   "seed": 347090,
+   "rule": "random"
+  }
+ ],
+ "tests": {
+  "qr": {
+   "step": 1,
+   "p": 3,
+   "J": 6.3972337111953786e-09,
+   "J0": 6.397233711253449e-09,
+   "previous": 0,
+   "current": 0,
+   "shared": {
+    "previous": 305835.16283214965,
+    "current": 1.0891135284415698,
+    "first": 3,
+    "passed": true
+   },
+   "independent": {
+    "previous": 305835.1628335378,
+    "current": 1.089113528446513,
+    "first": 3,
+    "passed": true
+   }
+  },
+  "control": "793ed6500cb4a754c5015bd4b019b0293123e2b17d75adfe5215ad33806ddb6f",
+  "solver": "18afadce4cd44f09bd7777063f7a0676905ca09dab24a5fcb93c4ca6ea2b7905"
+ },
+ "started": 1797702889.911841,
+ "status": "complete",
+ "runs": [
+  {
+   "status": "ok",
+   "seconds": 47.06142369995359,
+   "updates": 69,
+   "id": "sfr_365110",
+   "sha": "d090b05459156a775f4ed9f99b291b18d6450eb8a0fed3cee820aac9c1442385"
+  },
+  {
+   "status": "ok",
+   "seconds": 129.56452100002207,
+   "updates": 390,
+   "id": "coef_365110",
+   "sha": "aff738959c26c5ddeeebc65040b002ddfec813476ffff0a33237cbf25533bd7a"
+  },
+  {
+   "status": "ok",
+   "seconds": 132.6989475999726,
+   "updates": 394,
+   "id": "fresh_365110",
+   "sha": "9cb501a8c1a2a732368b123c50da483183c8b66c55a6648cf1b812106affc08f"
+  },
+  {
+   "status": "ok",
+   "seconds": 132.0204980999697,
+   "updates": 395,
+   "id": "random_365110",
+   "sha": "b2cce48d711ee1951d0f9534b4041f15ff25c3c3c39d017930410b8ba9921b1f"
+  },
+  {
+   "status": "ok",
+   "seconds": 127.93775259994436,
+   "updates": 384,
+   "id": "coef_134828",
+   "sha": "2cac43e0b517f79436a1558178018e4d9ad00609c12a16c19bc94ee0228d4d56"
+  },
+  {
+   "status": "ok",
+   "seconds": 130.2537693999475,
+   "updates": 392,
+   "id": "random_134828",
+   "sha": "116964bb8f5198b97739c4f2bca895983b819581465ce9b77f1180dcdab1c97e"
+  },
+  {
+   "status": "ok",
+   "seconds": 41.95874929998536,
+   "updates": 53,
+   "id": "sfr_134828",
+   "sha": "cb8e319d9fc2e55d0d18fcfabcd9c32cc8dce4dd92c846cc12902c9b75bd7d8d"
+  },
+  {
+   "status": "ok",
+   "seconds": 132.20690449990798,
+   "updates": 392,
+   "id": "fresh_134828",
+   "sha": "27ba84d9544cd450d662ceec3b62f93bdffca2dde702c4554960eda68e988d44"
+  },
+  {
+   "status": "ok",
+   "seconds": 66.10323509993032,
+   "updates": 146,
+   "id": "random_988312",
+   "sha": "7120215095e3f075c290d762cca0f48f744540c9d95dd99eed7cfe736eacf54c"
+  },
+  {
+   "status": "ok",
+   "seconds": 133.45880130003206,
+   "updates": 393,
+   "id": "fresh_988312",
+   "sha": "19bbe3f4b37ddcb2b5424d06be0971ddcbb7d44583b4b79e303b743799f2c21e"
+  },
+  {
+   "status": "ok",
+   "seconds": 48.388131899992004,
+   "updates": 78,
+   "id": "coef_988312",
+   "sha": "3a52ff21c85400650d69d22822695346a92245000d457796ff5eac1667daa1b6"
+  },
+  {
+   "status": "ok",
+   "seconds": 42.50134479999542,
+   "updates": 56,
+   "id": "sfr_988312",
+   "sha": "cf0b734fe1d5b45224641e730803e5e7a8e68fa3decea44f6cabcb78da1ab979"
+  },
+  {
+   "status": "ok",
+   "seconds": 132.22353640000802,
+   "updates": 394,
+   "id": "fresh_226657",
+   "sha": "472bca30d45de76b1e52cced37acd65e5c474e000366112a3e4451159999c12f"
+  },
+  {
+   "status": "ok",
+   "seconds": 43.93973199999891,
+   "updates": 63,
+   "id": "sfr_226657",
+   "sha": "8da03fde7e37fa4dbba48d4281c3352aa760da66a052e70bba7cb03a4b46b0d0"
+  },
+  {
+   "status": "ok",
+   "seconds": 131.8322332999669,
+   "updates": 394,
+   "id": "random_226657",
+   "sha": "414de51d468db7e3791c1f1570e01ef7eaf997b065f6a067f70719e35eed7433"
+  },
+  {
+   "status": "ok",
+   "seconds": 70.22096890001558,
+   "updates": 161,
+   "id": "coef_226657",
+   "sha": "078cb51c8052ee2f5f62fb9b6789e10fc93231e370d9b1a584fde3b351772c72"
+  },
+  {
+   "status": "ok",
+   "seconds": 40.748475799919106,
+   "updates": 53,
+   "id": "sfr_347090",
+   "sha": "2a1a7ef16bb295e8a4f15344af1f970f025a0e400b1a00e0039c8333de9ccdef"
+  },
+  {
+   "status": "ok",
+   "seconds": 128.41882599995006,
+   "updates": 385,
+   "id": "coef_347090",
+   "sha": "5fe24b9808cca7a6be2ff6db9dc0b509ea5e002e982781efcd1697522729b65a"
+  },
+  {
+   "status": "ok",
+   "seconds": 134.45986880001146,
+   "updates": 393,
+   "id": "fresh_347090",
+   "sha": "e1bffa84f3f83569da87c38201528543168bb02c04f95d31c4ee976fb83e6505"
+  },
+  {
+   "status": "ok",
+   "seconds": 130.39810059999581,
+   "updates": 393,
+   "id": "random_347090",
+   "sha": "db6f156dac70d0121a8e132adea6a76b75991f7be04d203546864049eb983459"
+  }
+ ],
+ "finished": 1797704866.793824
+}

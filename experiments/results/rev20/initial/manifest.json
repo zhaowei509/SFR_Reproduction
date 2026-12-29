@@ -1,0 +1,161 @@
+{
+ "source": {
+  "cross/rev20/advqr20.py": "9c7f135e398223931cfb01194ccb5f0bccc23db013d6d9f09b76dc27a0320722",
+  "cross/sdtm_run.py": "374107ff1f99bf66a19b6333e75994fab6dde0c682b7e72674add615fd3b272b",
+  "cross/sdtm_omp.py": "b196fd86be58b1dd0ad4661650d9855db6a282129317a3e69935766d1bc9b3fc",
+  "cross/residual_omp.py": "b9ffbc27cc9fce84b8ef9a9895f20bce1425e68646b3ec74284c492da557c9d8",
+  "cross/rev20/modes20.py": "cdc7df4ae1afb0f45b2bcfc0566d8339f1c3aab2cb6b3105db7f8a12939699eb",
+  "cross/rev20/initial20.py": "cbc4fc777675645f581981f75421f14afbc21a4e334455dc458e76e96050cf4b",
+  "cross/rev20/study.py": "2d8ba46b06b6377bfe55e110ebe5cbba30edea048415864910e713047eeaaeb3"
+ },
+ "plan": [
+  {
+   "id": "start_823001",
+   "arm": "base",
+   "seed": 823001,
+   "steps": 8000,
+   "width": 500,
+   "n": 4097,
+   "tau": 1e-20,
+   "gap": 1,
+   "control": "test_g823001_m1"
+  },
+  {
+   "id": "start_823013",
+   "arm": "base",
+   "seed": 823013,
+   "steps": 8000,
+   "width": 500,
+   "n": 4097,
+   "tau": 1e-20,
+   "gap": 1,
+   "control": "test_g823013_m1"
+  },
+  {
+   "id": "start_823027",
+   "arm": "base",
+   "seed": 823027,
+   "steps": 8000,
+   "width": 500,
+   "n": 4097,
+   "tau": 1e-20,
+   "gap": 1,
+   "control": "test_g823027_m1"
+  },
+  {
+   "id": "start_823033",
+   "arm": "base",
+   "seed": 823033,
+   "steps": 8000,
+   "width": 500,
+   "n": 4097,
+   "tau": 1e-20,
+   "gap": 1,
+   "control": "test_g823033_m1"
+  },
+  {
+   "id": "start_823051",
+   "arm": "base",
+   "seed": 823051,
+   "steps": 8000,
+   "width": 500,
+   "n": 4097,
+   "tau": 1e-20,
+   "gap": 1,
+   "control": "test_g823051_m1"
+  }
+ ],
+ "tests": {
+  "solver": "18afadce4cd44f09bd7777063f7a0676905ca09dab24a5fcb93c4ca6ea2b7905",
+  "device": "NVIDIA GeForce RTX 4060 Ti",
+  "grad": 1.1488565877466879e-10,
+  "bdf": 8.881784197001252e-16,
+  "modal": [
+   1.032069770104371e-10,
+   4.146113252239339e-11,
+   4.570967953335666e-11,
+   1.830251021083691e-10,
+   1.6726143297347818e-10,
+   1.6538559457613146e-10,
+   1.3471578315964472e-10
+  ],
+  "response": {
+   "1000": {
+    "maximum": 7.143988518623505,
+    "n": 8,
+    "j": 3,
+    "k": 0
+   },
+   "2000": {
+    "maximum": 7.143988518623505,
+    "n": 8,
+    "j": 3,
+    "k": 0
+   },
+   "4000": {
+    "maximum": 7.143988518623505,
+    "n": 8,
+    "j": 3,
+    "k": 0
+   },
+   "8000": {
+    "maximum": 7.143988518623505,
+    "n": 8,
+    "j": 3,
+    "k": 0
+   }
+  },
+  "rcond": 0.0,
+  "control": "f383dbfc2cbcbd26598480423914800a3985199e6c3d1ad147cd4f70161162c1"
+ },
+ "started": 1797699455.0087807,
+ "status": "complete",
+ "runs": [
+  {
+   "status": "completed",
+   "est": 2.7355845418986283e-07,
+   "seconds": 24.853871200000867,
+   "updates": 10,
+   "full": 0,
+   "id": "start_823001",
+   "sha": "6d53469a0a588458486e9f98a6f5711afb118fd2b4b6b5d37d2425652c05b2e3"
+  },
+  {
+   "status": "completed",
+   "est": 1.9429075450849925e-07,
+   "seconds": 25.597226099926047,
+   "updates": 10,
+   "full": 0,
+   "id": "start_823013",
+   "sha": "cef49edc0948714da362fe834b4fc0fccfdd6a3323526a708bc5739bfd7ea65d"
+  },
+  {
+   "status": "completed",
+   "est": 3.396590985982422e-07,
+   "seconds": 25.78577309998218,
+   "updates": 10,
+   "full": 0,
+   "id": "start_823027",
+   "sha": "09d368cd29a92a8e87c8f2c063eb764daa825867bf981681673703c190e61bfc"
+  },
+  {
+   "status": "completed",
+   "est": 2.6556315399797216e-07,
+   "seconds": 26.085053799906746,
+   "updates": 9,
+   "full": 0,
+   "id": "start_823033",
+   "sha": "aa40ea4e71990dc599b9f945051ae092cef0cbfd5c05fb4e3a4d6823ced72bed"
+  },
+  {
+   "status": "completed",
+   "est": 4.095109132907079e-07,
+   "seconds": 25.961718800012022,
+   "updates": 9,
+   "full": 0,
+   "id": "start_823051",
+   "sha": "255ca4617d0fca537c1b3e318149414bb0189e7bb39d26a75597ea2195e8e49c"
+  }
+ ],
+ "finished": 1797699589.3588364
+}

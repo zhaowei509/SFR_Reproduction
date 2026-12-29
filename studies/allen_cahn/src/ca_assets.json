@@ -1,0 +1,15 @@
+[
+ {
+  "title": "3D Allen-Cahn Reference Data File",
+  "url": "https://github.com/Chenrui-Z/Causal-Attention/releases/tag/AC-3D",
+  "data": [
+   {
+    "size": 577832905,
+    "browser_download_url": "https://github.com/Chenrui-Z/Causal-Attention/releases/download/AC-3D/ac_3d.zip",
+    "name": "ac_3d.zip",
+    "id": 370876680,
+    "digest": "sha256:63706b0c5fd4bb38ad2da3bb19a73c743f0ea14c64af8dc7379e594ea266d2c7"
+   }
+  ]
+ }
+]

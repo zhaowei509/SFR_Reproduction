@@ -1,0 +1,431 @@
+{
+ "source": {
+  "cross/sdtm_run.py": "374107ff1f99bf66a19b6333e75994fab6dde0c682b7e72674add615fd3b272b",
+  "cross/sdtm_omp.py": "b196fd86be58b1dd0ad4661650d9855db6a282129317a3e69935766d1bc9b3fc",
+  "cross/residual_omp.py": "b9ffbc27cc9fce84b8ef9a9895f20bce1425e68646b3ec74284c492da557c9d8",
+  "cross/rev20/scale20.py": "1a10312da58190460beae4b66d778c246a68f7558903fae2b24ff8ab2910bf00",
+  "cross/rev20/study.py": "2d8ba46b06b6377bfe55e110ebe5cbba30edea048415864910e713047eeaaeb3"
+ },
+ "plan": [
+  {
+   "id": "burgers_869011_sfr",
+   "seed": 869011,
+   "problem": "burgers",
+   "arm": "sfr"
+  },
+  {
+   "id": "burgers_869011_scale",
+   "seed": 869011,
+   "problem": "burgers",
+   "arm": "scale"
+  },
+  {
+   "id": "transport_869011_scale",
+   "seed": 869011,
+   "problem": "transport",
+   "arm": "scale"
+  },
+  {
+   "id": "transport_869011_sfr",
+   "seed": 869011,
+   "problem": "transport",
+   "arm": "sfr"
+  },
+  {
+   "id": "burgers_869023_scale",
+   "seed": 869023,
+   "problem": "burgers",
+   "arm": "scale"
+  },
+  {
+   "id": "burgers_869023_sfr",
+   "seed": 869023,
+   "problem": "burgers",
+   "arm": "sfr"
+  },
+  {
+   "id": "transport_869023_sfr",
+   "seed": 869023,
+   "problem": "transport",
+   "arm": "sfr"
+  },
+  {
+   "id": "transport_869023_scale",
+   "seed": 869023,
+   "problem": "transport",
+   "arm": "scale"
+  },
+  {
+   "id": "burgers_869029_sfr",
+   "seed": 869029,
+   "problem": "burgers",
+   "arm": "sfr"
+  },
+  {
+   "id": "burgers_869029_scale",
+   "seed": 869029,
+   "problem": "burgers",
+   "arm": "scale"
+  },
+  {
+   "id": "transport_869029_scale",
+   "seed": 869029,
+   "problem": "transport",
+   "arm": "scale"
+  },
+  {
+   "id": "transport_869029_sfr",
+   "seed": 869029,
+   "problem": "transport",
+   "arm": "sfr"
+  },
+  {
+   "id": "burgers_869039_scale",
+   "seed": 869039,
+   "problem": "burgers",
+   "arm": "scale"
+  },
+  {
+   "id": "burgers_869039_sfr",
+   "seed": 869039,
+   "problem": "burgers",
+   "arm": "sfr"
+  },
+  {
+   "id": "transport_869039_sfr",
+   "seed": 869039,
+   "problem": "transport",
+   "arm": "sfr"
+  },
+  {
+   "id": "transport_869039_scale",
+   "seed": 869039,
+   "problem": "transport",
+   "arm": "scale"
+  },
+  {
+   "id": "burgers_869053_sfr",
+   "seed": 869053,
+   "problem": "burgers",
+   "arm": "sfr"
+  },
+  {
+   "id": "burgers_869053_scale",
+   "seed": 869053,
+   "problem": "burgers",
+   "arm": "scale"
+  },
+  {
+   "id": "transport_869053_scale",
+   "seed": 869053,
+   "problem": "transport",
+   "arm": "scale"
+  },
+  {
+   "id": "transport_869053_sfr",
+   "seed": 869053,
+   "problem": "transport",
+   "arm": "sfr"
+  }
+ ],
+ "tests": {
+  "digest": "18afadce4cd44f09bd7777063f7a0676905ca09dab24a5fcb93c4ca6ea2b7905",
+  "grid": [
+   1.0,
+   1.5,
+   2.0,
+   3.0,
+   4.0,
+   6.0,
+   8.0,
+   10.0,
+   12.0,
+   16.0,
+   20.0
+  ],
+  "device": "NVIDIA GeForce RTX 4060 Ti",
+  "burgers": [
+   {
+    "step": 1,
+    "initial_index": 0,
+    "index": 0,
+    "J": [
+     4.691229037928723e-21,
+     2.0227347108707004e-20,
+     7.223553696365512e-16,
+     3.08680493292319e-11,
+     5.918866121247971e-09,
+     3.3744344370212962e-06,
+     0.0001987268089759729,
+     0.0017957090435249852,
+     0.002608405742312017,
+     0.008596580887636256,
+     0.019512236957178426
+    ],
+    "accepted": 4.6912293687383455e-21
+   },
+   {
+    "step": 4,
+    "initial_index": 0,
+    "index": 0,
+    "J": [
+     4.381998527807921e-21,
+     2.024559868828477e-20,
+     7.252190110438641e-16,
+     3.0839199821653796e-11,
+     5.920059873375563e-09,
+     3.376742649172955e-06,
+     0.0001988257916921861,
+     0.0017960817064705367,
+     0.002609727640284806,
+     0.008600818856726308,
+     0.01952333090492607
+    ],
+    "accepted": 4.3819956638953546e-21
+   },
+   {
+    "step": 7,
+    "initial_index": 0,
+    "index": 0,
+    "J": [
+     4.112949055458854e-21,
+     2.0172130156391272e-20,
+     7.280279516752893e-16,
+     3.081004543592936e-11,
+     5.9213679915506466e-09,
+     3.3790537599317376e-06,
+     0.00019892524678675447,
+     0.0017964568473769224,
+     0.002611056129369539,
+     0.008605071323935353,
+     0.019534453499390383
+    ],
+    "accepted": 4.1129459679149305e-21
+   }
+  ],
+  "transport": [
+   {
+    "step": 1,
+    "initial_index": 0,
+    "index": 0,
+    "J": [
+     4.686414486304294e-21,
+     2.0227095207420433e-20,
+     7.194807934975743e-16,
+     3.0895080181105025e-11,
+     5.917760194734157e-09,
+     3.372185485854343e-06,
+     0.00019863001964462492,
+     0.0017953328694297077,
+     0.0026071139430321752,
+     0.00859243051764897,
+     0.01950139960856638
+    ],
+    "accepted": 4.686415027644022e-21
+   },
+   {
+    "step": 4,
+    "initial_index": 0,
+    "index": 0,
+    "J": [
+     4.360704945956945e-21,
+     2.024086502772421e-20,
+     7.137392556769805e-16,
+     3.0947052026826726e-11,
+     5.915837185435578e-09,
+     3.3677528607854997e-06,
+     0.0001984390292498019,
+     0.0017945785645374916,
+     0.0026045660848282113,
+     0.008584225684638225,
+     0.019479996779320156
+    ],
+    "accepted": 4.360699845310158e-21
+   },
+   {
+    "step": 7,
+    "initial_index": 0,
+    "index": 0,
+    "J": [
+     4.081763102813294e-21,
+     2.0165022003635253e-20,
+     7.079524255501866e-16,
+     3.099831409783744e-11,
+     5.914329534212565e-09,
+     3.363332276946994e-06,
+     0.00019824910121868752,
+     0.0017938290861148776,
+     0.0026020333184305325,
+     0.008576047839490487,
+     0.019458645692107798
+    ],
+    "accepted": 4.081760274594902e-21
+   }
+  ]
+ },
+ "started": 1797700747.6814423,
+ "status": "complete",
+ "runs": [
+  {
+   "status": "completed",
+   "est": 5.825306941144002e-09,
+   "seconds": 31.25846799998544,
+   "updates": 67,
+   "id": "burgers_869011_sfr",
+   "sha": "8a88f4f947bd030f519f24eaa2cc2b541502f04df5eda3635d802df7b673a73c"
+  },
+  {
+   "status": "completed",
+   "est": 0.00019142987747981885,
+   "seconds": 27.642549399985,
+   "updates": 348,
+   "id": "burgers_869011_scale",
+   "sha": "9e1f51b2968e3fd51fe8bc3ad5ba4be12f5be6352a700e7bb358bee8424a53bc"
+  },
+  {
+   "status": "completed",
+   "est": 0.000992608344518863,
+   "seconds": 21.002185499994084,
+   "updates": 69,
+   "id": "transport_869011_scale",
+   "sha": "7689d07df5d62214c58abd1d3bb23e13f630cf6be8b987ce5be915ec44c549b8"
+  },
+  {
+   "status": "completed",
+   "est": 2.7464121782150115e-07,
+   "seconds": 24.009841699968092,
+   "updates": 48,
+   "id": "transport_869011_sfr",
+   "sha": "25ad10b8b219c325931473e96a66aa907f0519de3f0d0deb9eeb6d7ecf9ba511"
+  },
+  {
+   "status": "completed",
+   "est": 0.000104968496271233,
+   "seconds": 27.216311700060032,
+   "updates": 345,
+   "id": "burgers_869023_scale",
+   "sha": "af2bc8e36b6bcae632ad726a72dc8544b4bcfe514d5c5f3ea869918df622dac4"
+  },
+  {
+   "status": "completed",
+   "est": 3.0362384651890653e-09,
+   "seconds": 29.84804399998393,
+   "updates": 60,
+   "id": "burgers_869023_sfr",
+   "sha": "5a26be5bc82701464b40ea621cb69a063542585aabf2eb74e3f3bbfcee989378"
+  },
+  {
+   "status": "completed",
+   "est": 2.8115721024602136e-07,
+   "seconds": 24.466985600069165,
+   "updates": 52,
+   "id": "transport_869023_sfr",
+   "sha": "34b9402b3857e4de37eff59b19a6663eaa7f9f144deb205c768d3528a06cd5e7"
+  },
+  {
+   "status": "completed",
+   "est": 0.0019764769439096,
+   "seconds": 20.7943532000063,
+   "updates": 69,
+   "id": "transport_869023_scale",
+   "sha": "3d31e244040bb1e85f2068c43d3ba433e784eec0af527c25d4979ac6800fb53d"
+  },
+  {
+   "status": "completed",
+   "est": 4.5776179173026525e-09,
+   "seconds": 29.367063399986364,
+   "updates": 54,
+   "id": "burgers_869029_sfr",
+   "sha": "41bd1cf606d46aa9fb35f9b1c505bbe28ed7f85498c10216f142b2ab06c7c478"
+  },
+  {
+   "status": "completed",
+   "est": 0.00021394682765585614,
+   "seconds": 26.890598200028762,
+   "updates": 347,
+   "id": "burgers_869029_scale",
+   "sha": "47946101950ce26b2298132d484ac8547cf81fa7c4535071159b118da414d437"
+  },
+  {
+   "status": "completed",
+   "est": 0.0005697150926554686,
+   "seconds": 20.968944199965335,
+   "updates": 58,
+   "id": "transport_869029_scale",
+   "sha": "c6c501db9a564e3840bb5bb41a7b352ed10bb6c6d3b5e8b70c766ce1b074a44d"
+  },
+  {
+   "status": "completed",
+   "est": 2.747976567400366e-07,
+   "seconds": 24.68824150005821,
+   "updates": 50,
+   "id": "transport_869029_sfr",
+   "sha": "57c1ee805c4d600e98646d748e146e23a49f3485841fa8a5edd80508de8e0eba"
+  },
+  {
+   "status": "completed",
+   "est": 0.0003741789591485854,
+   "seconds": 28.042797500034794,
+   "updates": 347,
+   "id": "burgers_869039_scale",
+   "sha": "8ee858745b9499c3415c4bbf3f3a075835f3c8c95c7fb6c6bfe49d59371ee41f"
+  },
+  {
+   "status": "completed",
+   "est": 3.820850432189157e-09,
+   "seconds": 30.39921249996405,
+   "updates": 54,
+   "id": "burgers_869039_sfr",
+   "sha": "e4394fbc575d8309b400b889165c202bc5cb0b742b23f58e38c1a56370b167d9"
+  },
+  {
+   "status": "completed",
+   "est": 3.191347469681949e-07,
+   "seconds": 27.388864399981685,
+   "updates": 73,
+   "id": "transport_869039_sfr",
+   "sha": "b4765075afbac3a8fb0fcabfedc2183cd376b43a25fb3be8a95e946d6c10dea3"
+  },
+  {
+   "status": "completed",
+   "est": 0.0009517008556905307,
+   "seconds": 20.63076369999908,
+   "updates": 67,
+   "id": "transport_869039_scale",
+   "sha": "9e54ad11a69fcec605dd859cc892ca800f6df325820e142f8175332553e9e29c"
+  },
+  {
+   "status": "completed",
+   "est": 3.328048888608145e-09,
+   "seconds": 29.29182469996158,
+   "updates": 51,
+   "id": "burgers_869053_sfr",
+   "sha": "9d7d034e0473976c9eeb38dd35fdb9ce66e6b585020986ceecd5b77a896bd751"
+  },
+  {
+   "status": "completed",
+   "est": 0.00013045335262077003,
+   "seconds": 27.520710400072858,
+   "updates": 341,
+   "id": "burgers_869053_scale",
+   "sha": "7129e12883e9c549f753379a2c8cf40c5b6f0d10be5111fda91a43e5de6d087e"
+  },
+  {
+   "status": "completed",
+   "est": 0.0012121452985703566,
+   "seconds": 20.78160760004539,
+   "updates": 63,
+   "id": "transport_869053_scale",
+   "sha": "8bb2202f17af8e58efc3f3b058580669cf3bd7c181de32549175661a05475de9"
+  },
+  {
+   "status": "completed",
+   "est": 3.0977237021362983e-07,
+   "seconds": 25.488419999950565,
+   "updates": 62,
+   "id": "transport_869053_sfr",
+   "sha": "7cafc064cd76f59f3a7170ca94eec262ca985beb08098a8908c6a29fe084772c"
+  }
+ ],
+ "finished": 1797701267.7558138
+}

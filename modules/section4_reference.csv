@@ -1,0 +1,271 @@
+table,row,metric,printed
+1,burgers,M,500
+1,burgers,N,10000
+1,burgers,r,18
+1,burgers,cap,14
+1,burgers,epsilon,1e-10
+1,burgers,tau,1e-21
+1,burgers,m,20
+1,burgers,sigma,0.06
+1,ac,M,500
+1,ac,N,1000
+1,ac,r,12
+1,ac,cap,16
+1,ac,epsilon,1e-10
+1,ac,tau,1e-20
+1,ac,m,10
+1,ac,sigma,0.12
+1,transport,M,500
+1,transport,N,8000
+1,transport,r,12
+1,transport,cap,12
+1,transport,epsilon,1e-8
+1,transport,tau,1e-20
+1,transport,m,40
+1,transport,sigma,0.08
+1,front,M,500
+1,front,N,4000
+1,front,r,10
+1,front,cap,12
+1,front,epsilon,1e-8
+1,front,tau,1e-20
+1,front,m,20
+1,front,sigma,0.08
+1,hj,M,500
+1,hj,N,10000
+1,hj,r,8
+1,hj,cap,10
+1,hj,epsilon,1e-8
+1,hj,tau,1e-21
+1,hj,m,20
+1,hj,sigma,0.06
+1,phase_equal,M,180
+1,phase_equal,N,1200
+1,phase_equal,tau,1e-10
+1,phase_equal,m,48
+1,phase_equal,sigma,0.65
+2,burgers fixed,est,7.09e-5
+2,burgers fixed,final,5.85e-5
+2,burgers fixed,updates,0.0
+2,burgers fixed,time,27.45
+2,burgers fft,est,7.79e-5
+2,burgers fft,final,4.32e-5
+2,burgers fft,updates,3.0
+2,burgers fft,time,33.04
+2,burgers omp,est,3.59e-9
+2,burgers omp,final,4.09e-9
+2,burgers omp,updates,65.8
+2,burgers omp,p,193.4
+2,burgers omp,time,32.07
+2,ac fixed,est,1.11e-5
+2,ac fixed,final,3.61e-5
+2,ac fixed,updates,0.0
+2,ac fixed,time,3.18
+2,ac fft,est,2.01e-5
+2,ac fft,final,6.11e-5
+2,ac fft,updates,3.0
+2,ac fft,time,3.72
+2,ac omp,est,1.72e-8
+2,ac omp,final,6.55e-9
+2,ac omp,updates,28.8
+2,ac omp,p,176.5
+2,ac omp,time,5.35
+2,transport fixed,est,1.33e-3
+2,transport fixed,final,2.77e-2
+2,transport fixed,updates,0.0
+2,transport fixed,time,21.16
+2,transport fft,est,1.43e-3
+2,transport fft,final,2.92e-2
+2,transport fft,updates,3.0
+2,transport fft,time,23.63
+2,transport omp,est,2.98e-7
+2,transport omp,final,1.36e-6
+2,transport omp,updates,58.0
+2,transport omp,p,220.8
+2,transport omp,time,26.72
+3,front fixed,est,1.76e-4
+3,front fixed,dx_est,1.68e-2
+3,front fixed,final,9.54e-4
+3,front fixed,dx_final,4.93e-2
+3,front fixed,time,11.74
+3,front fft,est,1.81e-4
+3,front fft,dx_est,1.72e-2
+3,front fft,final,9.83e-4
+3,front fft,dx_final,5.07e-2
+3,front fft,time,13.00
+3,front omp,est,9.93e-6
+3,front omp,dx_est,1.23e-3
+3,front omp,final,7.28e-5
+3,front omp,dx_final,5.15e-3
+3,front omp,time,21.86
+3,hj fixed,est,2.36e-7
+3,hj fixed,dx_est,4.13e-5
+3,hj fixed,final,2.76e-7
+3,hj fixed,dx_final,9.25e-6
+3,hj fixed,time,28.00
+3,hj fft,est,3.01e-7
+3,hj fft,dx_est,7.57e-5
+3,hj fft,final,1.22e-7
+3,hj fft,dx_final,2.08e-5
+3,hj fft,time,33.02
+3,hj omp,est,9.65e-9
+3,hj omp,dx_est,8.20e-7
+3,hj omp,final,5.51e-9
+3,hj omp,dx_final,9.38e-8
+3,hj omp,time,31.09
+4,burgers random,est,7.66e-4
+4,burgers random,max,4.09e-3
+4,burgers random,updates,353.6
+4,burgers random,sampling,0.96
+4,burgers random,time,41.79
+4,burgers coef,est,7.44e-4
+4,burgers coef,max,6.38e-3
+4,burgers coef,updates,221.6
+4,burgers coef,sampling,0.59
+4,burgers coef,time,36.03
+4,burgers budget,est,3.92e-9
+4,burgers budget,max,4.48e-9
+4,burgers budget,updates,65.6
+4,burgers budget,sampling,2.38
+4,burgers budget,time,31.89
+4,burgers omp,est,3.40e-9
+4,burgers omp,max,3.67e-9
+4,burgers omp,updates,58.8
+4,burgers omp,sampling,2.15
+4,burgers omp,time,31.33
+4,ac random,est,4.01e-3
+4,ac random,max,7.42e-3
+4,ac random,updates,73.8
+4,ac random,sampling,0.21
+4,ac random,time,4.73
+4,ac coef,est,4.23e-3
+4,ac coef,max,6.88e-3
+4,ac coef,updates,73.8
+4,ac coef,sampling,0.21
+4,ac coef,time,4.80
+4,ac budget,est,1.61e-7
+4,ac budget,max,2.23e-7
+4,ac budget,updates,71.4
+4,ac budget,sampling,1.02
+4,ac budget,time,5.72
+4,ac omp,est,2.13e-8
+4,ac omp,max,2.27e-8
+4,ac omp,updates,56.6
+4,ac omp,sampling,0.96
+4,ac omp,time,5.41
+4,transport random,est,7.04e-3
+4,transport random,max,1.14e-2
+4,transport random,updates,115.4
+4,transport random,sampling,0.31
+4,transport random,time,25.62
+4,transport coef,est,2.63e-3
+4,transport coef,max,7.14e-3
+4,transport coef,updates,98.6
+4,transport coef,sampling,0.26
+4,transport coef,time,25.09
+4,transport budget,est,3.66e-7
+4,transport budget,max,4.56e-7
+4,transport budget,updates,67.0
+4,transport budget,sampling,2.43
+4,transport budget,time,26.52
+4,transport omp,est,3.08e-7
+4,transport omp,max,3.36e-7
+4,transport omp,updates,64.0
+4,transport omp,sampling,2.95
+4,transport omp,time,26.98
+5,burg_equal random,p,64.3
+5,burg_equal random,updates,344.0
+5,burg_equal random,est,7.62e-3
+5,burg_equal random,min,2.76e-6
+5,burg_equal random,max,2.02e-1
+5,burg_equal random,time,40.69
+5,burg_equal coef,p,97.8
+5,burg_equal coef,updates,279.6
+5,burg_equal coef,est,1.72e-4
+5,burg_equal coef,min,4.02e-9
+5,burg_equal coef,max,1.81e-2
+5,burg_equal coef,time,38.27
+5,burg_equal fresh,p,59.6
+5,burg_equal fresh,updates,393.2
+5,burg_equal fresh,est,2.20e-2
+5,burg_equal fresh,min,2.19e-2
+5,burg_equal fresh,max,2.23e-2
+5,burg_equal fresh,time,44.94
+5,burg_equal sfr,p,189.5
+5,burg_equal sfr,updates,58.8
+5,burg_equal sfr,est,3.40e-9
+5,burg_equal sfr,min,3.20e-9
+5,burg_equal sfr,max,3.67e-9
+5,burg_equal sfr,time,29.64
+5,phase_equal random,p,66.1
+5,phase_equal random,updates,14.2
+5,phase_equal random,est,4.07e-2
+5,phase_equal random,min,3.74e-2
+5,phase_equal random,max,4.45e-2
+5,phase_equal random,time,3.29
+5,phase_equal coef,p,56.1
+5,phase_equal coef,updates,15.0
+5,phase_equal coef,est,4.18e-2
+5,phase_equal coef,min,3.98e-2
+5,phase_equal coef,max,4.45e-2
+5,phase_equal coef,time,3.35
+5,phase_equal fresh,p,72.8
+5,phase_equal fresh,updates,14.0
+5,phase_equal fresh,est,2.50e-2
+5,phase_equal fresh,min,2.39e-2
+5,phase_equal fresh,max,2.61e-2
+5,phase_equal fresh,time,3.28
+5,phase_equal sfr,p,118.6
+5,phase_equal sfr,updates,13.2
+5,phase_equal sfr,est,9.72e-3
+5,phase_equal sfr,min,8.08e-3
+5,phase_equal sfr,max,1.28e-2
+5,phase_equal sfr,time,3.18
+7,accept_transport sfr,proposed,55.6
+7,accept_transport sfr,rejected,0.0
+7,accept_transport sfr,est,2.93e-7
+7,accept_transport sfr,dx_est,1.84e-5
+7,accept_transport gate,proposed,64.0
+7,accept_transport gate,rejected,17.2
+7,accept_transport gate,est,7.63e-7
+7,accept_transport gate,dx_est,7.08e-5
+7,accept_front sfr,proposed,91.2
+7,accept_front sfr,rejected,0.0
+7,accept_front sfr,est,4.46e-6
+7,accept_front sfr,dx_est,6.27e-4
+7,accept_front gate,proposed,91.6
+7,accept_front gate,rejected,28.0
+7,accept_front gate,est,7.51e-4
+7,accept_front gate,dx_est,5.15e-2
+C.1,burgers,draws,576
+C.1,burgers,improved,408
+C.1,burgers,p5,82.0
+C.1,burgers,median,92.2
+C.1,burgers,p95,97.3
+C.1,burgers,refined5,92.8
+C.1,burgers,refined50,97.3
+C.1,burgers,refined95,99.3
+C.1,ac,draws,576
+C.1,ac,improved,491
+C.1,ac,p5,72.7
+C.1,ac,median,89.0
+C.1,ac,p95,97.5
+C.1,ac,refined5,87.3
+C.1,ac,refined50,95.4
+C.1,ac,refined95,99.6
+C.1,transport,draws,576
+C.1,transport,improved,441
+C.1,transport,p5,77.7
+C.1,transport,median,89.4
+C.1,transport,p95,97.0
+C.1,transport,refined5,91.1
+C.1,transport,refined50,96.5
+C.1,transport,refined95,99.4
+C.1,All,draws,1728
+C.1,All,improved,1340
+C.1,All,p5,77.0
+C.1,All,median,90.2
+C.1,All,p95,97.3
+C.1,All,refined5,90.7
+C.1,All,refined50,96.6
+C.1,All,refined95,99.4

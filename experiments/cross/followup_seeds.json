@@ -1,0 +1,28 @@
+{
+ "generator": {
+  "front_follow": "NumPy default_rng(2026121601).choice(900000,12,replace=False)+100000",
+  "fine_confirm": "NumPy default_rng(2026121602).choice(900000,6,replace=False)+100000"
+ },
+ "front_follow": [
+  226088,
+  120531,
+  477718,
+  544061,
+  301951,
+  478713,
+  675406,
+  708113,
+  189307,
+  509833,
+  410244,
+  781260
+ ],
+ "fine_confirm": [
+  369296,
+  502116,
+  853628,
+  451852,
+  829129,
+  800268
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "status": "completed",
+ "updates": 39,
+ "adaptive_est": 0.0002185416426292657,
+ "est": 0.0002180771368409331,
+ "gradient": 0.0032945593503281335,
+ "relative_change": -0.0021254795321576925,
+ "gradient_change": -0.0014678264644588657,
+ "step_count": 2000,
+ "original_steps": 1000,
+ "dictionaries": [
+  [
+   225,
+   "603885505b8d61b3f8392acb77a6441635ad64a8357a5f34e0a0f3393658b430"
+  ],
+  [
+   245,
+   "dd4a9064606e8229e7bee2be980bc8195e75176488ebf2fbd075e178aa36d78a"
+  ],
+  [
+   265,
+   "69a7909e9bd6c44f73a76bc28bd6264ccf8bce2683b8e6b377ce5c3ab8ec8b5f"
+  ],
+  [
+   285,
+   "bae821e96cd8783a08d99aaf9f5ae7af0218f5d0a4525860df20bc9be9ca8e43"
+  ],
+  [
+   305,
+   "c4fbe077d5d94e00189eb4c86fff47d35df943d141ed5c6eccc62b095bcb4e26"
+  ],
+  [
+   325,
+   "96e914a2e0c77a0510e5d3bfd5a11eeb81229e53a983f8f5c5019dac4d496394"
+  ],
+  [
+   345,
+   "63568dfb20797e59bad86200291478f5a78384fa10ae0304a3889c1a1c3b0dfd"
+  ],
+  [
+   365,
+   "5048646a5ca63eb49c5779b3a91585f76b37b9e6ed1cd65b0fb8982abcc3b655"
+  ],
+  [
+   385,
+   "70db3a1eb8d537750fb79c976effffabc5bc55110fb2dc923473f9f39e7b35b3"
+  ],
+  [
+   405,
+   "5cef6a3c38f8624ebe794184e879ecc83cf0c8faf6b4da5ddf683194b481c58b"
+  ],
+  [
+   425,
+   "1e1c323cfc5f1e5f196de874d45cd8ac800071fbaed708101899858caccaa78f"
+  ],
+  [
+   445,
+   "99286f8379d973a9cde16249dfd08b4636ec6e5d8556cf2088eda9ebc37bfd1e"
+  ],
+  [
+   465,
+   "911b40d4fe0a1d45fe4fd2850aab58b1bc3c237aff714ef808d003ff3639ef81"
+  ],
+  [
+   485,
+   "d1804672b271d4fa003ccfc8b6ec870274090154bc07a9b6b2523eda3e989f7f"
+  ],
+  [
+   505,
+   "e6fb54eb564dd4cb67c443cb15167fb618ba22ba90c03c40432489facdafa84f"
+  ],
+  [
+   525,
+   "352945f70bee90d113a3867ce056eb4f01ca0dcc67062e332d65700b0727d270"
+  ],
+  [
+   545,
+   "6abbda8d5380ff8d024f17887115f7a1e5eff02ec75d51cb9b945a5685170fa4"
+  ],
+  [
+   565,
+   "211eae613bae67ebcc4a90b27787f803eefccc5e3b29398b5e5055b770b6c648"
+  ],
+  [
+   585,
+   "22d57e08d6206c76123cf0887ad7323cb2baabe703139258439a2ee6f58ad098"
+  ],
+  [
+   605,
+   "0ea0f54cdeaa39b33981ca397c07189b8a97ce0147a0428bdc2e1459ff850b24"
+  ],
+  [
+   625,
+   "032d773687b96da2bbd6b2c901948a584779d31d5a62ba87c630da6d860e85a5"
+  ],
+  [
+   645,
+   "ba7c321f119c0886f2c4ce095991ece48512287df2b711b001fd10934775983e"
+  ],
+  [
+   665,
+   "9c4d2f43cf473026ebdf79e49d9a340f433373225fc80fa99a84181a57375afa"
+  ],
+  [
+   685,
+   "3b9e124a97da790596cd59a81f9a1e73edc59119059b6522bc08881d9d8205b0"
+  ],
+  [
+   705,
+   "b39a99e4fc5eb715025aeb8ad71976f9733747071d752072921a8fc8ca7cc44a"
+  ],
+  [
+   725,
+   "45c971541a40340d3c21db11322baebcebe183f636f8a127dbb97d2bb4f6f37a"
+  ],
+  [
+   745,
+   "23d51e76ca47556d13a551b59888770a5844fcbc28ff474013c8653fe56270ef"
+  ],
+  [
+   765,
+   "c1f431a58e6baa8671b153a8a96f5c81680d6ffaf6c808c24bc6c032330b8a0e"
+  ],
+  [
+   785,
+   "d73a6047e2dc5cbed7d32b46555d11fac88aa29716c2554be6199f710a5e9bea"
+  ],
+  [
+   805,
+   "6d984dbf57d3af300c98f74ac5991c317f619ec83813ea35a20c3ce5b1406648"
+  ],
+  [
+   825,
+   "e2bdfc3fd973f870bc80dc3bbdf8ccb4d5a7f3dbd6a470caa55bfa7eac49dbdc"
+  ],
+  [
+   845,
+   "2d20964ab9412fde2870036959859bdf162345dd879362400183f23bc9d382c5"
+  ],
+  [
+   865,
+   "6c08d59ab8945f50f90752e8fd4d7085bc4fe5d974160e34dbf71684b79f037b"
+  ],
+  [
+   885,
+   "457277b8207bb050b2c7e46a6ccb858b8c53ff67be3d81fff47d4f05bd39bf71"
+  ],
+  [
+   905,
+   "8420cc36b7bc39a4d285d8baf6864668098d7f4bd1ce7cef9801f5e999d97bcf"
+  ],
+  [
+   925,
+   "ed4ecc9eb7fbff395394e9fe98ef3ed7d2ea338cb7a3cf8e142bcbcb62cbefd7"
+  ],
+  [
+   945,
+   "9a12865963720a599b83bf64c5054bce4e4754e1afa82305989283313f336d87"
+  ],
+  [
+   965,
+   "135100a7dfae908306b26a7f5c12176d6d89bddafe7843bd14dc807cf74a2bbe"
+  ],
+  [
+   985,
+   "2a4fbfe27a75ffa5418968c77306f7f66fbb0ee645cea3b5fce6f6c46077e7ef"
+  ]
+ ],
+ "source_hash": "85d7610b8578951badf24c55313758cc1bbd2fb81bcff52780db4caf801c2443",
+ "task": {
+  "id": "sfr_872402_1.2_1000",
+  "method": "sfr",
+  "seed": 872402,
+  "r": 1.2,
+  "N": 1000,
+  "gap": 20
+ }
+}

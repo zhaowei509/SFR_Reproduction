@@ -1,0 +1,109 @@
+{
+ "status": "completed",
+ "est": 0.11934760699236337,
+ "adaptive_est": 0.11922294049587467,
+ "difference": 0.003114987082869124,
+ "time_n": 2400,
+ "adapt_n": 1200,
+ "updates": 22,
+ "relative_change": 0.0010456586288694059,
+ "dictionaries": [
+  [
+   157,
+   "d80db81eec25cabe542dd271d892baea58521c0f5f40115973bdc01ecbb86cdd"
+  ],
+  [
+   205,
+   "84f135db3482d25ba7555b69284b5dd1960b911c85cc5c14d4fe01c7a78d59f0"
+  ],
+  [
+   253,
+   "3de09a6c010b3da9738e7d97621e10092553fd45b176fe4363ab0161495f6b85"
+  ],
+  [
+   301,
+   "994795cbee7f2c79d269cde1155da1ca30760f2184a22c0d8cbf29f614c408fc"
+  ],
+  [
+   349,
+   "d2faea451bbf806ca608c440d408e890734581eaa9d625e81787900988a046c1"
+  ],
+  [
+   397,
+   "6002bd90e0e7e5e0ac153713ee624dbe6c1b471cf27d1d3ae03443f282ad2b6c"
+  ],
+  [
+   445,
+   "2e50c265a360c9269518c9a96cfa31f286e03cd48f339c48be6da27f1142eb24"
+  ],
+  [
+   493,
+   "bf69958e40ca4a7459789b8b82fed5a8bcf9c84a3f9f63462153d69acfd98e76"
+  ],
+  [
+   541,
+   "14caec5d43803b6ca2ac0c3c401bd7a6e86c2ad011e6cc5e6fa6b61e139c7405"
+  ],
+  [
+   589,
+   "5802ea9a266f1825f164dc48e0c3772c18740278b3ea436b73d299293eadfa1e"
+  ],
+  [
+   637,
+   "d5d2695be529787b478ac32df785e5c51b21b31119e61ca371b1d4c5d5bf647f"
+  ],
+  [
+   685,
+   "73d4dcd9ab355793a560e7a9731f0b97a7706010d676a9d7e22f2d1ed5c6f84c"
+  ],
+  [
+   733,
+   "577f5dafd9c53fe16ff9a7adf7eda5c1534027973692e0b1ff51b6ff55384de2"
+  ],
+  [
+   781,
+   "a7e35f5064a2a7e78271c8ad95befb8b9edc3e9b58d62fa86b9a26fd90dc493d"
+  ],
+  [
+   829,
+   "4e3e5398a71f32d1b6b62f4ed3e78da2b0656be98ea7e649c8e7d145c786e4b5"
+  ],
+  [
+   877,
+   "ccef5386f7617ca8e4ddd7e55b6edf90ff83ad4f8230b7500f1661b833badf46"
+  ],
+  [
+   925,
+   "885962cd565ca2e141f71d23f398884555a3bedc1cbec69e122411f29e9bbe20"
+  ],
+  [
+   973,
+   "d6fb43ad77e1c3a0a0ea58fff91c497c9a7c2a3f991530b59ea6924b880e6eaf"
+  ],
+  [
+   1021,
+   "73184038ceb0a07a087f6cf6540aadf1bda48b97adbfd825e79b62e0eba6b9ef"
+  ],
+  [
+   1069,
+   "2ab5a9ef6b3bca838d182d3d6503a0714d8e4210dd81bc4fba3ff547f701a994"
+  ],
+  [
+   1117,
+   "b83ea65c3f3902c496ad8e37a6c019b427a33508ea34287e2a3b4e53e4c5f373"
+  ],
+  [
+   1165,
+   "ff94000dc18d5bdeeba1c20e03387283ad3ed7bbde9f832b959c31d2fb330b93"
+  ]
+ ],
+ "source_hash": "d6fa66d5c910cba5a17f8a8f9eacf40b550ec33d0898f5f8bc472053c4ec3062",
+ "task": {
+  "id": "sfr_671101_3_1200",
+  "seed": 671101,
+  "r": 3,
+  "N": 1200,
+  "method": "sfr",
+  "gap": 48
+ }
+}

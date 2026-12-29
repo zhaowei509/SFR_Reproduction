@@ -1,0 +1,44 @@
+[
+ {
+  "name": "p0_d3_w1280_l3_s974025",
+  "dim": 3,
+  "width": 1280,
+  "depth": 3,
+  "steps": 45000,
+  "seed": 974025,
+  "eps": 1000.0,
+  "scale": 1000.0,
+  "ic": 512,
+  "bulk": 1536,
+  "lr": 0.001,
+  "gamma": 0.96,
+  "decay_every": 450,
+  "interval": 5000,
+  "resample": 5000,
+  "snapshots": [
+   15000,
+   30000
+  ]
+ },
+ {
+  "name": "p1_d3_w1280_l3_s974025",
+  "dim": 3,
+  "width": 1280,
+  "depth": 3,
+  "steps": 45000,
+  "seed": 974025,
+  "eps": 1000.0,
+  "scale": 1000.0,
+  "ic": 512,
+  "bulk": 1536,
+  "lr": 0.00035,
+  "gamma": 0.96,
+  "decay_every": 450,
+  "interval": 5000,
+  "resample": 5000,
+  "snapshots": [
+   15000,
+   30000
+  ]
+ }
+]

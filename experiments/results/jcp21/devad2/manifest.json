@@ -1,0 +1,123 @@
+{
+ "source": {
+  "cross/sdtm_run.py": "374107ff1f99bf66a19b6333e75994fab6dde0c682b7e72674add615fd3b272b",
+  "cross/sdtm_omp.py": "b196fd86be58b1dd0ad4661650d9855db6a282129317a3e69935766d1bc9b3fc",
+  "cross/residual_omp.py": "b9ffbc27cc9fce84b8ef9a9895f20bce1425e68646b3ec74284c492da557c9d8",
+  "cross/jcp21/ddad.py": "0e660d9f45e91c527c047ee196a5c47f09aed078191cdea8e32f0b8c6319230f",
+  "cross/reference.py": "2a1182664167b5276d1794ae3eef66a26a383c39007c89c70ef945e06f898ba9",
+  "cross/jcp21/benchmark.py": "8458569bf4ef9ad0f5bd12f97106e3e0a4d490a77c3eb4f7c7ad90aa7d4fbd93",
+  "cross/jcp21/second_start.py": "5ab02392a3aac8d87f80a3f5aa91b062f97eb04b4a7c12db7e487d52fa4124f6",
+  "cross/jcp21/study.py": "2d8ba46b06b6377bfe55e110ebe5cbba30edea048415864910e713047eeaaeb3"
+ },
+ "plan": [
+  {
+   "id": "ddad_541221_500",
+   "solver": "ddad",
+   "seed": 541221,
+   "N": 500
+  },
+  {
+   "id": "ddad_541221_1000",
+   "solver": "ddad",
+   "seed": 541221,
+   "N": 1000
+  },
+  {
+   "id": "ddad_541222_500",
+   "solver": "ddad",
+   "seed": 541222,
+   "N": 500
+  },
+  {
+   "id": "ddad_541222_1000",
+   "solver": "ddad",
+   "seed": 541222,
+   "N": 1000
+  }
+ ],
+ "tests": {
+  "fd": -0.11551020671851653,
+  "gradient": -0.11551020644884569,
+  "local_errors": [
+   0.00011931192195361288,
+   1.5063408600541822e-05,
+   1.8923466484606526e-06
+  ],
+  "derivatives": "complex step",
+  "qr": "independent SVD",
+  "first": [
+   2.2894569854111247e-05,
+   2.8618212316941485e-06,
+   3.577276537078437e-07
+  ],
+  "cole_hopf_max": 1.9012569296705806e-15,
+  "ac_odd_max": 1.5543122344752192e-15,
+  "transport_alt": 3.3306690738754696e-16,
+  "transport_pde": 4.408103815583578e-15,
+  "shear_invariant": 1.1102230246251565e-16,
+  "endpoint": 1.8765790500035805e-16,
+  "solver": "18afadce4cd44f09bd7777063f7a0676905ca09dab24a5fcb93c4ca6ea2b7905",
+  "torch": "2.4.1+cu121",
+  "gpu": "NVIDIA GeForce RTX 4060 Ti",
+  "cpu": "Intel64 Family 6 Model 191 Stepping 2, GenuineIntel",
+  "scipy": "1.15.2",
+  "numpy": "2.1.2",
+  "options": {
+   "m": 700,
+   "n": 1500,
+   "r0": 4.0,
+   "lo": 0.25,
+   "hi": 150.0,
+   "boundary": 100.0,
+   "lr": 0.5,
+   "adam_steps": 15,
+   "ridge": 1e-07,
+   "adam_eps": 1e-08,
+   "tauk": 0.5,
+   "taul": 0.5,
+   "eps": 2e-14,
+   "start": "trapezoidal diffusion and explicit midpoint advection",
+   "scheme": "IMEX BDF2 explicit nonlinear extrapolation",
+   "nodes": "uniform interior",
+   "rank": "eps*max(shape)*abs(R11)",
+   "device": "cuda+single-thread CPU"
+  }
+ },
+ "started": 1797745352.4243844,
+ "status": "complete",
+ "runs": [
+  {
+   "status": "completed",
+   "est": 5.638807209226255e-05,
+   "seconds": 96.63682490005158,
+   "updates": 110,
+   "id": "ddad_541221_500",
+   "sha": "d4c9ffebc740d1c4f9cd6468494a02d0c9952165e80be7901fb968f1bd153e78"
+  },
+  {
+   "status": "completed",
+   "est": 1.6516234553266928e-05,
+   "seconds": 113.28234249993693,
+   "updates": 129,
+   "id": "ddad_541221_1000",
+   "sha": "d65e0482c2b0182b76bc26f0b18cebd72e5b8f500e3f6971d95fdf3775bb5589"
+  },
+  {
+   "status": "completed",
+   "est": 5.580576444436926e-05,
+   "seconds": 99.66180640005041,
+   "updates": 114,
+   "id": "ddad_541222_500",
+   "sha": "ff6ea244563045805101e27f897f5bc0053c7d8879efb9381f761ffac848ff9d"
+  },
+  {
+   "status": "completed",
+   "est": 1.4307265204398415e-05,
+   "seconds": 112.90927309996914,
+   "updates": 126,
+   "id": "ddad_541222_1000",
+   "sha": "02a8fb586c8a8c3b4299dcff418221c0b421cc93b3bbb8b18a1d76d9867eeab1"
+  }
+ ],
+ "finished": 1797745775.1262112
+}

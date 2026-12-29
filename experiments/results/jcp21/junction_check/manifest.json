@@ -1,0 +1,88 @@
+{
+ "source": {
+  "cross/jcp21/junction_check.py": "69da1066d248293409b6c7433fa5efc5e46559d5c422b29695cd2a468ccac6c6",
+  "cross/jcp21/junction.py": "2265c6e5382da248df919e95e09fbdccf13232808cac64e83375fc29efa69e7a",
+  "cross/jcp21/junction_ref.py": "3c4b54462b65856cb6ca4540eac61e1c9d9cf5e7b720f5a7b18a542334f3e9fe",
+  "cross/geometry19/flower.py": "a5314bff1bb93105d87b3de49b88f5756bfea277ae2e1445ac7d5ea72209a845",
+  "cross/jcp21/study.py": "2d8ba46b06b6377bfe55e110ebe5cbba30edea048415864910e713047eeaaeb3"
+ },
+ "plan": [
+  {
+   "id": "sfr_872401_1.2_1000",
+   "method": "sfr",
+   "seed": 872401,
+   "r": 1.2,
+   "N": 1000,
+   "gap": 20
+  },
+  {
+   "id": "sfr_872401_1.2_2000",
+   "method": "sfr",
+   "seed": 872401,
+   "r": 1.2,
+   "N": 2000,
+   "gap": 40
+  },
+  {
+   "id": "sfr_872402_1.2_1000",
+   "method": "sfr",
+   "seed": 872402,
+   "r": 1.2,
+   "N": 1000,
+   "gap": 20
+  },
+  {
+   "id": "sfr_872402_1.2_2000",
+   "method": "sfr",
+   "seed": 872402,
+   "r": 1.2,
+   "N": 2000,
+   "gap": 40
+  }
+ ],
+ "tests": {
+  "q": 384,
+  "coarse": 192,
+  "mass": 1.7763568394002505e-15,
+  "derivative": 1.5543122344752192e-15,
+  "grid_error": [
+   1.1102230246251565e-16,
+   1.887379141862766e-15,
+   1.887379141862766e-15
+  ],
+  "truth_sha": "431e701c101f381ef0ed369bc155013470c136328d2817f028d164a9a2ac62bb"
+ },
+ "started": 1797748076.7528727,
+ "status": "complete",
+ "runs": [
+  {
+   "status": "completed",
+   "est": 0.0002440142845189424,
+   "updates": 40,
+   "id": "sfr_872401_1.2_1000",
+   "sha": "307dfe2e47d53ec09c33be4956aab3b170b3a1ef50d67033445cef41f6279899"
+  },
+  {
+   "status": "completed",
+   "est": 0.0004491660913712046,
+   "updates": 38,
+   "id": "sfr_872401_1.2_2000",
+   "sha": "413209c587226899534ac305652fe629037b5432cd54fc3c85418391725fddf5"
+  },
+  {
+   "status": "completed",
+   "est": 0.0002180771368409331,
+   "updates": 39,
+   "id": "sfr_872402_1.2_1000",
+   "sha": "8d5648e97a438bfbdaca33b94c3c3ce005c93b15e8126cc358930738f32f63f4"
+  },
+  {
+   "status": "completed",
+   "est": 0.00039584496489241533,
+   "updates": 38,
+   "id": "sfr_872402_1.2_2000",
+   "sha": "3d4c091a6bda6f549bcc489946b22acfdf4b04c462ece7cb653a41e317230cd1"
+  }
+ ],
+ "finished": 1797748153.0697875
+}

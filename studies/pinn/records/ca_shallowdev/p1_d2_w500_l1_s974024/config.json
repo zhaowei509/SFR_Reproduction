@@ -1,0 +1,48 @@
+{
+ "task": {
+  "name": "p1_d2_w500_l1_s974024",
+  "dim": 2,
+  "width": 500,
+  "depth": 1,
+  "steps": 45000,
+  "seed": 974024,
+  "eps": 1000.0,
+  "scale": 1000.0,
+  "ic": 512,
+  "bulk": 1536,
+  "lr": 0.0007,
+  "gamma": 0.96,
+  "decay_every": 450,
+  "interval": 5000,
+  "resample": 5000,
+  "snapshots": [
+   15000,
+   30000
+  ]
+ },
+ "checks": {
+  "2d1": {
+   "gradient": 1.1102230246251565e-16,
+   "tangent": 5.551115123125783e-16,
+   "gradient32": 2.9802322387695312e-08,
+   "first_update32": 2.3283064365386963e-10
+  },
+  "3d1": {
+   "gradient": 1.1102230246251565e-16,
+   "tangent": 3.3306690738754696e-16,
+   "gradient32": 5.960464477539063e-08,
+   "first_update32": 5.820766091346741e-11
+  }
+ },
+ "gpu": "NVIDIA GeForce RTX 4060 Ti",
+ "torch": "2.4.1+cu121",
+ "source": {
+  "ca_run.py": "fe0a303eefdbf2e5b32d55f2cd6a49de0fc69ef6a5a93c299c296c462412fdec",
+  "ca_core.py": "4d1b3a4bcc0c8c8fa8ab5543b565877b9a2f4fa6d8437c1234d6270253da5f72",
+  "ca_opt.py": "2f197491e7f6f42839db3336106e083f45cb32f54ccd52c8a651c1feab1b9e37",
+  "periodic_ref.py": "f35c9edfa2f7869f9bd7fa24a23816030bcdd43f895bc7af1fe8768d38b030e0",
+  "verify_variant.py": "182d98ad450a96755691f1c96a1bf26192030f4475bb3d3c30d41b50df6fecc4",
+  "p2.json": "d5d3265b45186eff1fc7fbd9106657ad5f7f101c47e561f9889d3cb7a0d1cb65",
+  "p3.json": "44ab5be01309163d34cd70834649a23de0988fd7a43c358ed31eb2a4caf5ef26"
+ }
+}

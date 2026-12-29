@@ -1,0 +1,14 @@
+# Python 3.10. Install a matching PyTorch wheel separately for the target GPU.
+# The recorded environment is experiments/solver/environment.json.
+-r requirements-plots.txt
+omegaconf==2.3.0
+pyDOE==0.3.8
+pytz
+psutil
+scikit-learn>=1.5
+sympy
+PyYAML
+colorama
+imageio
+Pillow
+tqdm

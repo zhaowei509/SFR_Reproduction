@@ -1,0 +1,28 @@
+{
+ "policy": "Final three unweighted validation scores, median of PDE + 1000 IC",
+ "source": "ca_deepdev2",
+ "records": [
+  [
+   0.013005665668970323,
+   0.001,
+   [
+    0.017747380520177103,
+    0.013005665668970323,
+    0.01064390991291475
+   ],
+   "7fc0aaa7d3ff46b2aa1c7b82694279a19c4c65880eeea0b23dab8534fa91ec48"
+  ],
+  [
+   0.015231693152145453,
+   0.00035,
+   [
+    0.020241545627868618,
+    0.015231693152145453,
+    0.012591083939241798
+   ],
+   "a760d25f166d280c2d0cdfc2a3e037d08c24687267686dc8d703fd524a4576e1"
+  ]
+ ],
+ "lr": 0.001,
+ "frozen": "fb6b9555da9bfdeaecf22669a9dab08d9c5196f3a300bdeacc5fd0b6302b9ce7"
+}

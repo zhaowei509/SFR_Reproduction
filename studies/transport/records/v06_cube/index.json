@@ -1,0 +1,766 @@
+{
+  "tests": {
+    "pde": [
+      4.440892098500626e-16,
+      6.661338147750939e-16,
+      6.439293542825908e-15,
+      3.608224830031759e-14
+    ],
+    "gradient": [
+      2.1289681129132987e-10,
+      3.2430413909878553e-10,
+      6.871083702009173e-10,
+      9.628184027832276e-09
+    ],
+    "characteristics": [
+      4.440892098500626e-16,
+      1.0269562977782698e-15,
+      4.440892098500626e-15,
+      1.8984813721090177e-14
+    ],
+    "periodic": [
+      1.27675647831893e-15,
+      1.1657341758564144e-15,
+      2.1094237467877974e-15,
+      1.9984014443252818e-15
+    ],
+    "jet": [
+      1.8203614548718837e-16,
+      1.4025217704760478e-15,
+      6.930634308281384e-14,
+      1.5523726305394879e-12,
+      5.116154945125924e-11
+    ],
+    "local": [
+      {
+        "t": 0.31,
+        "errors": [
+          [
+            7.030699943187148e-09,
+            3.966815400513715e-07
+          ],
+          [
+            2.1114229492213366e-10,
+            1.1387363965884272e-08
+          ],
+          [
+            6.462405805425845e-12,
+            3.388677285924293e-10
+          ],
+          [
+            1.9953099635455355e-13,
+            1.0318227806782837e-11
+          ],
+          [
+            6.1476769299453725e-15,
+            3.1702075510729505e-13
+          ],
+          [
+            7.952245635699938e-16,
+            1.1489206507118573e-14
+          ]
+        ],
+        "observed": [
+          5.03000044336441,
+          5.0244740980816225
+        ],
+        "interval": [
+          1,
+          3
+        ],
+        "slopes": [
+          [
+            5.057380818448465,
+            5.12247553715081
+          ],
+          [
+            5.03000044336441,
+            5.070567758271993
+          ],
+          [
+            5.017386561218908,
+            5.037455142092361
+          ],
+          [
+            5.020427719489455,
+            5.0244740980816225
+          ],
+          [
+            2.9506071252482697,
+            4.786226227646588
+          ]
+        ]
+      },
+      {
+        "t": 0.64,
+        "errors": [
+          [
+            3.0874705352486334e-09,
+            1.5697322191945627e-07
+          ],
+          [
+            9.754897728412661e-11,
+            4.8821696467757755e-09
+          ],
+          [
+            3.06967194052945e-12,
+            1.5434219821935307e-10
+          ],
+          [
+            9.625122245476967e-14,
+            4.8671675089692025e-12
+          ],
+          [
+            3.178859825179971e-15,
+            1.5372857656601678e-13
+          ],
+          [
+            1.7169453536931228e-15,
+            9.70429186384111e-15
+          ]
+        ],
+        "observed": [
+          4.9899703610943025,
+          4.986906320948214
+        ],
+        "interval": [
+          1,
+          2
+        ],
+        "slopes": [
+          [
+            4.984154810906861,
+            5.006852233267372
+          ],
+          [
+            4.9899703610943025,
+            4.983317963388412
+          ],
+          [
+            4.995135807082011,
+            4.986906320948214
+          ],
+          [
+            4.920223558007671,
+            4.9846251501361705
+          ],
+          [
+            0.8886652783786938,
+            3.9856186207029567
+          ]
+        ]
+      },
+      {
+        "t": 1.0,
+        "errors": [
+          [
+            1.4008126549338923e-09,
+            7.208723020230514e-08
+          ],
+          [
+            4.3790448763023933e-11,
+            2.2253572531625086e-09
+          ],
+          [
+            1.3690009523396136e-12,
+            6.94947642011489e-11
+          ],
+          [
+            4.435726068970867e-14,
+            2.182193281766111e-12
+          ],
+          [
+            5.336872421525959e-15,
+            7.295183834499906e-14
+          ],
+          [
+            7.116873900921713e-15,
+            1.1819119776522076e-14
+          ]
+        ],
+        "observed": [
+          4.999420879242459,
+          4.993053492794195
+        ],
+        "interval": [
+          1,
+          2
+        ],
+        "slopes": [
+          [
+            4.999503977460996,
+            5.017634851424563
+          ],
+          [
+            4.999420879242459,
+            5.000988863047287
+          ],
+          [
+            4.947809366256714,
+            4.993053492794195
+          ],
+          [
+            3.0551038446382894,
+            4.902690746140592
+          ],
+          [
+            -0.4152491500880422,
+            2.6258217382286024
+          ]
+        ]
+      }
+    ],
+    "omp": "native OMP support and independent original-matrix least-squares test passed",
+    "reference": "b4848afc155c92a3eeb472aac1575cd5751cc0e691f04b93aa14dab229974943",
+    "grad": "87f52ea5daa02dcd5addd1959bf2ee1920ea4aef09f99dfbf9bc06a3a57984c0",
+    "device": "NVIDIA GeForce RTX 4060 Ti",
+    "torch": "2.4.1+cu121"
+  },
+  "version": "3.10.15 | packaged by Anaconda, Inc. | (main, Oct  3 2024, 07:22:19) [MSC v.1929 64 bit (AMD64)]",
+  "manifest_sha": "48449c68b14753b45ee56c7067cd1cd0e87fb9ab43cc3c479a88e57ca5ecc673",
+  "source": {
+    "jcp21/study.py": "2d8ba46b06b6377bfe55e110ebe5cbba30edea048415864910e713047eeaaeb3",
+    "solver/stage.py": "cf7030d2b7a41658c23c33e901b384d0cff0a1c922943928fbcbb210debd3756",
+    "solver/periodic.py": "1e8f13681a8d2fabae3638a594720343eb3a9cc27f99a3af2c63df72b9a33562",
+    "jcp21/junction.py": "2265c6e5382da248df919e95e09fbdccf13232808cac64e83375fc29efa69e7a",
+    "jcp21/junction_ref.py": "3c4b54462b65856cb6ca4540eac61e1c9d9cf5e7b720f5a7b18a542334f3e9fe",
+    "geometry19/flower.py": "a5314bff1bb93105d87b3de49b88f5756bfea277ae2e1445ac7d5ea72209a845",
+    "solver/periodic_ref.py": "f35c9edfa2f7869f9bd7fa24a23816030bcdd43f895bc7af1fe8768d38b030e0",
+    "solver/verify_variant.py": "182d98ad450a96755691f1c96a1bf26192030f4475bb3d3c30d41b50df6fecc4"
+  },
+  "config_sha": "d2a3fc722d39c25b54769e69af5bf078c20a1f07a70403e0fc8b4978d3697e35",
+  "receipt_sha": "39c172de85902cf3f1822eb088fdc23203bac396d540f15a2e4143ce316d1361",
+  "stage": "stage.py",
+  "audit": "verify_variant.py",
+  "config": {
+    "adapter": "periodic",
+    "stage": "confirm",
+    "arms": [
+      "SFR_fast",
+      "Fixed_wide"
+    ]
+  },
+  "rows": [
+    {
+      "id": "sfr_946901_r0d5_w800_N500_n4096_k800_s0d3_t1em14_m30",
+      "sha": "b4db2f78d2494d7669808244d5d14de6048c074696ce8236224c31dd013f4de9",
+      "raw_sha": "121d3866b9e0c7c950cd5e845448180e8f9751dbb391f90d37b8ab953dfc7ea9",
+      "relative_metric_gaps": [
+        6.661338147750939e-16,
+        8.104628079763643e-15,
+        2.97761815204467e-13
+      ],
+      "prediction_gaps": [
+        2.4479511470041726e-15,
+        2.1595524719843934e-14
+      ],
+      "snapshot": {
+        "prefix": "n003",
+        "params": "3301b33f175340f5fb42340a012bdbb3f81fc4b2ff500ba02e14ca5b8771c4cf",
+        "coeff": "a196cb67e6e94a9e22d48318968d457511af39a6c249d0efc0750c381c313f1e",
+        "steps": [
+          0,
+          125,
+          250,
+          375,
+          500
+        ]
+      }
+    },
+    {
+      "id": "fixed_946901_r0d15_w3000_N500_n8192",
+      "sha": "41e0a4b05450f69811aeac00c416ce8dac2b4a9ddff4e60277fd310b6b00dc49",
+      "raw_sha": "e0663213655cb8b7506e2d7171e91eb0db117805085b6baf6a525569befb4043",
+      "relative_metric_gaps": [
+        1.1102230246251565e-16,
+        8.881784197001252e-16,
+        1.1164402735630574e-12
+      ],
+      "prediction_gaps": [
+        4.971122720655725e-16,
+        3.2420067747019157e-06
+      ],
+      "snapshot": {
+        "prefix": "n004",
+        "params": "d47f537f449b188dc0c467b3a2c6f437b1c6f8da089485febe21e50fb0356c62",
+        "coeff": "e91859a81285e312711ce27c7f44d40fff70fb467841696cec3c973f1cc2d231",
+        "steps": [
+          0,
+          125,
+          250,
+          375,
+          500
+        ]
+      }
+    },
+    {
+      "id": "sfr_946902_r0d5_w800_N500_n4096_k800_s0d3_t1em14_m30",
+      "sha": "fd72ec3cb82f1eed40956ee78337983220e9439ab895be1684d9a75a325feecb",
+      "raw_sha": "75ecafcde93021228757eb1ec12ade92955f2abe31de461388488f041f4dbbcd",
+      "relative_metric_gaps": [
+        7.771561172376096e-16,
+        9.880984919163893e-15,
+        8.291145547900669e-13
+      ],
+      "prediction_gaps": [
+        2.2251918583344837e-15,
+        2.1935762386875016e-14
+      ],
+      "snapshot": {
+        "prefix": "n007",
+        "params": "1059e82ccf31ba33a345dfd6d89a009df5a42fc283ca36bc2de368436ac5908f",
+        "coeff": "e2ee4e0bb71db6135cf000b5f3abd206845bc653fb685e78ad44d3927f69c382",
+        "steps": [
+          0,
+          125,
+          250,
+          375,
+          500
+        ]
+      }
+    },
+    {
+      "id": "fixed_946902_r0d15_w3000_N500_n8192",
+      "sha": "3354e558a4cb0434e07cef733ad5d85a68b97a99f7224f5e5cd15b34357ddfee",
+      "raw_sha": "45c785062d743d7d2f0b6b95b9d883be9437a64a3daef970a7835f897119cc53",
+      "relative_metric_gaps": [
+        1.1102230246251565e-16,
+        1.3322676295501878e-15,
+        8.715250743307479e-13
+      ],
+      "prediction_gaps": [
+        4.937836649601297e-16,
+        2.9427754999024943e-06
+      ],
+      "snapshot": {
+        "prefix": "n008",
+        "params": "8a0f6a8a505cd4ba6c969ab81444ff83fed29011a5a2f877ef84b74eba59d847",
+        "coeff": "8fdcb4b7590846b4f29fec7fcd18d73bc57ca0f95754942bfd0b4794b9d32c8a",
+        "steps": [
+          0,
+          125,
+          250,
+          375,
+          500
+        ]
+      }
+    },
+    {
+      "id": "sfr_946903_r0d5_w800_N500_n4096_k800_s0d3_t1em14_m30",
+      "sha": "fcc251b9b7a5788aea363d3fab4fad9a9575b890a1548c884c1fa83c82151161",
+      "raw_sha": "fe73ad4226da9e31da0bcb51a7f8113224dae87b038fbf3254a7cd9449a0653a",
+      "relative_metric_gaps": [
+        6.661338147750939e-16,
+        5.88418203051333e-15,
+        1.3422596367718143e-13
+      ],
+      "prediction_gaps": [
+        1.2511609453224666e-15,
+        2.4057171250204776e-14
+      ],
+      "snapshot": {
+        "prefix": "n011",
+        "params": "e79cfdb931a213c9f0ece8fd319cfb4bf023fb9907376682de6492f75ea88343",
+        "coeff": "86625362268f0fb644dbd77993ec98551b1c782501373c3c31306257b4788577",
+        "steps": [
+          0,
+          125,
+          250,
+          375,
+          500
+        ]
+      }
+    },
+    {
+      "id": "fixed_946903_r0d15_w3000_N500_n8192",
+      "sha": "99e4ecee17093b73bb3abe80d6ff0b475596ca50d2425510e9617e4ffccbea92",
+      "raw_sha": "eedfdfd1975c9aaeb042f3b52f43dd82c77babb276fe0a7ec953154504b3058e",
+      "relative_metric_gaps": [
+        0.0,
+        8.881784197001252e-16,
+        9.954259638789154e-13
+      ],
+      "prediction_gaps": [
+        5.027820355488288e-16,
+        3.1856631841613247e-06
+      ],
+      "snapshot": {
+        "prefix": "n012",
+        "params": "0703f04ba310026e167534d6ebeb34c0442ad352c4e63cf6cfa4d2fd47d13597",
+        "coeff": "56fa4428e35566e3eed1398be67a1d655ff15e1b0c5fa14c4e2caf21fee07969",
+        "steps": [
+          0,
+          125,
+          250,
+          375,
+          500
+        ]
+      }
+    },
+    {
+      "id": "sfr_946904_r0d5_w800_N500_n4096_k800_s0d3_t1em14_m30",
+      "sha": "4d3829c5ad4a7fa6e81917d3a4bab5d67e140d9a873f1886f7396f6678a44540",
+      "raw_sha": "be26aee6b6247acbcd3a9c2e53ca95280be083f047ab33852dc4b87a8fba0dd7",
+      "relative_metric_gaps": [
+        6.661338147750939e-16,
+        6.661338147750939e-15,
+        1.7830181775480014e-13
+      ],
+      "prediction_gaps": [
+        1.7723171928796769e-15,
+        1.4423452636732573e-14
+      ],
+      "snapshot": {
+        "prefix": "n015",
+        "params": "8fc6e8915a3a9d08d4d9140d01a28fd7f74cf206f188080746e19d7386651cdd",
+        "coeff": "cf853dc6a81f93d63041407e194eee703a9cc5da671554adfa71daf374f05c76",
+        "steps": [
+          0,
+          125,
+          250,
+          375,
+          500
+        ]
+      }
+    },
+    {
+      "id": "fixed_946904_r0d15_w3000_N500_n8192",
+      "sha": "5d315c7dfa7fb828d533e43df3f2bcae26fd24367ce6425294c7bf0378db0dda",
+      "raw_sha": "3dea12559790b4c6dffe597ae472e2ca1ad2f7b9e572436f98a4ba89d271e5af",
+      "relative_metric_gaps": [
+        0.0,
+        1.2212453270876722e-15,
+        1.0107470416187425e-12
+      ],
+      "prediction_gaps": [
+        4.548446246272811e-16,
+        2.5610245321469227e-06
+      ],
+      "snapshot": {
+        "prefix": "n016",
+        "params": "c8f9dcff20fafec9af2f495bdb5f245934daf6b2077351f6465a37bc66fb13c3",
+        "coeff": "9dbe102339ba6ffce42c7753e8c9e930fad85b3f751bfff913985ddcf8aa3dd7",
+        "steps": [
+          0,
+          125,
+          250,
+          375,
+          500
+        ]
+      }
+    },
+    {
+      "id": "fixed_946905_r0d15_w3000_N500_n8192",
+      "sha": "35710bb7371c57434006aed32432169f19fd46d5e8068b1ff5d7c0e8c07ad2d8",
+      "raw_sha": "5fd4ddafa92b550b0ca158fb4d7e1b41cc2bbd3221d96d7f86d6194600f3247c",
+      "relative_metric_gaps": [
+        0.0,
+        1.3322676295501878e-15,
+        7.769340726326845e-13
+      ],
+      "prediction_gaps": [
+        4.885245398779015e-16,
+        2.3935388172522385e-06
+      ],
+      "snapshot": {
+        "prefix": "n020",
+        "params": "acb6c09fc598c04b21e7e8a9a58985322e22a23a25a4e3bf9d81cbfae800a677",
+        "coeff": "ddd268cd835c702949f4afee89539fe6ca5e0351faad0ebb37140e7d501f6e5b",
+        "steps": [
+          0,
+          125,
+          250,
+          375,
+          500
+        ]
+      }
+    },
+    {
+      "id": "sfr_946905_r0d5_w800_N500_n4096_k800_s0d3_t1em14_m30",
+      "sha": "5fe1c258820149df6f9ce118d930eea67a966a91ede92091aae25644183aa1bb",
+      "raw_sha": "7343b3e7e6de79cf4d7bf3583eb189c96641c5bbfe40fed043d164731f9fb5da",
+      "relative_metric_gaps": [
+        6.661338147750939e-16,
+        7.549516567451064e-15,
+        3.381739333008227e-13
+      ],
+      "prediction_gaps": [
+        3.6067051739904386e-15,
+        3.392584020292281e-14
+      ],
+      "snapshot": {
+        "prefix": "n024",
+        "params": "a0b4f9f88bf9a7c6d5633cb6c70d2e5aa8e3c543f1e911be636e67dbfb37d72a",
+        "coeff": "13ea4560eb55f582e6ecb41d44106ed7fac30cb7f610255cacd76406941193fa",
+        "steps": [
+          0,
+          125,
+          250,
+          375,
+          500
+        ]
+      }
+    },
+    {
+      "id": "fixed_946906_r0d15_w3000_N500_n8192",
+      "sha": "c19569ef9e0d87f49dfd68d4508c90c9ec505892b4b6d5a668271d6204b1a100",
+      "raw_sha": "df5bb86b01d0df7410b514590a0e2c5f694761d7ddf7e98b48c2e632ea82563d",
+      "relative_metric_gaps": [
+        0.0,
+        1.1102230246251565e-15,
+        9.989786775577159e-13
+      ],
+      "prediction_gaps": [
+        6.169832117826479e-16,
+        2.9253623143709846e-06
+      ],
+      "snapshot": {
+        "prefix": "n025",
+        "params": "4a7eb246aa80ac4a01d1d9fe52029aa7ff7b49b00283800c9a5dec7e9f99198d",
+        "coeff": "2837b7e14dce960f44790784edc022879985e53eb829efc0022d19602553a50b",
+        "steps": [
+          0,
+          125,
+          250,
+          375,
+          500
+        ]
+      }
+    },
+    {
+      "id": "sfr_946906_r0d5_w800_N500_n4096_k800_s0d3_t1em14_m30",
+      "sha": "f88004a4c4c40188224178cd0457e0dac5ebd33c51b7ea8c14254c6e4a61e91c",
+      "raw_sha": "e3d463f0ea8e965296941c1a199de16c24190ac962aa3f815872e0235d498847",
+      "relative_metric_gaps": [
+        8.881784197001252e-16,
+        6.8833827526759706e-15,
+        1.1933787291695808e-12
+      ],
+      "prediction_gaps": [
+        2.974593022078996e-15,
+        3.667080070698576e-14
+      ],
+      "snapshot": {
+        "prefix": "n026",
+        "params": "b8ecaf323762640e6fd0c173df66718ed16639ee5af62c9b2f84d18a0977d872",
+        "coeff": "bb42a79cbdf20de3ac864ab1a04a2dc6b4c9c342ca254cb448eaafe34a807560",
+        "steps": [
+          0,
+          125,
+          250,
+          375,
+          500
+        ]
+      }
+    },
+    {
+      "id": "sfr_946907_r0d5_w800_N500_n4096_k800_s0d3_t1em14_m30",
+      "sha": "3cfaebff92a38ec4f96b2c27eb0d2bfb25c4c1aced66df10c584a9db19ce0556",
+      "raw_sha": "9656802397db9d2d3e7aafba01202f5394162e60bee73c4aac1cc8f5fa7ae1ea",
+      "relative_metric_gaps": [
+        5.551115123125783e-16,
+        1.0103029524088925e-14,
+        4.884981308350689e-14
+      ],
+      "prediction_gaps": [
+        2.603217877401377e-15,
+        9.54871996143638e-15
+      ],
+      "snapshot": {
+        "prefix": "n030",
+        "params": "3de4d22ddc1ea1fe814174012f2be8bce2d1e61f55f6e7ebe2a789e935aef2d5",
+        "coeff": "37af7df4fd190aa3d977a0324f1eb18c1206a811bf07cc5f4497837d513c2304",
+        "steps": [
+          0,
+          125,
+          250,
+          375,
+          500
+        ]
+      }
+    },
+    {
+      "id": "fixed_946907_r0d15_w3000_N500_n8192",
+      "sha": "ea3adf14cc06bc995321662c962d8e80795e399033a69bb4c8d64a24e781724f",
+      "raw_sha": "dc452bf4c1a91a0d7c86c123c7b1a8799ab828c39ce6ef1bd5510df2adbf67f3",
+      "relative_metric_gaps": [
+        0.0,
+        8.881784197001252e-16,
+        1.177280495312516e-12
+      ],
+      "prediction_gaps": [
+        4.680080042398366e-16,
+        3.2594413300953305e-06
+      ],
+      "snapshot": {
+        "prefix": "n034",
+        "params": "dd6f40fef1d89b7d899603a07e34d3a80a118d266ae9e6f0aa2da56d462f5f1e",
+        "coeff": "8594166bfd94fbe9a05909aa99a95d8982d4c8dfc990df6d61a1320a0861a1eb",
+        "steps": [
+          0,
+          125,
+          250,
+          375,
+          500
+        ]
+      }
+    },
+    {
+      "id": "fixed_946908_r0d15_w3000_N500_n8192",
+      "sha": "c96622f6c5d66d0bcffc44a8a077f03cb3e40c731a8d5c9869014c1c2c294123",
+      "raw_sha": "7aa7fdd719d12f21a8933b3df975d6dfce7f3ed4df88b9e3b6d02ab0c1cfdc7c",
+      "relative_metric_gaps": [
+        1.1102230246251565e-16,
+        8.881784197001252e-16,
+        1.0131895322729179e-12
+      ],
+      "prediction_gaps": [
+        6.560226166495439e-16,
+        1.965130044991988e-06
+      ],
+      "snapshot": {
+        "prefix": "n038",
+        "params": "c4edbb22cdda8f7ddf833d4263a6c6cc136057090209260bb98133009e055de2",
+        "coeff": "b3ed4491e301050261dcf256619e679ce9b452b8a25877f254b045a9c5e66edc",
+        "steps": [
+          0,
+          125,
+          250,
+          375,
+          500
+        ]
+      }
+    },
+    {
+      "id": "sfr_946908_r0d5_w800_N500_n4096_k800_s0d3_t1em14_m30",
+      "sha": "af5b74ec3bd2654b01c695aa5a49db0c0d967b7382576e49f5e036ffcdde708e",
+      "raw_sha": "ef228c7bacd4f90dbc2797c059a3aeb97ba0b71580ca38517ebd91af4c890cc7",
+      "relative_metric_gaps": [
+        6.661338147750939e-16,
+        5.995204332975845e-15,
+        6.035172361862351e-13
+      ],
+      "prediction_gaps": [
+        1.745138175462055e-15,
+        1.3819362642569815e-14
+      ],
+      "snapshot": {
+        "prefix": "n039",
+        "params": "616216e19df1494cc3633904704ca2e62fb356801900b23fdefe8f98b24947bb",
+        "coeff": "0c22bd2314004e52f4bff7d92d606402632672101c0054221436e0fb21b3959d",
+        "steps": [
+          0,
+          125,
+          250,
+          375,
+          500
+        ]
+      }
+    },
+    {
+      "id": "fixed_946909_r0d15_w3000_N500_n8192",
+      "sha": "7e3cae592d44ad1745d4680059b621ac6efa40770d01c531d69092ea08f2b9cf",
+      "raw_sha": "1d75cf074f37a36eb93de329fbb4fde0f616d7760330776cfe7949844ce4dfa6",
+      "relative_metric_gaps": [
+        0.0,
+        9.992007221626409e-16,
+        8.637535131583718e-13
+      ],
+      "prediction_gaps": [
+        6.327693374104977e-16,
+        2.3187560600674573e-06
+      ],
+      "snapshot": {
+        "prefix": "n042",
+        "params": "93d1aeff1055286bcc4e93a540c77b7b57e0fe086b22e09359ea6d6e99d2bcf4",
+        "coeff": "ae4d537f26737688139b29189f49100a3e58a812ddb34e375cbf1b67dc927765",
+        "steps": [
+          0,
+          125,
+          250,
+          375,
+          500
+        ]
+      }
+    },
+    {
+      "id": "sfr_946909_r0d5_w800_N500_n4096_k800_s0d3_t1em14_m30",
+      "sha": "967d0ce162399cd51e0b9be7f082702f36b8410444c8744c03b89cd43845b896",
+      "raw_sha": "13fef52b73a5f88afbc865177e06fea28a5e185cd1f18dea4f49b25305a02220",
+      "relative_metric_gaps": [
+        7.771561172376096e-16,
+        9.658940314238862e-15,
+        3.241851231905457e-14
+      ],
+      "prediction_gaps": [
+        1.7846210846648848e-15,
+        1.6321832060260442e-14
+      ],
+      "snapshot": {
+        "prefix": "n043",
+        "params": "91aeab450d98875b08f2eba06fca5e75cadddfc8e0ff87fdd11d2e437923e858",
+        "coeff": "7cb296a2277b2fef8d6e7053f0b93047204a36bb8233df765ffbde115b6304b8",
+        "steps": [
+          0,
+          125,
+          250,
+          375,
+          500
+        ]
+      }
+    },
+    {
+      "id": "fixed_946910_r0d15_w3000_N500_n8192",
+      "sha": "bb2ecca6c5925ec8708f0c8f1c0b378514edf802a4138cb259bc5ddcd8984b5a",
+      "raw_sha": "2d4374ad1a8cc8622ae6ad521dc348690960fa3be06536033f2537375c9af882",
+      "relative_metric_gaps": [
+        0.0,
+        1.2212453270876722e-15,
+        9.423573033018329e-13
+      ],
+      "prediction_gaps": [
+        6.272403102899928e-16,
+        2.5603358694867507e-06
+      ],
+      "snapshot": {
+        "prefix": "n046",
+        "params": "4dc7fb94fba5f6e02b8744d64b8cda205b31f7c5b12a5b231debbc253dc9b9ee",
+        "coeff": "76ea0ece0d065c6ec63446d06d200a5145d481b0528b1aa84718dd673bfc3f0f",
+        "steps": [
+          0,
+          125,
+          250,
+          375,
+          500
+        ]
+      }
+    },
+    {
+      "id": "sfr_946910_r0d5_w800_N500_n4096_k800_s0d3_t1em14_m30",
+      "sha": "7896a12df51ca9ce34c6e9d6eef763e44de3a1008ffbce76e0fc006d15b66e7c",
+      "raw_sha": "08dd8f0e52d1fd55345b4b7734e677d5568a8c3bd9bd29873d2222c1ccd7a0cf",
+      "relative_metric_gaps": [
+        5.551115123125783e-16,
+        6.8833827526759706e-15,
+        2.899902540320909e-13
+      ],
+      "prediction_gaps": [
+        1.6181445699570521e-15,
+        1.7778557254499196e-14
+      ],
+      "snapshot": {
+        "prefix": "n047",
+        "params": "7a6351028b36d4e9eab592fad5d684c106c08c375a6930aee0bc9404ebf45105",
+        "coeff": "72591a29fcbf15f396c7bef369cf5ed8ce45ed81a7d7bf20e0671e076e010960",
+        "steps": [
+          0,
+          125,
+          250,
+          375,
+          500
+        ]
+      }
+    }
+  ],
+  "original_snapshot_sha": "f42e51b96d89fd03c9a9cb51d92ebd3ac696228ce5a5cadb63f7cebfcefcec7e"
+}

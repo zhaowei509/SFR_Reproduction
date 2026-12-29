@@ -1,0 +1,317 @@
+{
+ "source": {
+  "cross/sdtm_run.py": "374107ff1f99bf66a19b6333e75994fab6dde0c682b7e72674add615fd3b272b",
+  "cross/sdtm_omp.py": "b196fd86be58b1dd0ad4661650d9855db6a282129317a3e69935766d1bc9b3fc",
+  "cross/rev20/gain20.py": "ca71ea638c7375ed5855e37c1e203f5d852faedaaff2c991dc6800b47fdd8c30",
+  "cross/rev20/study.py": "2d8ba46b06b6377bfe55e110ebe5cbba30edea048415864910e713047eeaaeb3"
+ },
+ "plan": [
+  {
+   "id": "At500_142378_omp_first",
+   "state": "At500_142378_omp_first",
+   "draws": 64
+  },
+  {
+   "id": "At500_142378_omp_last",
+   "state": "At500_142378_omp_last",
+   "draws": 64
+  },
+  {
+   "id": "At500_142378_omp_middle",
+   "state": "At500_142378_omp_middle",
+   "draws": 64
+  },
+  {
+   "id": "At500_902468_omp_first",
+   "state": "At500_902468_omp_first",
+   "draws": 64
+  },
+  {
+   "id": "At500_902468_omp_last",
+   "state": "At500_902468_omp_last",
+   "draws": 64
+  },
+  {
+   "id": "At500_902468_omp_middle",
+   "state": "At500_902468_omp_middle",
+   "draws": 64
+  },
+  {
+   "id": "At500_987745_omp_first",
+   "state": "At500_987745_omp_first",
+   "draws": 64
+  },
+  {
+   "id": "At500_987745_omp_last",
+   "state": "At500_987745_omp_last",
+   "draws": 64
+  },
+  {
+   "id": "At500_987745_omp_middle",
+   "state": "At500_987745_omp_middle",
+   "draws": 64
+  },
+  {
+   "id": "Bt500_142378_omp_first",
+   "state": "Bt500_142378_omp_first",
+   "draws": 64
+  },
+  {
+   "id": "Bt500_142378_omp_last",
+   "state": "Bt500_142378_omp_last",
+   "draws": 64
+  },
+  {
+   "id": "Bt500_142378_omp_middle",
+   "state": "Bt500_142378_omp_middle",
+   "draws": 64
+  },
+  {
+   "id": "Bt500_902468_omp_first",
+   "state": "Bt500_902468_omp_first",
+   "draws": 64
+  },
+  {
+   "id": "Bt500_902468_omp_last",
+   "state": "Bt500_902468_omp_last",
+   "draws": 64
+  },
+  {
+   "id": "Bt500_902468_omp_middle",
+   "state": "Bt500_902468_omp_middle",
+   "draws": 64
+  },
+  {
+   "id": "Bt500_987745_omp_first",
+   "state": "Bt500_987745_omp_first",
+   "draws": 64
+  },
+  {
+   "id": "Bt500_987745_omp_last",
+   "state": "Bt500_987745_omp_last",
+   "draws": 64
+  },
+  {
+   "id": "Bt500_987745_omp_middle",
+   "state": "Bt500_987745_omp_middle",
+   "draws": 64
+  },
+  {
+   "id": "Tt500_142378_omp_first",
+   "state": "Tt500_142378_omp_first",
+   "draws": 64
+  },
+  {
+   "id": "Tt500_142378_omp_last",
+   "state": "Tt500_142378_omp_last",
+   "draws": 64
+  },
+  {
+   "id": "Tt500_142378_omp_middle",
+   "state": "Tt500_142378_omp_middle",
+   "draws": 64
+  },
+  {
+   "id": "Tt500_902468_omp_first",
+   "state": "Tt500_902468_omp_first",
+   "draws": 64
+  },
+  {
+   "id": "Tt500_902468_omp_last",
+   "state": "Tt500_902468_omp_last",
+   "draws": 64
+  },
+  {
+   "id": "Tt500_902468_omp_middle",
+   "state": "Tt500_902468_omp_middle",
+   "draws": 64
+  },
+  {
+   "id": "Tt500_987745_omp_first",
+   "state": "Tt500_987745_omp_first",
+   "draws": 64
+  },
+  {
+   "id": "Tt500_987745_omp_last",
+   "state": "Tt500_987745_omp_last",
+   "draws": 64
+  },
+  {
+   "id": "Tt500_987745_omp_middle",
+   "state": "Tt500_987745_omp_middle",
+   "draws": 64
+  }
+ ],
+ "tests": {
+  "solver": "18afadce4cd44f09bd7777063f7a0676905ca09dab24a5fcb93c4ca6ea2b7905",
+  "code": "sample formula and variance identity checked in the full and column coordinates, including s=1",
+  "cuda": "NVIDIA GeForce RTX 4060 Ti"
+ },
+ "started": 1797700178.325191,
+ "status": "complete",
+ "runs": [
+  {
+   "status": "ok",
+   "seconds": 22.933884699945338,
+   "id": "At500_142378_omp_first",
+   "sha": "685d92d74dbf80078fdf1c9bdc286090d53129fbdb0b85d53ad16e2bf267689c"
+  },
+  {
+   "status": "ok",
+   "seconds": 17.75283620005939,
+   "id": "At500_142378_omp_last",
+   "sha": "5aa7adc119c8630f6fae5f32d92bc1a650beb454fc8fbd45a8e97890ec01698e"
+  },
+  {
+   "status": "ok",
+   "seconds": 20.35110910004005,
+   "id": "At500_142378_omp_middle",
+   "sha": "ed903a687c506b0e5bed226adc4fc7cd0883a7ccfbc86c8c79c3bdbe9fdac12c"
+  },
+  {
+   "status": "ok",
+   "seconds": 23.525229100021534,
+   "id": "At500_902468_omp_first",
+   "sha": "9da90c622ff416be676c7d1ff82859b4a66811eb1a6f2b36a8703ea07f2510bb"
+  },
+  {
+   "status": "ok",
+   "seconds": 18.807343400083482,
+   "id": "At500_902468_omp_last",
+   "sha": "e6b87d0443f35e6d5c2a7266afc3e2a4b5214d2739adce91357573beaa89f268"
+  },
+  {
+   "status": "ok",
+   "seconds": 21.17569329997059,
+   "id": "At500_902468_omp_middle",
+   "sha": "d74c0941502581a58a6101a186896155799fe4682c983c0687cb88b93047b469"
+  },
+  {
+   "status": "ok",
+   "seconds": 24.038134699920192,
+   "id": "At500_987745_omp_first",
+   "sha": "7728483b531627f63e531c7213ceb5dc07003cf53c6b9d34925095e29a9068a0"
+  },
+  {
+   "status": "ok",
+   "seconds": 18.69693350000307,
+   "id": "At500_987745_omp_last",
+   "sha": "286bb8f28531291784f7007081d622eccd1af13fcb981e768c6d64cabae21ff5"
+  },
+  {
+   "status": "ok",
+   "seconds": 20.635249899933115,
+   "id": "At500_987745_omp_middle",
+   "sha": "d9f4acfc8a0af8302b33df7b70b25224daf9e17a543f4654ad7f3ca3b77f4541"
+  },
+  {
+   "status": "ok",
+   "seconds": 24.40355039993301,
+   "id": "Bt500_142378_omp_first",
+   "sha": "8e5e497d406d2e5c604c869a2b403d474601d86eb19e2df348d02283d80e37d9"
+  },
+  {
+   "status": "ok",
+   "seconds": 18.10119570000097,
+   "id": "Bt500_142378_omp_last",
+   "sha": "4b19ce21ddd4a85741601d922db6af977e7dec1a628220c093fb6c0fb4d948e2"
+  },
+  {
+   "status": "ok",
+   "seconds": 20.467911699903198,
+   "id": "Bt500_142378_omp_middle",
+   "sha": "d28a472a2a09bf0181903ecf00d2e00f47536570af035b19cbfc7da8c69c25a3"
+  },
+  {
+   "status": "ok",
+   "seconds": 24.826470599975437,
+   "id": "Bt500_902468_omp_first",
+   "sha": "264eeadc82a912217297b6aa2f567258102d70650938920ea70f514577e1565f"
+  },
+  {
+   "status": "ok",
+   "seconds": 17.8543208000483,
+   "id": "Bt500_902468_omp_last",
+   "sha": "ab9181e638396744a74959768e60c1f99dc08af8f954064414185107b6223cf6"
+  },
+  {
+   "status": "ok",
+   "seconds": 20.478273899992928,
+   "id": "Bt500_902468_omp_middle",
+   "sha": "eaa801f1d55a64f0543da0e7f8d6147f5c3b103879806d5438200ac93ba2b389"
+  },
+  {
+   "status": "ok",
+   "seconds": 24.532946499995887,
+   "id": "Bt500_987745_omp_first",
+   "sha": "85371878be26262ef0a65998dd2bbc09184105e980bdcb7595a19e55330be444"
+  },
+  {
+   "status": "ok",
+   "seconds": 15.788679599994794,
+   "id": "Bt500_987745_omp_last",
+   "sha": "e3ba896bc59faad9595222e8d454909530ae974bef373d02204bc0a9cd45ebd8"
+  },
+  {
+   "status": "ok",
+   "seconds": 20.203170699998736,
+   "id": "Bt500_987745_omp_middle",
+   "sha": "dd39b01abc03921e76b6f9ee92c32881cbbe48c057a27ab6e3ed95881b88ef12"
+  },
+  {
+   "status": "ok",
+   "seconds": 24.754376300028525,
+   "id": "Tt500_142378_omp_first",
+   "sha": "d8211f092f3b8c76279aad473a1cb05b735480f940a82e3fc06f509230ab820e"
+  },
+  {
+   "status": "ok",
+   "seconds": 14.854772599996068,
+   "id": "Tt500_142378_omp_last",
+   "sha": "3232c9fa688d64eef2a862c07d449461b214b38639a7c5ecc47954a4e7856822"
+  },
+  {
+   "status": "ok",
+   "seconds": 19.538506100070663,
+   "id": "Tt500_142378_omp_middle",
+   "sha": "1e0c62bdedc967ef708879eb0c3963f5279679f84ead3134bf6c830c70781ef2"
+  },
+  {
+   "status": "ok",
+   "seconds": 24.253171299933456,
+   "id": "Tt500_902468_omp_first",
+   "sha": "7fdda9e18614eabc6dc04007e72d2181d58d7903e7ff1d11786fa657b178d481"
+  },
+  {
+   "status": "ok",
+   "seconds": 11.747731600073166,
+   "id": "Tt500_902468_omp_last",
+   "sha": "9783132b3c7ecf8bb2107dd30f7548a909a0ad1ecb7596c0ad4f5619c75c389a"
+  },
+  {
+   "status": "ok",
+   "seconds": 18.938446799991652,
+   "id": "Tt500_902468_omp_middle",
+   "sha": "de62e9041f9ab0e696e9cfa523fb0015b7b367dd0ae7debb9c8b7846548d3368"
+  },
+  {
+   "status": "ok",
+   "seconds": 23.828171400004067,
+   "id": "Tt500_987745_omp_first",
+   "sha": "1b159621104fd11e8d3ac61af85711ddd6b4aef73ff7281650d01675612cf05f"
+  },
+  {
+   "status": "ok",
+   "seconds": 16.52575639996212,
+   "id": "Tt500_987745_omp_last",
+   "sha": "330e2352f8755a442b807985a58be16beee1632daf3d91ba0be60918458d76c9"
+  },
+  {
+   "status": "ok",
+   "seconds": 19.896925500012003,
+   "id": "Tt500_987745_omp_middle",
+   "sha": "31c2a9b793266292b08b5471772467b53f631f7fff0f83b70b9d9c6beaf828cc"
+  }
+ ],
+ "finished": 1797700727.7555633
+}

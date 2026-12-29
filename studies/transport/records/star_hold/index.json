@@ -1,0 +1,324 @@
+{
+  "tests": {
+    "inverse": 1.5700924586837752e-16,
+    "initial": 0.0,
+    "pde": 6.401129626354418e-10,
+    "edge_exact": 1.1618490893874985e-15,
+    "characteristic": 7.494005416219807e-16,
+    "directional": 2.521404196542676e-10,
+    "rk4": 2.7755575615628914e-16,
+    "bdf": 3.552713678800501e-15,
+    "omp": "native OMP support and independent original-matrix least-squares test passed",
+    "grad_gap": 1.901137025583921e-10,
+    "retained_fit": 16,
+    "curve_sensitivity": true
+  },
+  "version": "3.10.15 | packaged by Anaconda, Inc. | (main, Oct  3 2024, 07:22:19) [MSC v.1929 64 bit (AMD64)]",
+  "manifest_sha": "5bed410a87507178936993586a9ecba6cbeda0e4817f5b62c3bb80dfc1a349dd",
+  "source": {
+    "jcp21/study.py": "2d8ba46b06b6377bfe55e110ebe5cbba30edea048415864910e713047eeaaeb3",
+    "solver/stage.py": "cf7030d2b7a41658c23c33e901b384d0cff0a1c922943928fbcbb210debd3756",
+    "solver/transfer_curve.py": "afa9ad9dfcf9c8ddb315c1d7a2e8d071b783d072e8be8e8b4c425a03f2bee940",
+    "geometry19/compression.py": "78c476815d21eabf7fa8a4f3b20cbe2fa43b429a9cd6bd4c86fc341577d3f070",
+    "geometry19/flower.py": "a5314bff1bb93105d87b3de49b88f5756bfea277ae2e1445ac7d5ea72209a845",
+    "solver/curve.py": "a73090c890e1fa301d3345dfbf869c7c2cf0440cef4356ab66d945a34797dbfe",
+    "solver/tangent_rules.py": "8d712fffb9fe322bdd4913cbd35589e91bb94b8ac1ea16783a2780b5f601da0d",
+    "solver/retain_vector.py": "bb3062fca70be7111af606b591fd61648946acec6b8c7cd7bc590adfa98f9a3c",
+    "solver/verify_variant.py": "182d98ad450a96755691f1c96a1bf26192030f4475bb3d3c30d41b50df6fecc4"
+  },
+  "config_sha": "434151257d48eb4d659783b10b369ac2fbcb5715be05d92f3011462813f3b229",
+  "receipt_sha": "c35d132b0876d3ee142af8bc7e27812e83a060998aa6672929e7563e13f8e998",
+  "stage": "stage.py",
+  "audit": "verify_variant.py",
+  "config": {
+    "stage": "confirm",
+    "adapter": "transfer_curve",
+    "underlying": "curve",
+    "arms": [
+      "Fixed",
+      "SFR"
+    ]
+  },
+  "rows": [
+    {
+      "id": "Fixed_997421",
+      "sha": "217c9fcd72101c9c8f2eee967e29360c3d11e419e724e28cf1391e6d357ea5cf",
+      "raw_sha": "aaf6686c47527722bbfd8ad6070fd1bc2e01dc71983b1ef54a3ffb6e308d78e1",
+      "relative_metric_gaps": [
+        4.6629367034256575e-15,
+        2.220446049250313e-14,
+        1.869326915482361e-11
+      ],
+      "prediction_gaps": [
+        1.7387746659818855e-12,
+        3.782171986045159e-11
+      ]
+    },
+    {
+      "id": "SFR_997421",
+      "sha": "c606e879b5ae1ee5577f0f701a910599534c2e275b22ff0577fadb662e96475b",
+      "raw_sha": "a2a439f7a90f86142b09b26db51d140dabf2f03c8b32c9a5fabe382c30c3ffdc",
+      "relative_metric_gaps": [
+        2.5424107263916085e-14,
+        6.397105067890152e-13,
+        3.655115099476802e-10
+      ],
+      "prediction_gaps": [
+        1.2366053636328035e-12,
+        7.529449855219608e-12
+      ]
+    },
+    {
+      "id": "SFR_997422",
+      "sha": "557950f657c852b4beabd2108b906babfd6bc2089df7d66739f630ac91118479",
+      "raw_sha": "f874c148ac759b6163dfdf75d32564c6cbdc66abf435ccf30606691bdb3ad316",
+      "relative_metric_gaps": [
+        8.992806499463768e-14,
+        5.719869022868806e-13,
+        6.840668032026542e-10
+      ],
+      "prediction_gaps": [
+        1.0250010444158545e-12,
+        1.572661278973346e-11
+      ]
+    },
+    {
+      "id": "Fixed_997422",
+      "sha": "e9345b1566bd8f74c2fc3ab9ea4549fea41c2b29d285620eb97af45693086a8b",
+      "raw_sha": "8666fed8403a2973dc0d95f029ed78a1c527704d5a1f8020eb8958a8c5ea339a",
+      "relative_metric_gaps": [
+        1.7763568394002505e-14,
+        2.3314683517128287e-14,
+        4.7122306057190144e-11
+      ],
+      "prediction_gaps": [
+        7.713158670317747e-14,
+        4.263364990134919e-12
+      ]
+    },
+    {
+      "id": "SFR_997423",
+      "sha": "b9dca411de80b451d4414a152449be2f1521277c7946c80c88558e3bcdcd455e",
+      "raw_sha": "fddda7fcbaaca7c483713862faf2d947ebb8d50571f5420d6838dfff1aa21bb7",
+      "relative_metric_gaps": [
+        1.7619239400801234e-13,
+        5.218048215738236e-13,
+        7.323682771342988e-10
+      ],
+      "prediction_gaps": [
+        1.4555701274170687e-12,
+        9.958065261802908e-12
+      ]
+    },
+    {
+      "id": "Fixed_997423",
+      "sha": "cdd9ed71b6ee44b3b0d2ec8450a98bcd71073301136c9edcac0fd7284e50032f",
+      "raw_sha": "0f35186082a7607b60a737d54cf8977fb44bc5c4cecea854a71b3a20ebd2e3a2",
+      "relative_metric_gaps": [
+        1.3877787807814457e-14,
+        3.3084646133829665e-14,
+        5.858891150012369e-11
+      ],
+      "prediction_gaps": [
+        7.730453208961975e-14,
+        6.0336823014674704e-12
+      ]
+    },
+    {
+      "id": "SFR_997424",
+      "sha": "646062d766f7639ef54640c6ea5c37cb87003da907b119921f05fce18ed33e1b",
+      "raw_sha": "70ee550c280b5ef1256ffdd0f0f5861d80368e7deb47efeb948fd2b1e9da812d",
+      "relative_metric_gaps": [
+        1.800781745942004e-13,
+        1.7212897773788427e-12,
+        2.02482608457899e-09
+      ],
+      "prediction_gaps": [
+        1.888942907349525e-12,
+        7.089832633305234e-12
+      ]
+    },
+    {
+      "id": "Fixed_997424",
+      "sha": "14eede576c50162751f028fb2d32089bcbfc14a0a0fd88e2e84000c41654807c",
+      "raw_sha": "abdcb9b6d323516c472aa4cb7cd5cab171ff3291536ca60dc3825d7159c535a4",
+      "relative_metric_gaps": [
+        1.9095836023552692e-14,
+        4.4853010194856324e-14,
+        5.597589058936592e-11
+      ],
+      "prediction_gaps": [
+        1.6275400938884008e-13,
+        7.235451517172471e-12
+      ]
+    },
+    {
+      "id": "Fixed_997425",
+      "sha": "f463aabbb263d7716906398b71861a58f63bbab1ae09e7d672e1f1996160bdd7",
+      "raw_sha": "c2434fa0f8be4e84e4e38b4f3f33dab556eaa9b5975f02efc393556d8e6cb2b1",
+      "relative_metric_gaps": [
+        2.0872192862952943e-14,
+        3.885780586188048e-14,
+        1.4559686789539228e-11
+      ],
+      "prediction_gaps": [
+        7.793308836530878e-14,
+        1.2259572901126013e-11
+      ]
+    },
+    {
+      "id": "SFR_997425",
+      "sha": "8c134ced443b956028e977f6d82f2459134031458448923eeaf02371bd33b7f5",
+      "raw_sha": "21b5e53820f795b76d32e5880e4f3ddc10f3a59ca25b6d38fe9a85aa5aca66bd",
+      "relative_metric_gaps": [
+        1.38222766565832e-13,
+        8.79740724712974e-13,
+        1.1632835805741593e-09
+      ],
+      "prediction_gaps": [
+        1.078118129424763e-12,
+        2.312146963900153e-12
+      ]
+    },
+    {
+      "id": "Fixed_997426",
+      "sha": "d62bcd07edfc2c888f163b02a0a4901d21f5cd91abda727ed8c165db09b1fb82",
+      "raw_sha": "85dfd39c493ab190f8773166156505857c2bf0d7919cacc28bb78ebbad2a18ea",
+      "relative_metric_gaps": [
+        1.1102230246251565e-14,
+        3.8191672047105385e-14,
+        3.229483347411133e-11
+      ],
+      "prediction_gaps": [
+        4.293346044798597e-13,
+        3.8829364463958224e-11
+      ]
+    },
+    {
+      "id": "SFR_997426",
+      "sha": "1f8c274688ee73743c54836d5979ce29c16ee9ea1b9424f10a2cd11dff8683b1",
+      "raw_sha": "0adbc0283889c1771379e6f658a569e6e925ce96e2ee2b7fcca1f96c1fe5a06f",
+      "relative_metric_gaps": [
+        2.963185252724543e-13,
+        3.772537837676282e-13,
+        5.473915765108472e-10
+      ],
+      "prediction_gaps": [
+        1.6387957028449215e-12,
+        3.9398782532612425e-12
+      ]
+    },
+    {
+      "id": "Fixed_997427",
+      "sha": "4d122e02c17c4832ecdf25959e155d5ed05211a7471465d1348c7bfb0cce2d48",
+      "raw_sha": "38c33014bf454e15e6cad76ce71f89e02cead84740508e8165d56a95f6aba131",
+      "relative_metric_gaps": [
+        2.8199664825478976e-14,
+        6.927791673660977e-14,
+        2.7700508553607506e-11
+      ],
+      "prediction_gaps": [
+        5.809597994012737e-14,
+        1.7296471346619405e-12
+      ]
+    },
+    {
+      "id": "SFR_997427",
+      "sha": "a215542a25077fda2e30b5a0c93f89e5a402db964d5f10b3228a1fa90b3b7f23",
+      "raw_sha": "39567f061a0bc2d5aa0d81cf8510fd0278f9195d0e2c586576198f247d30572b",
+      "relative_metric_gaps": [
+        3.4072744625746054e-13,
+        4.554134847012392e-13,
+        7.306366622827909e-11
+      ],
+      "prediction_gaps": [
+        1.2111537632881166e-12,
+        1.1384764454953441e-11
+      ]
+    },
+    {
+      "id": "SFR_997428",
+      "sha": "2376b5b6fe4cba87e787dd97a13cf826314f682f0b41042b7d65a37f0c4745e2",
+      "raw_sha": "d36ea4036cc961c207c1238d586aacfc4165dd27a2febe971ed0342821f24706",
+      "relative_metric_gaps": [
+        3.930189507173054e-14,
+        1.1295409052536343e-12,
+        1.5354050253435503e-09
+      ],
+      "prediction_gaps": [
+        1.830273523605896e-12,
+        4.8065801609615325e-12
+      ]
+    },
+    {
+      "id": "Fixed_997428",
+      "sha": "05664ab3ffd7498dbac5add3fe149d54fbedf494111e3933ba6e96ac307881a9",
+      "raw_sha": "d25d8db034cda3f9c60bf2fac0c61bfd5c465ee4d2b493fbe0c6ebbea307ced0",
+      "relative_metric_gaps": [
+        1.887379141862766e-14,
+        4.263256414560601e-14,
+        2.6630253557868855e-11
+      ],
+      "prediction_gaps": [
+        9.457983189283786e-14,
+        4.7431022421404185e-12
+      ]
+    },
+    {
+      "id": "SFR_997429",
+      "sha": "c234ccb80b030d8f870b2e708e34435fe588f5433ee7894dfe67429be76f51d3",
+      "raw_sha": "831076abc3b877aa84799668deb7dec64aa8078986b07011dbfd24309fbee3d2",
+      "relative_metric_gaps": [
+        3.8269387658829146e-13,
+        6.854516954035716e-13,
+        1.065563193236585e-09
+      ],
+      "prediction_gaps": [
+        2.0123398356923165e-12,
+        1.4700315778617717e-11
+      ]
+    },
+    {
+      "id": "Fixed_997429",
+      "sha": "85166387d12bf13048f5fe58c2fbbe31148ccb8fb5a0caa1cd7d6c9d9404a16e",
+      "raw_sha": "10b06fae0ccb051a3a2763c8b8b60a79431f8cc0c85e1dc397773e4a31272c1d",
+      "relative_metric_gaps": [
+        1.176836406102666e-14,
+        3.4638958368304884e-14,
+        1.454303344416985e-11
+      ],
+      "prediction_gaps": [
+        6.085645938714082e-14,
+        5.06324989416916e-12
+      ]
+    },
+    {
+      "id": "SFR_997430",
+      "sha": "12df6f3653a70e840c9c22dfc1e530485dff325762445ae24d97339c5e5bb5bd",
+      "raw_sha": "395358bdc7135d44953b4a223f524a8132775c0ded0cfa2f33e4843851d1a691",
+      "relative_metric_gaps": [
+        2.829958489769524e-13,
+        2.6978419498391304e-13,
+        5.722088358695032e-10
+      ],
+      "prediction_gaps": [
+        1.6591578297747542e-12,
+        2.6863655476571743e-12
+      ]
+    },
+    {
+      "id": "Fixed_997430",
+      "sha": "2e1132e5469839f72d2a4dc1ef8a7778368e7db7292b04944acd385f35e36d4a",
+      "raw_sha": "2ff3d1d63dae9deffb9ef133ff36611aebb8352cf54641dbd2d004b05af526db",
+      "relative_metric_gaps": [
+        1.3988810110276972e-14,
+        2.9753977059954195e-14,
+        1.0587974941245193e-11
+      ],
+      "prediction_gaps": [
+        1.4591131587795456e-13,
+        1.747636061145191e-11
+      ]
+    }
+  ]
+}

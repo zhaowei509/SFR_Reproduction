@@ -1,0 +1,192 @@
+{
+ "source": {
+  "cross/sdtm_run.py": "374107ff1f99bf66a19b6333e75994fab6dde0c682b7e72674add615fd3b272b",
+  "cross/sdtm_omp.py": "b196fd86be58b1dd0ad4661650d9855db6a282129317a3e69935766d1bc9b3fc",
+  "cross/residual_omp.py": "b9ffbc27cc9fce84b8ef9a9895f20bce1425e68646b3ec74284c492da557c9d8",
+  "cross/sdtm_check.py": "414c23ac5891face947fe6c9c08a7d02d7cb6c6eef557206882fe50944080edd",
+  "cross/reference.py": "2a1182664167b5276d1794ae3eef66a26a383c39007c89c70ef945e06f898ba9",
+  "cross/extra_run.py": "96653c10f932efa8b85f6f956432ce98e8a7ae7b48adff5207eaefbf96cda0c3",
+  "cross/extra_truth.py": "e9c3eccb935bc7637885ba62a75ce2a03f0e6f982a7453cf136a32bbbe82e62d",
+  "cross/jcp21/sigma.py": "51297a5bf72a0e9af85ddb40002277def17ba562be48a1f03cf594157b72bde7",
+  "cross/jcp21/sigma_plan.csv": "cc4516ade0406a827bdd7afab9596e268046336d596d7b15107837a0aa8deee4",
+  "cross/jcp21/study.py": "2d8ba46b06b6377bfe55e110ebe5cbba30edea048415864910e713047eeaaeb3"
+ },
+ "plan": [
+  {
+   "id": "front_365110_half",
+   "eq": "front",
+   "seed": 365110,
+   "factor": 0.5,
+   "sigma": 0.04
+  },
+  {
+   "id": "front_365110_double",
+   "eq": "front",
+   "seed": 365110,
+   "factor": 2.0,
+   "sigma": 0.16
+  },
+  {
+   "id": "front_134828_double",
+   "eq": "front",
+   "seed": 134828,
+   "factor": 2.0,
+   "sigma": 0.16
+  },
+  {
+   "id": "front_134828_half",
+   "eq": "front",
+   "seed": 134828,
+   "factor": 0.5,
+   "sigma": 0.04
+  },
+  {
+   "id": "front_988312_half",
+   "eq": "front",
+   "seed": 988312,
+   "factor": 0.5,
+   "sigma": 0.04
+  },
+  {
+   "id": "front_988312_double",
+   "eq": "front",
+   "seed": 988312,
+   "factor": 2.0,
+   "sigma": 0.16
+  },
+  {
+   "id": "front_226657_double",
+   "eq": "front",
+   "seed": 226657,
+   "factor": 2.0,
+   "sigma": 0.16
+  },
+  {
+   "id": "front_226657_half",
+   "eq": "front",
+   "seed": 226657,
+   "factor": 0.5,
+   "sigma": 0.04
+  },
+  {
+   "id": "front_347090_half",
+   "eq": "front",
+   "seed": 347090,
+   "factor": 0.5,
+   "sigma": 0.04
+  },
+  {
+   "id": "front_347090_double",
+   "eq": "front",
+   "seed": 347090,
+   "factor": 2.0,
+   "sigma": 0.16
+  }
+ ],
+ "tests": {
+  "original": {
+   "hj_tanh": {
+    "bdf": 2.7755575615628914e-16,
+    "grad": 9.14576192420706e-11,
+    "rk": 2.2259358053067398e-12
+   },
+   "front_tanh": {
+    "bdf": 8.881784197001252e-16,
+    "grad": 4.765915239105858e-13,
+    "rk": 2.062467967136987e-14
+   }
+  },
+  "truth": {
+   "front_resid": 2.4091839634365897e-14,
+   "derivative": 8.526512829121202e-14
+  },
+  "bdf": 1.2212453270876722e-15,
+  "solver": "18afadce4cd44f09bd7777063f7a0676905ca09dab24a5fcb93c4ca6ea2b7905",
+  "cuda": "NVIDIA GeForce RTX 4060 Ti"
+ },
+ "started": 1797744651.9431157,
+ "status": "complete",
+ "runs": [
+  {
+   "status": "completed",
+   "est": 6.821516617193369e-05,
+   "seconds": 21.022584899910726,
+   "updates": 125,
+   "id": "front_365110_half",
+   "sha": "3444b6ba8714b42853b981e5169f563a0553accaf48ac47335b8f5f2115f4764"
+  },
+  {
+   "status": "completed",
+   "est": 4.4097798395088704e-05,
+   "seconds": 19.174017900018953,
+   "updates": 67,
+   "id": "front_365110_double",
+   "sha": "e1d9ac587e5657473bd35c11a9da40897740933719ef1a767793e59ba0f2be9b"
+  },
+  {
+   "status": "completed",
+   "est": 2.6532460066394126e-05,
+   "seconds": 20.768020900082774,
+   "updates": 73,
+   "id": "front_134828_double",
+   "sha": "6747f0c87ebbf4997a2242524eab32517ba2f88a92477e4ce1df38a680f57e5e"
+  },
+  {
+   "status": "completed",
+   "est": 1.6546158015253155e-05,
+   "seconds": 21.634790700045414,
+   "updates": 128,
+   "id": "front_134828_half",
+   "sha": "bbb79c62a90beeb2cbac881c88d3fd1bf8213c9c0098eb4b22d7a07f8c2405ad"
+  },
+  {
+   "status": "completed",
+   "est": 3.356593238842198e-05,
+   "seconds": 21.290110599948093,
+   "updates": 125,
+   "id": "front_988312_half",
+   "sha": "ee4bd8017a1dfb27efed34a8f3f4a098ef9865112cfa44abe1827c35db8c1ee5"
+  },
+  {
+   "status": "completed",
+   "est": 3.505843629004994e-05,
+   "seconds": 20.467976299929433,
+   "updates": 73,
+   "id": "front_988312_double",
+   "sha": "2618764f6bbbc90216bdc6a012427b4ceed0d4c4d8bd7e188c01e8d7069d3e68"
+  },
+  {
+   "status": "completed",
+   "est": 9.239422920477091e-05,
+   "seconds": 21.15032280003652,
+   "updates": 75,
+   "id": "front_226657_double",
+   "sha": "e7e2029998ca4bc4e64b89e73998f50641bd2a059a30cbcbc98b5e18dbbeef0e"
+  },
+  {
+   "status": "completed",
+   "est": 2.7027386454884126e-05,
+   "seconds": 21.493715699994937,
+   "updates": 124,
+   "id": "front_226657_half",
+   "sha": "c038e46be4e7eee69c8e33c02d9611860cec945b8c0c6963d4c2c297a4fa09a1"
+  },
+  {
+   "status": "completed",
+   "est": 7.3624812012529e-06,
+   "seconds": 21.3631374000106,
+   "updates": 123,
+   "id": "front_347090_half",
+   "sha": "fd6b8e7885432ab040f585dddd99e4d2dc0f3bd094369642941eb93c8eeaf9f9"
+  },
+  {
+   "status": "completed",
+   "est": 1.949184398178759e-05,
+   "seconds": 20.690840799943544,
+   "updates": 73,
+   "id": "front_347090_double",
+   "sha": "ec27e2a2780d1de30dfbf42ba00e59d7eb0ee2269a7445c03a061104dd08c9a0"
+  }
+ ],
+ "finished": 1797744862.5407765
+}

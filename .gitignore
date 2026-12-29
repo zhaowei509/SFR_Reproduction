@@ -1,0 +1,36 @@
+/generated/
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.env
+.env.*
+*.pending
+
+# Local editor settings, credentials and system files
+.vscode/
+.idea/
+.ssh/
+.netrc
+*.pem
+*.key
+*.p12
+*.pfx
+._*
+__MACOSX__/
+
+# Local third-party checkouts, source archives and original test labels
+/SDTM/
+/dependencies/SDTM/
+SDTM-*/
+SDTM*.zip
+frozen_source.zip
+ac1d_0.0001_4096x1001_reference.h5*
+bur1d_0.00318_4096x1001_reference.h5*
+/experiments/solver_runtime.json
+/Causal-Attention*/
+ac_3d.zip

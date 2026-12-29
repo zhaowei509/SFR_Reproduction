@@ -1,0 +1,1340 @@
+{
+ "study": "sizes",
+ "device": "cuda",
+ "seconds": 10000,
+ "until": 1797471800,
+ "per_case": 620,
+ "max_fail": 3,
+ "raw": true,
+ "aim": "Check changes of width without changing OMP settings. Burgers 1000, Allen-Cahn 250 and transport 250 vs 500 each. Baselines use their respective scale choices.",
+ "blocks": [
+  [
+   "Bt1000",
+   {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 1000
+   },
+   {
+    "fixed": [
+     "fixed",
+     {
+      "r": 16
+     }
+    ],
+    "fft": [
+     "fft",
+     {
+      "cap": 20,
+      "fft_tol": 1e-8
+     }
+    ],
+    "omp": [
+     "omp",
+     {
+      "gap": 20,
+      "sigma": 0.06,
+      "r": 1,
+      "keep": 1,
+      "K": 1000,
+      "backend": "relative9999",
+      "tau": 1e-21
+     }
+    ]
+   }
+  ],
+  [
+   "At250",
+   {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250
+   },
+   {
+    "fixed": [
+     "fixed",
+     {
+      "r": 4
+     }
+    ],
+    "fft": [
+     "fft",
+     {
+      "cap": 15,
+      "fft_tol": 1e-10
+     }
+    ],
+    "omp": [
+     "omp",
+     {
+      "gap": 10,
+      "sigma": 0.12,
+      "r": 1,
+      "keep": 1,
+      "K": 250,
+      "backend": "relative9999",
+      "tau": 1e-20
+     }
+    ]
+   }
+  ],
+  [
+   "Tt250",
+   {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250
+   },
+   {
+    "fixed": [
+     "fixed",
+     {
+      "r": 10
+     }
+    ],
+    "fft": [
+     "fft",
+     {
+      "cap": 7,
+      "fft_tol": 1e-8
+     }
+    ],
+    "omp": [
+     "omp",
+     {
+      "gap": 40,
+      "sigma": 0.08,
+      "r": 1,
+      "keep": 1,
+      "K": 250,
+      "backend": "relative9999",
+      "tau": 1e-20
+     }
+    ]
+   }
+  ]
+ ],
+ "seeds": [
+  987745,
+  902468,
+  142378,
+  138541,
+  841201,
+  485701,
+  610776,
+  933040,
+  527806,
+  678908
+ ],
+ "source": {
+  "sdtm_omp.py": "b196fd86be58b1dd0ad4661650d9855db6a282129317a3e69935766d1bc9b3fc",
+  "sdtm_run.py": "374107ff1f99bf66a19b6333e75994fab6dde0c682b7e72674add615fd3b272b",
+  "sdtm_check.py": "414c23ac5891face947fe6c9c08a7d02d7cb6c6eef557206882fe50944080edd",
+  "select_cols.py": "822f2e27693ff95e07f932c11a8c2e9f9a6da58ca57244641feafd71a80e5773",
+  "features.py": "41a770281707f7f71b40474e2e6ea8eddf40aab93999ce00b4f633d8e14ceffd",
+  "reference.py": "2a1182664167b5276d1794ae3eef66a26a383c39007c89c70ef945e06f898ba9",
+  "residual_omp.py": "b9ffbc27cc9fce84b8ef9a9895f20bce1425e68646b3ec74284c492da557c9d8"
+ },
+ "cases": [
+  {
+   "id": "Bt1000_987745_fixed",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 1000,
+    "seed": 987745,
+    "arm": "fixed",
+    "r": 16
+   }
+  },
+  {
+   "id": "Bt1000_987745_fft",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 1000,
+    "seed": 987745,
+    "arm": "fft",
+    "cap": 20,
+    "fft_tol": 1e-8
+   }
+  },
+  {
+   "id": "Bt1000_987745_omp",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 1000,
+    "seed": 987745,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 1000,
+    "backend": "relative9999",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "At250_987745_fft",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 987745,
+    "arm": "fft",
+    "cap": 15,
+    "fft_tol": 1e-10
+   }
+  },
+  {
+   "id": "At250_987745_omp",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 987745,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "At250_987745_fixed",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 987745,
+    "arm": "fixed",
+    "r": 4
+   }
+  },
+  {
+   "id": "Tt250_987745_omp",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 987745,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "Tt250_987745_fixed",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 987745,
+    "arm": "fixed",
+    "r": 10
+   }
+  },
+  {
+   "id": "Tt250_987745_fft",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 987745,
+    "arm": "fft",
+    "cap": 7,
+    "fft_tol": 1e-8
+   }
+  },
+  {
+   "id": "At250_902468_omp",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 902468,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "At250_902468_fixed",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 902468,
+    "arm": "fixed",
+    "r": 4
+   }
+  },
+  {
+   "id": "At250_902468_fft",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 902468,
+    "arm": "fft",
+    "cap": 15,
+    "fft_tol": 1e-10
+   }
+  },
+  {
+   "id": "Tt250_902468_fixed",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 902468,
+    "arm": "fixed",
+    "r": 10
+   }
+  },
+  {
+   "id": "Tt250_902468_fft",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 902468,
+    "arm": "fft",
+    "cap": 7,
+    "fft_tol": 1e-8
+   }
+  },
+  {
+   "id": "Tt250_902468_omp",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 902468,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "Bt1000_902468_fft",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 1000,
+    "seed": 902468,
+    "arm": "fft",
+    "cap": 20,
+    "fft_tol": 1e-8
+   }
+  },
+  {
+   "id": "Bt1000_902468_omp",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 1000,
+    "seed": 902468,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 1000,
+    "backend": "relative9999",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "Bt1000_902468_fixed",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 1000,
+    "seed": 902468,
+    "arm": "fixed",
+    "r": 16
+   }
+  },
+  {
+   "id": "Tt250_142378_fft",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 142378,
+    "arm": "fft",
+    "cap": 7,
+    "fft_tol": 1e-8
+   }
+  },
+  {
+   "id": "Tt250_142378_omp",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 142378,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "Tt250_142378_fixed",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 142378,
+    "arm": "fixed",
+    "r": 10
+   }
+  },
+  {
+   "id": "Bt1000_142378_omp",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 1000,
+    "seed": 142378,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 1000,
+    "backend": "relative9999",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "Bt1000_142378_fixed",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 1000,
+    "seed": 142378,
+    "arm": "fixed",
+    "r": 16
+   }
+  },
+  {
+   "id": "Bt1000_142378_fft",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 1000,
+    "seed": 142378,
+    "arm": "fft",
+    "cap": 20,
+    "fft_tol": 1e-8
+   }
+  },
+  {
+   "id": "At250_142378_fixed",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 142378,
+    "arm": "fixed",
+    "r": 4
+   }
+  },
+  {
+   "id": "At250_142378_fft",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 142378,
+    "arm": "fft",
+    "cap": 15,
+    "fft_tol": 1e-10
+   }
+  },
+  {
+   "id": "At250_142378_omp",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 142378,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "Bt1000_138541_omp",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 1000,
+    "seed": 138541,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 1000,
+    "backend": "relative9999",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "Bt1000_138541_fft",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 1000,
+    "seed": 138541,
+    "arm": "fft",
+    "cap": 20,
+    "fft_tol": 1e-8
+   }
+  },
+  {
+   "id": "Bt1000_138541_fixed",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 1000,
+    "seed": 138541,
+    "arm": "fixed",
+    "r": 16
+   }
+  },
+  {
+   "id": "At250_138541_fixed",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 138541,
+    "arm": "fixed",
+    "r": 4
+   }
+  },
+  {
+   "id": "At250_138541_omp",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 138541,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "At250_138541_fft",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 138541,
+    "arm": "fft",
+    "cap": 15,
+    "fft_tol": 1e-10
+   }
+  },
+  {
+   "id": "Tt250_138541_fft",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 138541,
+    "arm": "fft",
+    "cap": 7,
+    "fft_tol": 1e-8
+   }
+  },
+  {
+   "id": "Tt250_138541_fixed",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 138541,
+    "arm": "fixed",
+    "r": 10
+   }
+  },
+  {
+   "id": "Tt250_138541_omp",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 138541,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "At250_841201_fft",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 841201,
+    "arm": "fft",
+    "cap": 15,
+    "fft_tol": 1e-10
+   }
+  },
+  {
+   "id": "At250_841201_fixed",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 841201,
+    "arm": "fixed",
+    "r": 4
+   }
+  },
+  {
+   "id": "At250_841201_omp",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 841201,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "Tt250_841201_omp",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 841201,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "Tt250_841201_fft",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 841201,
+    "arm": "fft",
+    "cap": 7,
+    "fft_tol": 1e-8
+   }
+  },
+  {
+   "id": "Tt250_841201_fixed",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 841201,
+    "arm": "fixed",
+    "r": 10
+   }
+  },
+  {
+   "id": "Bt1000_841201_fixed",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 1000,
+    "seed": 841201,
+    "arm": "fixed",
+    "r": 16
+   }
+  },
+  {
+   "id": "Bt1000_841201_omp",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 1000,
+    "seed": 841201,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 1000,
+    "backend": "relative9999",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "Bt1000_841201_fft",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 1000,
+    "seed": 841201,
+    "arm": "fft",
+    "cap": 20,
+    "fft_tol": 1e-8
+   }
+  },
+  {
+   "id": "Tt250_485701_fixed",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 485701,
+    "arm": "fixed",
+    "r": 10
+   }
+  },
+  {
+   "id": "Tt250_485701_omp",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 485701,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "Tt250_485701_fft",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 485701,
+    "arm": "fft",
+    "cap": 7,
+    "fft_tol": 1e-8
+   }
+  },
+  {
+   "id": "Bt1000_485701_fft",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 1000,
+    "seed": 485701,
+    "arm": "fft",
+    "cap": 20,
+    "fft_tol": 1e-8
+   }
+  },
+  {
+   "id": "Bt1000_485701_fixed",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 1000,
+    "seed": 485701,
+    "arm": "fixed",
+    "r": 16
+   }
+  },
+  {
+   "id": "Bt1000_485701_omp",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 1000,
+    "seed": 485701,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 1000,
+    "backend": "relative9999",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "At250_485701_omp",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 485701,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "At250_485701_fft",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 485701,
+    "arm": "fft",
+    "cap": 15,
+    "fft_tol": 1e-10
+   }
+  },
+  {
+   "id": "At250_485701_fixed",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 485701,
+    "arm": "fixed",
+    "r": 4
+   }
+  },
+  {
+   "id": "Bt1000_610776_fixed",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 1000,
+    "seed": 610776,
+    "arm": "fixed",
+    "r": 16
+   }
+  },
+  {
+   "id": "Bt1000_610776_fft",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 1000,
+    "seed": 610776,
+    "arm": "fft",
+    "cap": 20,
+    "fft_tol": 1e-8
+   }
+  },
+  {
+   "id": "Bt1000_610776_omp",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 1000,
+    "seed": 610776,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 1000,
+    "backend": "relative9999",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "At250_610776_fft",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 610776,
+    "arm": "fft",
+    "cap": 15,
+    "fft_tol": 1e-10
+   }
+  },
+  {
+   "id": "At250_610776_omp",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 610776,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "At250_610776_fixed",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 610776,
+    "arm": "fixed",
+    "r": 4
+   }
+  },
+  {
+   "id": "Tt250_610776_omp",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 610776,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "Tt250_610776_fixed",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 610776,
+    "arm": "fixed",
+    "r": 10
+   }
+  },
+  {
+   "id": "Tt250_610776_fft",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 610776,
+    "arm": "fft",
+    "cap": 7,
+    "fft_tol": 1e-8
+   }
+  },
+  {
+   "id": "At250_933040_omp",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 933040,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "At250_933040_fixed",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 933040,
+    "arm": "fixed",
+    "r": 4
+   }
+  },
+  {
+   "id": "At250_933040_fft",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 933040,
+    "arm": "fft",
+    "cap": 15,
+    "fft_tol": 1e-10
+   }
+  },
+  {
+   "id": "Tt250_933040_fixed",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 933040,
+    "arm": "fixed",
+    "r": 10
+   }
+  },
+  {
+   "id": "Tt250_933040_fft",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 933040,
+    "arm": "fft",
+    "cap": 7,
+    "fft_tol": 1e-8
+   }
+  },
+  {
+   "id": "Tt250_933040_omp",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 933040,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "Bt1000_933040_fft",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 1000,
+    "seed": 933040,
+    "arm": "fft",
+    "cap": 20,
+    "fft_tol": 1e-8
+   }
+  },
+  {
+   "id": "Bt1000_933040_omp",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 1000,
+    "seed": 933040,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 1000,
+    "backend": "relative9999",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "Bt1000_933040_fixed",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 1000,
+    "seed": 933040,
+    "arm": "fixed",
+    "r": 16
+   }
+  },
+  {
+   "id": "Tt250_527806_fft",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 527806,
+    "arm": "fft",
+    "cap": 7,
+    "fft_tol": 1e-8
+   }
+  },
+  {
+   "id": "Tt250_527806_omp",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 527806,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "Tt250_527806_fixed",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 527806,
+    "arm": "fixed",
+    "r": 10
+   }
+  },
+  {
+   "id": "Bt1000_527806_omp",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 1000,
+    "seed": 527806,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 1000,
+    "backend": "relative9999",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "Bt1000_527806_fixed",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 1000,
+    "seed": 527806,
+    "arm": "fixed",
+    "r": 16
+   }
+  },
+  {
+   "id": "Bt1000_527806_fft",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 1000,
+    "seed": 527806,
+    "arm": "fft",
+    "cap": 20,
+    "fft_tol": 1e-8
+   }
+  },
+  {
+   "id": "At250_527806_fixed",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 527806,
+    "arm": "fixed",
+    "r": 4
+   }
+  },
+  {
+   "id": "At250_527806_fft",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 527806,
+    "arm": "fft",
+    "cap": 15,
+    "fft_tol": 1e-10
+   }
+  },
+  {
+   "id": "At250_527806_omp",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 527806,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "Bt1000_678908_omp",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 1000,
+    "seed": 678908,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 1000,
+    "backend": "relative9999",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "Bt1000_678908_fft",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 1000,
+    "seed": 678908,
+    "arm": "fft",
+    "cap": 20,
+    "fft_tol": 1e-8
+   }
+  },
+  {
+   "id": "Bt1000_678908_fixed",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 1000,
+    "seed": 678908,
+    "arm": "fixed",
+    "r": 16
+   }
+  },
+  {
+   "id": "At250_678908_fixed",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 678908,
+    "arm": "fixed",
+    "r": 4
+   }
+  },
+  {
+   "id": "At250_678908_omp",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 678908,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "At250_678908_fft",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 678908,
+    "arm": "fft",
+    "cap": 15,
+    "fft_tol": 1e-10
+   }
+  },
+  {
+   "id": "Tt250_678908_fft",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 678908,
+    "arm": "fft",
+    "cap": 7,
+    "fft_tol": 1e-8
+   }
+  },
+  {
+   "id": "Tt250_678908_fixed",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 678908,
+    "arm": "fixed",
+    "r": 10
+   }
+  },
+  {
+   "id": "Tt250_678908_omp",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 678908,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  }
+ ]
+}

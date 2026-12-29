@@ -1,0 +1,1515 @@
+{
+ "study": "residual_sweep",
+ "device": "cuda",
+ "seconds": 10000,
+ "until": 1797471800,
+ "per_case": 620,
+ "max_fail": 3,
+ "raw": true,
+ "aim": "Sensitivity to the residual multiplier kappa over two decades. Every other parameter unchanged. Additional tanh runs paired at the same five seeds, including very permissive stopping rules.",
+ "blocks": [
+  [
+   "KappaB",
+   {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500
+   },
+   {
+    "k10": [
+     "omp",
+     {
+      "gap": 20,
+      "sigma": 0.06,
+      "r": 1,
+      "keep": 1,
+      "K": 500,
+      "backend": "relative99",
+      "tau": 1e-21
+     }
+    ],
+    "k30": [
+     "omp",
+     {
+      "gap": 20,
+      "sigma": 0.06,
+      "r": 1,
+      "keep": 1,
+      "K": 500,
+      "backend": "relative899",
+      "tau": 1e-21
+     }
+    ],
+    "omp": [
+     "omp",
+     {
+      "gap": 20,
+      "sigma": 0.06,
+      "r": 1,
+      "keep": 1,
+      "K": 500,
+      "backend": "relative9999",
+      "tau": 1e-21
+     }
+    ],
+    "k300": [
+     "omp",
+     {
+      "gap": 20,
+      "sigma": 0.06,
+      "r": 1,
+      "keep": 1,
+      "K": 500,
+      "backend": "relative89999",
+      "tau": 1e-21
+     }
+    ],
+    "k1000": [
+     "omp",
+     {
+      "gap": 20,
+      "sigma": 0.06,
+      "r": 1,
+      "keep": 1,
+      "K": 500,
+      "backend": "relative999999",
+      "tau": 1e-21
+     }
+    ]
+   }
+  ],
+  [
+   "KappaA",
+   {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250
+   },
+   {
+    "k10": [
+     "omp",
+     {
+      "gap": 10,
+      "sigma": 0.12,
+      "r": 1,
+      "keep": 1,
+      "K": 250,
+      "backend": "relative99",
+      "tau": 1e-20
+     }
+    ],
+    "k30": [
+     "omp",
+     {
+      "gap": 10,
+      "sigma": 0.12,
+      "r": 1,
+      "keep": 1,
+      "K": 250,
+      "backend": "relative899",
+      "tau": 1e-20
+     }
+    ],
+    "omp": [
+     "omp",
+     {
+      "gap": 10,
+      "sigma": 0.12,
+      "r": 1,
+      "keep": 1,
+      "K": 250,
+      "backend": "relative9999",
+      "tau": 1e-20
+     }
+    ],
+    "k300": [
+     "omp",
+     {
+      "gap": 10,
+      "sigma": 0.12,
+      "r": 1,
+      "keep": 1,
+      "K": 250,
+      "backend": "relative89999",
+      "tau": 1e-20
+     }
+    ],
+    "k1000": [
+     "omp",
+     {
+      "gap": 10,
+      "sigma": 0.12,
+      "r": 1,
+      "keep": 1,
+      "K": 250,
+      "backend": "relative999999",
+      "tau": 1e-20
+     }
+    ]
+   }
+  ],
+  [
+   "KappaT",
+   {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250
+   },
+   {
+    "k10": [
+     "omp",
+     {
+      "gap": 40,
+      "sigma": 0.08,
+      "r": 1,
+      "keep": 1,
+      "K": 250,
+      "backend": "relative99",
+      "tau": 1e-20
+     }
+    ],
+    "k30": [
+     "omp",
+     {
+      "gap": 40,
+      "sigma": 0.08,
+      "r": 1,
+      "keep": 1,
+      "K": 250,
+      "backend": "relative899",
+      "tau": 1e-20
+     }
+    ],
+    "omp": [
+     "omp",
+     {
+      "gap": 40,
+      "sigma": 0.08,
+      "r": 1,
+      "keep": 1,
+      "K": 250,
+      "backend": "relative9999",
+      "tau": 1e-20
+     }
+    ],
+    "k300": [
+     "omp",
+     {
+      "gap": 40,
+      "sigma": 0.08,
+      "r": 1,
+      "keep": 1,
+      "K": 250,
+      "backend": "relative89999",
+      "tau": 1e-20
+     }
+    ],
+    "k1000": [
+     "omp",
+     {
+      "gap": 40,
+      "sigma": 0.08,
+      "r": 1,
+      "keep": 1,
+      "K": 250,
+      "backend": "relative999999",
+      "tau": 1e-20
+     }
+    ]
+   }
+  ]
+ ],
+ "seeds": [
+  362201,
+  189350,
+  286935,
+  583582,
+  261413
+ ],
+ "source": {
+  "sdtm_omp.py": "b196fd86be58b1dd0ad4661650d9855db6a282129317a3e69935766d1bc9b3fc",
+  "sdtm_run.py": "374107ff1f99bf66a19b6333e75994fab6dde0c682b7e72674add615fd3b272b",
+  "sdtm_check.py": "414c23ac5891face947fe6c9c08a7d02d7cb6c6eef557206882fe50944080edd",
+  "select_cols.py": "822f2e27693ff95e07f932c11a8c2e9f9a6da58ca57244641feafd71a80e5773",
+  "features.py": "41a770281707f7f71b40474e2e6ea8eddf40aab93999ce00b4f633d8e14ceffd",
+  "reference.py": "2a1182664167b5276d1794ae3eef66a26a383c39007c89c70ef945e06f898ba9",
+  "residual_omp.py": "b9ffbc27cc9fce84b8ef9a9895f20bce1425e68646b3ec74284c492da557c9d8"
+ },
+ "cases": [
+  {
+   "id": "KappaB_362201_k10",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 362201,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative99",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "KappaB_362201_k30",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 362201,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative899",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "KappaB_362201_omp",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 362201,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "KappaB_362201_k300",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 362201,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative89999",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "KappaB_362201_k1000",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 362201,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative999999",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "KappaA_362201_k30",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 362201,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative899",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaA_362201_omp",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 362201,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaA_362201_k300",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 362201,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative89999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaA_362201_k1000",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 362201,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative999999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaA_362201_k10",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 362201,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative99",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaT_362201_omp",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 362201,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaT_362201_k300",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 362201,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative89999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaT_362201_k1000",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 362201,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative999999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaT_362201_k10",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 362201,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative99",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaT_362201_k30",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 362201,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative899",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaA_189350_omp",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 189350,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaA_189350_k300",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 189350,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative89999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaA_189350_k1000",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 189350,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative999999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaA_189350_k10",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 189350,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative99",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaA_189350_k30",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 189350,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative899",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaT_189350_k300",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 189350,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative89999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaT_189350_k1000",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 189350,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative999999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaT_189350_k10",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 189350,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative99",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaT_189350_k30",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 189350,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative899",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaT_189350_omp",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 189350,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaB_189350_k30",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 189350,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative899",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "KappaB_189350_omp",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 189350,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "KappaB_189350_k300",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 189350,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative89999",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "KappaB_189350_k1000",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 189350,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative999999",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "KappaB_189350_k10",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 189350,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative99",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "KappaT_286935_k1000",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 286935,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative999999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaT_286935_k10",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 286935,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative99",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaT_286935_k30",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 286935,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative899",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaT_286935_omp",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 286935,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaT_286935_k300",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 286935,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative89999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaB_286935_omp",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 286935,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "KappaB_286935_k300",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 286935,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative89999",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "KappaB_286935_k1000",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 286935,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative999999",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "KappaB_286935_k10",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 286935,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative99",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "KappaB_286935_k30",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 286935,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative899",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "KappaA_286935_k300",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 286935,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative89999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaA_286935_k1000",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 286935,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative999999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaA_286935_k10",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 286935,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative99",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaA_286935_k30",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 286935,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative899",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaA_286935_omp",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 286935,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaB_583582_k300",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 583582,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative89999",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "KappaB_583582_k1000",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 583582,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative999999",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "KappaB_583582_k10",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 583582,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative99",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "KappaB_583582_k30",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 583582,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative899",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "KappaB_583582_omp",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 583582,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "KappaA_583582_k1000",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 583582,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative999999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaA_583582_k10",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 583582,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative99",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaA_583582_k30",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 583582,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative899",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaA_583582_omp",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 583582,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaA_583582_k300",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 583582,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative89999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaT_583582_k10",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 583582,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative99",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaT_583582_k30",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 583582,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative899",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaT_583582_omp",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 583582,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaT_583582_k300",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 583582,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative89999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaT_583582_k1000",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 583582,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative999999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaA_261413_k10",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 261413,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative99",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaA_261413_k30",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 261413,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative899",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaA_261413_omp",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 261413,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaA_261413_k300",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 261413,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative89999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaA_261413_k1000",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "seed": 261413,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative999999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaT_261413_k30",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 261413,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative899",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaT_261413_omp",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 261413,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaT_261413_k300",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 261413,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative89999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaT_261413_k1000",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 261413,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative999999",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaT_261413_k10",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 250,
+    "seed": 261413,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative99",
+    "tau": 1e-20
+   }
+  },
+  {
+   "id": "KappaB_261413_k1000",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 261413,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative999999",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "KappaB_261413_k10",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 261413,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative99",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "KappaB_261413_k30",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 261413,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative899",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "KappaB_261413_omp",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 261413,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-21
+   }
+  },
+  {
+   "id": "KappaB_261413_k300",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "seed": 261413,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative89999",
+    "tau": 1e-21
+   }
+  }
+ ]
+}

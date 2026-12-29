@@ -1,0 +1,654 @@
+{
+ "study": "plane_pair",
+ "device": "cuda",
+ "seconds": 10000,
+ "until": 1797471800,
+ "per_case": 620,
+ "max_fail": 3,
+ "raw": true,
+ "aim": "Two-dimensional Allen-Cahn. Same LHS and scale r=.2 for both arms and both widths, same kappa=100. Equality of grid, initial model and fitted initial field verified across methods.",
+ "blocks": [
+  [
+   "Qt250",
+   {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 250
+   },
+   {
+    "fixed": [
+     "fixed",
+     {
+      "r": 0.2
+     }
+    ],
+    "omp": [
+     "omp",
+     {
+      "gap": 50,
+      "sigma": 0.08,
+      "r": 0.2,
+      "keep": 1,
+      "K": 250,
+      "backend": "relative9999",
+      "tau": 1e-16
+     }
+    ]
+   }
+  ],
+  [
+   "Qt500",
+   {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 500
+   },
+   {
+    "fixed": [
+     "fixed",
+     {
+      "r": 0.2
+     }
+    ],
+    "omp": [
+     "omp",
+     {
+      "gap": 50,
+      "sigma": 0.08,
+      "r": 0.2,
+      "keep": 1,
+      "K": 500,
+      "backend": "relative9999",
+      "tau": 1e-16
+     }
+    ]
+   }
+  ]
+ ],
+ "seeds": [
+  258683,
+  572734,
+  712972,
+  561562,
+  185588,
+  127026,
+  439433,
+  975353,
+  440298,
+  388623
+ ],
+ "source": {
+  "sdtm_omp.py": "b196fd86be58b1dd0ad4661650d9855db6a282129317a3e69935766d1bc9b3fc",
+  "sdtm_run.py": "374107ff1f99bf66a19b6333e75994fab6dde0c682b7e72674add615fd3b272b",
+  "sdtm_check.py": "414c23ac5891face947fe6c9c08a7d02d7cb6c6eef557206882fe50944080edd",
+  "sdtm2_run.py": "568ddd34d792ab446b3beaa01b79e1b2f12aaef767e2b42e6c58184580303e54",
+  "sdtm2_omp.py": "de2f46eb19c49116c8ef4cd1e8f429e62ba914e66f007a50b5a1cc543860a968",
+  "select_cols.py": "822f2e27693ff95e07f932c11a8c2e9f9a6da58ca57244641feafd71a80e5773",
+  "features.py": "41a770281707f7f71b40474e2e6ea8eddf40aab93999ce00b4f633d8e14ceffd",
+  "reference.py": "2a1182664167b5276d1794ae3eef66a26a383c39007c89c70ef945e06f898ba9",
+  "ac2_truth.py": "afa08a737a54219ae80b1c9b93dbc6ae289d6e58a7738a4944b0f7ce5f419997",
+  "residual_omp.py": "b9ffbc27cc9fce84b8ef9a9895f20bce1425e68646b3ec74284c492da557c9d8"
+ },
+ "cases": [
+  {
+   "id": "Qt250_258683_fixed",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 250,
+    "seed": 258683,
+    "arm": "fixed",
+    "r": 0.2
+   }
+  },
+  {
+   "id": "Qt250_258683_omp",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 250,
+    "seed": 258683,
+    "arm": "omp",
+    "gap": 50,
+    "sigma": 0.08,
+    "r": 0.2,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-16
+   }
+  },
+  {
+   "id": "Qt500_258683_omp",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 500,
+    "seed": 258683,
+    "arm": "omp",
+    "gap": 50,
+    "sigma": 0.08,
+    "r": 0.2,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-16
+   }
+  },
+  {
+   "id": "Qt500_258683_fixed",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 500,
+    "seed": 258683,
+    "arm": "fixed",
+    "r": 0.2
+   }
+  },
+  {
+   "id": "Qt500_572734_fixed",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 500,
+    "seed": 572734,
+    "arm": "fixed",
+    "r": 0.2
+   }
+  },
+  {
+   "id": "Qt500_572734_omp",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 500,
+    "seed": 572734,
+    "arm": "omp",
+    "gap": 50,
+    "sigma": 0.08,
+    "r": 0.2,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-16
+   }
+  },
+  {
+   "id": "Qt250_572734_omp",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 250,
+    "seed": 572734,
+    "arm": "omp",
+    "gap": 50,
+    "sigma": 0.08,
+    "r": 0.2,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-16
+   }
+  },
+  {
+   "id": "Qt250_572734_fixed",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 250,
+    "seed": 572734,
+    "arm": "fixed",
+    "r": 0.2
+   }
+  },
+  {
+   "id": "Qt250_712972_omp",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 250,
+    "seed": 712972,
+    "arm": "omp",
+    "gap": 50,
+    "sigma": 0.08,
+    "r": 0.2,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-16
+   }
+  },
+  {
+   "id": "Qt250_712972_fixed",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 250,
+    "seed": 712972,
+    "arm": "fixed",
+    "r": 0.2
+   }
+  },
+  {
+   "id": "Qt500_712972_fixed",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 500,
+    "seed": 712972,
+    "arm": "fixed",
+    "r": 0.2
+   }
+  },
+  {
+   "id": "Qt500_712972_omp",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 500,
+    "seed": 712972,
+    "arm": "omp",
+    "gap": 50,
+    "sigma": 0.08,
+    "r": 0.2,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-16
+   }
+  },
+  {
+   "id": "Qt500_561562_omp",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 500,
+    "seed": 561562,
+    "arm": "omp",
+    "gap": 50,
+    "sigma": 0.08,
+    "r": 0.2,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-16
+   }
+  },
+  {
+   "id": "Qt500_561562_fixed",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 500,
+    "seed": 561562,
+    "arm": "fixed",
+    "r": 0.2
+   }
+  },
+  {
+   "id": "Qt250_561562_fixed",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 250,
+    "seed": 561562,
+    "arm": "fixed",
+    "r": 0.2
+   }
+  },
+  {
+   "id": "Qt250_561562_omp",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 250,
+    "seed": 561562,
+    "arm": "omp",
+    "gap": 50,
+    "sigma": 0.08,
+    "r": 0.2,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-16
+   }
+  },
+  {
+   "id": "Qt250_185588_fixed",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 250,
+    "seed": 185588,
+    "arm": "fixed",
+    "r": 0.2
+   }
+  },
+  {
+   "id": "Qt250_185588_omp",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 250,
+    "seed": 185588,
+    "arm": "omp",
+    "gap": 50,
+    "sigma": 0.08,
+    "r": 0.2,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-16
+   }
+  },
+  {
+   "id": "Qt500_185588_omp",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 500,
+    "seed": 185588,
+    "arm": "omp",
+    "gap": 50,
+    "sigma": 0.08,
+    "r": 0.2,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-16
+   }
+  },
+  {
+   "id": "Qt500_185588_fixed",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 500,
+    "seed": 185588,
+    "arm": "fixed",
+    "r": 0.2
+   }
+  },
+  {
+   "id": "Qt500_127026_fixed",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 500,
+    "seed": 127026,
+    "arm": "fixed",
+    "r": 0.2
+   }
+  },
+  {
+   "id": "Qt500_127026_omp",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 500,
+    "seed": 127026,
+    "arm": "omp",
+    "gap": 50,
+    "sigma": 0.08,
+    "r": 0.2,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-16
+   }
+  },
+  {
+   "id": "Qt250_127026_omp",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 250,
+    "seed": 127026,
+    "arm": "omp",
+    "gap": 50,
+    "sigma": 0.08,
+    "r": 0.2,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-16
+   }
+  },
+  {
+   "id": "Qt250_127026_fixed",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 250,
+    "seed": 127026,
+    "arm": "fixed",
+    "r": 0.2
+   }
+  },
+  {
+   "id": "Qt250_439433_omp",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 250,
+    "seed": 439433,
+    "arm": "omp",
+    "gap": 50,
+    "sigma": 0.08,
+    "r": 0.2,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-16
+   }
+  },
+  {
+   "id": "Qt250_439433_fixed",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 250,
+    "seed": 439433,
+    "arm": "fixed",
+    "r": 0.2
+   }
+  },
+  {
+   "id": "Qt500_439433_fixed",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 500,
+    "seed": 439433,
+    "arm": "fixed",
+    "r": 0.2
+   }
+  },
+  {
+   "id": "Qt500_439433_omp",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 500,
+    "seed": 439433,
+    "arm": "omp",
+    "gap": 50,
+    "sigma": 0.08,
+    "r": 0.2,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-16
+   }
+  },
+  {
+   "id": "Qt500_975353_omp",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 500,
+    "seed": 975353,
+    "arm": "omp",
+    "gap": 50,
+    "sigma": 0.08,
+    "r": 0.2,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-16
+   }
+  },
+  {
+   "id": "Qt500_975353_fixed",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 500,
+    "seed": 975353,
+    "arm": "fixed",
+    "r": 0.2
+   }
+  },
+  {
+   "id": "Qt250_975353_fixed",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 250,
+    "seed": 975353,
+    "arm": "fixed",
+    "r": 0.2
+   }
+  },
+  {
+   "id": "Qt250_975353_omp",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 250,
+    "seed": 975353,
+    "arm": "omp",
+    "gap": 50,
+    "sigma": 0.08,
+    "r": 0.2,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-16
+   }
+  },
+  {
+   "id": "Qt250_440298_fixed",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 250,
+    "seed": 440298,
+    "arm": "fixed",
+    "r": 0.2
+   }
+  },
+  {
+   "id": "Qt250_440298_omp",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 250,
+    "seed": 440298,
+    "arm": "omp",
+    "gap": 50,
+    "sigma": 0.08,
+    "r": 0.2,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-16
+   }
+  },
+  {
+   "id": "Qt500_440298_omp",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 500,
+    "seed": 440298,
+    "arm": "omp",
+    "gap": 50,
+    "sigma": 0.08,
+    "r": 0.2,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-16
+   }
+  },
+  {
+   "id": "Qt500_440298_fixed",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 500,
+    "seed": 440298,
+    "arm": "fixed",
+    "r": 0.2
+   }
+  },
+  {
+   "id": "Qt500_388623_fixed",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 500,
+    "seed": 388623,
+    "arm": "fixed",
+    "r": 0.2
+   }
+  },
+  {
+   "id": "Qt500_388623_omp",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 500,
+    "seed": 388623,
+    "arm": "omp",
+    "gap": 50,
+    "sigma": 0.08,
+    "r": 0.2,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-16
+   }
+  },
+  {
+   "id": "Qt250_388623_omp",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 250,
+    "seed": 388623,
+    "arm": "omp",
+    "gap": 50,
+    "sigma": 0.08,
+    "r": 0.2,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-16
+   }
+  },
+  {
+   "id": "Qt250_388623_fixed",
+   "config": {
+    "problem": "ac2",
+    "net": "tanh",
+    "width": 250,
+    "seed": 388623,
+    "arm": "fixed",
+    "r": 0.2
+   }
+  }
+ ]
+}

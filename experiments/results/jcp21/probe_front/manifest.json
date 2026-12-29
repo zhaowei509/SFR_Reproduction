@@ -1,0 +1,57 @@
+{
+ "source": {
+  "cross/sdtm_run.py": "374107ff1f99bf66a19b6333e75994fab6dde0c682b7e72674add615fd3b272b",
+  "cross/sdtm_omp.py": "b196fd86be58b1dd0ad4661650d9855db6a282129317a3e69935766d1bc9b3fc",
+  "cross/residual_omp.py": "b9ffbc27cc9fce84b8ef9a9895f20bce1425e68646b3ec74284c492da557c9d8",
+  "cross/sdtm_check.py": "414c23ac5891face947fe6c9c08a7d02d7cb6c6eef557206882fe50944080edd",
+  "cross/reference.py": "2a1182664167b5276d1794ae3eef66a26a383c39007c89c70ef945e06f898ba9",
+  "cross/extra_run.py": "96653c10f932efa8b85f6f956432ce98e8a7ae7b48adff5207eaefbf96cda0c3",
+  "cross/extra_truth.py": "e9c3eccb935bc7637885ba62a75ce2a03f0e6f982a7453cf136a32bbbe82e62d",
+  "cross/jcp21/sigma.py": "51297a5bf72a0e9af85ddb40002277def17ba562be48a1f03cf594157b72bde7",
+  "cross/jcp21/sigma_plan.csv": "cc4516ade0406a827bdd7afab9596e268046336d596d7b15107837a0aa8deee4",
+  "cross/jcp21/study.py": "2d8ba46b06b6377bfe55e110ebe5cbba30edea048415864910e713047eeaaeb3"
+ },
+ "plan": [
+  {
+   "id": "front_365110_ref",
+   "eq": "front",
+   "seed": 365110,
+   "factor": 1.0,
+   "sigma": 0.08
+  }
+ ],
+ "tests": {
+  "original": {
+   "hj_tanh": {
+    "bdf": 2.7755575615628914e-16,
+    "grad": 9.14576192420706e-11,
+    "rk": 2.2259358053067398e-12
+   },
+   "front_tanh": {
+    "bdf": 8.881784197001252e-16,
+    "grad": 4.765915239105858e-13,
+    "rk": 2.062467967136987e-14
+   }
+  },
+  "truth": {
+   "front_resid": 2.4091839634365897e-14,
+   "derivative": 8.526512829121202e-14
+  },
+  "bdf": 1.2212453270876722e-15,
+  "solver": "18afadce4cd44f09bd7777063f7a0676905ca09dab24a5fcb93c4ca6ea2b7905",
+  "cuda": "NVIDIA GeForce RTX 4060 Ti"
+ },
+ "started": 1797744300.0662413,
+ "status": "complete",
+ "runs": [
+  {
+   "status": "completed",
+   "est": 0.00014077037834655528,
+   "seconds": 20.435594099923037,
+   "updates": 97,
+   "id": "front_365110_ref",
+   "sha": "6d27af587c02503b2b4f73552dc09e7dbf376b3b2325808f2c1b72aefdfae4e1"
+  }
+ ],
+ "finished": 1797744320.6627839
+}

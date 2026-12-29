@@ -1,0 +1,263 @@
+{
+ "study": "scaled_step",
+ "device": "cuda",
+ "seconds": 10000,
+ "until": 1797471800,
+ "per_case": 620,
+ "max_fail": 3,
+ "raw": true,
+ "aim": "Post-hoc refinement diagnostic using exactly the same two seeds as the time step comparison. Keep sqrt(tau)/dt fixed as N increases above its nominal value. Keep the penalty, minimum time interval, perturbation and kappa unchanged. No replacement of original comparisons.",
+ "blocks": [
+  [
+   "ScaledBt500N20000",
+   {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "steps": 20000
+   },
+   {
+    "omp": [
+     "omp",
+     {
+      "gap": 40,
+      "sigma": 0.06,
+      "r": 1,
+      "keep": 1,
+      "K": 500,
+      "backend": "relative9999",
+      "tau": 2.5e-22
+     }
+    ]
+   }
+  ],
+  [
+   "ScaledAt500N2000",
+   {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 500,
+    "steps": 2000
+   },
+   {
+    "omp": [
+     "omp",
+     {
+      "gap": 20,
+      "sigma": 0.12,
+      "r": 1,
+      "keep": 1,
+      "K": 500,
+      "backend": "relative9999",
+      "tau": 2.5e-21
+     }
+    ]
+   }
+  ],
+  [
+   "ScaledAt500N4000",
+   {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 500,
+    "steps": 4000
+   },
+   {
+    "omp": [
+     "omp",
+     {
+      "gap": 40,
+      "sigma": 0.12,
+      "r": 1,
+      "keep": 1,
+      "K": 500,
+      "backend": "relative9999",
+      "tau": 6.25e-22
+     }
+    ]
+   }
+  ],
+  [
+   "ScaledTt500N16000",
+   {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "steps": 16000
+   },
+   {
+    "omp": [
+     "omp",
+     {
+      "gap": 80,
+      "sigma": 0.08,
+      "r": 1,
+      "keep": 1,
+      "K": 500,
+      "backend": "relative9999",
+      "tau": 2.5e-21
+     }
+    ]
+   }
+  ]
+ ],
+ "seeds": [
+  208486,
+  913817
+ ],
+ "source": {
+  "sdtm_omp.py": "b196fd86be58b1dd0ad4661650d9855db6a282129317a3e69935766d1bc9b3fc",
+  "sdtm_run.py": "374107ff1f99bf66a19b6333e75994fab6dde0c682b7e72674add615fd3b272b",
+  "sdtm_check.py": "414c23ac5891face947fe6c9c08a7d02d7cb6c6eef557206882fe50944080edd",
+  "select_cols.py": "822f2e27693ff95e07f932c11a8c2e9f9a6da58ca57244641feafd71a80e5773",
+  "features.py": "41a770281707f7f71b40474e2e6ea8eddf40aab93999ce00b4f633d8e14ceffd",
+  "reference.py": "2a1182664167b5276d1794ae3eef66a26a383c39007c89c70ef945e06f898ba9",
+  "residual_omp.py": "b9ffbc27cc9fce84b8ef9a9895f20bce1425e68646b3ec74284c492da557c9d8"
+ },
+ "cases": [
+  {
+   "id": "ScaledBt500N20000_208486_omp",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "steps": 20000,
+    "seed": 208486,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 2.5e-22
+   }
+  },
+  {
+   "id": "ScaledAt500N2000_208486_omp",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 500,
+    "steps": 2000,
+    "seed": 208486,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 2.5e-21
+   }
+  },
+  {
+   "id": "ScaledAt500N4000_208486_omp",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 500,
+    "steps": 4000,
+    "seed": 208486,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 6.25e-22
+   }
+  },
+  {
+   "id": "ScaledTt500N16000_208486_omp",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "steps": 16000,
+    "seed": 208486,
+    "arm": "omp",
+    "gap": 80,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 2.5e-21
+   }
+  },
+  {
+   "id": "ScaledTt500N16000_913817_omp",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "steps": 16000,
+    "seed": 913817,
+    "arm": "omp",
+    "gap": 80,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 2.5e-21
+   }
+  },
+  {
+   "id": "ScaledAt500N4000_913817_omp",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 500,
+    "steps": 4000,
+    "seed": 913817,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 6.25e-22
+   }
+  },
+  {
+   "id": "ScaledAt500N2000_913817_omp",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 500,
+    "steps": 2000,
+    "seed": 913817,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 2.5e-21
+   }
+  },
+  {
+   "id": "ScaledBt500N20000_913817_omp",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "steps": 20000,
+    "seed": 913817,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 2.5e-22
+   }
+  }
+ ]
+}

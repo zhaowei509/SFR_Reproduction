@@ -1,0 +1,165 @@
+{
+ "source": {
+  "cross/sdtm_run.py": "374107ff1f99bf66a19b6333e75994fab6dde0c682b7e72674add615fd3b272b",
+  "cross/sdtm_omp.py": "b196fd86be58b1dd0ad4661650d9855db6a282129317a3e69935766d1bc9b3fc",
+  "cross/residual_omp.py": "b9ffbc27cc9fce84b8ef9a9895f20bce1425e68646b3ec74284c492da557c9d8",
+  "cross/reference.py": "2a1182664167b5276d1794ae3eef66a26a383c39007c89c70ef945e06f898ba9",
+  "cross/extra_run.py": "96653c10f932efa8b85f6f956432ce98e8a7ae7b48adff5207eaefbf96cda0c3",
+  "cross/extra_truth.py": "e9c3eccb935bc7637885ba62a75ce2a03f0e6f982a7453cf136a32bbbe82e62d",
+  "cross/rev20/accept20.py": "28a02edbb7da2886867c1bf42b9d644364e38594e91ffb9de70f1099db468d04",
+  "cross/rev20/study.py": "2d8ba46b06b6377bfe55e110ebe5cbba30edea048415864910e713047eeaaeb3"
+ },
+ "plan": [
+  {
+   "id": "front_910081_sfr",
+   "seed": 910081,
+   "problem": "front",
+   "rule": "sfr"
+  },
+  {
+   "id": "front_910081_gate",
+   "seed": 910081,
+   "problem": "front",
+   "rule": "gate"
+  },
+  {
+   "id": "front_910099_gate",
+   "seed": 910099,
+   "problem": "front",
+   "rule": "gate"
+  },
+  {
+   "id": "front_910099_sfr",
+   "seed": 910099,
+   "problem": "front",
+   "rule": "sfr"
+  },
+  {
+   "id": "front_910109_sfr",
+   "seed": 910109,
+   "problem": "front",
+   "rule": "sfr"
+  },
+  {
+   "id": "front_910109_gate",
+   "seed": 910109,
+   "problem": "front",
+   "rule": "gate"
+  },
+  {
+   "id": "front_910121_gate",
+   "seed": 910121,
+   "problem": "front",
+   "rule": "gate"
+  },
+  {
+   "id": "front_910121_sfr",
+   "seed": 910121,
+   "problem": "front",
+   "rule": "sfr"
+  },
+  {
+   "id": "front_910141_sfr",
+   "seed": 910141,
+   "problem": "front",
+   "rule": "sfr"
+  },
+  {
+   "id": "front_910141_gate",
+   "seed": 910141,
+   "problem": "front",
+   "rule": "gate"
+  }
+ ],
+ "tests": {
+  "smoke": "RK4/BDF4-2 targets, values, loss, test fields and derivatives identical for accept-all versus native and reject-all versus Fixed",
+  "solver": "18afadce4cd44f09bd7777063f7a0676905ca09dab24a5fcb93c4ca6ea2b7905",
+  "solution": "22a00c652787b1847f1385e26d3c5f623bfc59fb1a579a7b7f6cf7df62d465f3",
+  "derivative": "549329223c67810ee646a44bf8b7e56cd3a3deabf594a15ed1655ffd6f689922"
+ },
+ "started": 1797702275.587011,
+ "status": "complete",
+ "runs": [
+  {
+   "status": "completed",
+   "est": 1.733079527377231e-06,
+   "seconds": 21.339388699969277,
+   "updates": 93,
+   "id": "front_910081_sfr",
+   "sha": "fe8369118ad4575edd98afd6b9ce62e36b09194c419dc4f3836aafd667422ba1"
+  },
+  {
+   "status": "completed",
+   "est": 0.0010377854307350742,
+   "seconds": 21.261405700002797,
+   "updates": 93,
+   "id": "front_910081_gate",
+   "sha": "684621d403142639b5da414768d16d93e53f40d52e219ff2ffde3bc6ca0433d3"
+  },
+  {
+   "status": "completed",
+   "est": 0.00025806689437079725,
+   "seconds": 20.705764999962412,
+   "updates": 87,
+   "id": "front_910099_gate",
+   "sha": "d1840812a42c6fd1235c9547f3578683a98422fa0c77c50d480979cb5aed31c8"
+  },
+  {
+   "status": "completed",
+   "est": 2.114281661226988e-06,
+   "seconds": 20.540535800042562,
+   "updates": 86,
+   "id": "front_910099_sfr",
+   "sha": "f0628fd004bb139a86e2e306aa23b8df760060b13f7fc6943612fc18cc913015"
+  },
+  {
+   "status": "completed",
+   "est": 1.9020705489640615e-05,
+   "seconds": 20.588005600031465,
+   "updates": 95,
+   "id": "front_910109_sfr",
+   "sha": "03b9abea6db46440dd9e01b5d0a3bf595f91fbadf2af3b6365c4e9279b34e2bf"
+  },
+  {
+   "status": "completed",
+   "est": 0.0011989694195967248,
+   "seconds": 21.06880920007825,
+   "updates": 95,
+   "id": "front_910109_gate",
+   "sha": "fcb67f9a01cd04652b114e78374614a11978d4d55592cbb72f04953ffdac91b4"
+  },
+  {
+   "status": "completed",
+   "est": 0.0011619548445068238,
+   "seconds": 20.979507700074464,
+   "updates": 92,
+   "id": "front_910121_gate",
+   "sha": "bf4c76cd1bbf64bf6aced0e992eef23944f0664b3aeedb515327cd40d77b8489"
+  },
+  {
+   "status": "completed",
+   "est": 2.348214787020552e-06,
+   "seconds": 21.298036199994385,
+   "updates": 92,
+   "id": "front_910121_sfr",
+   "sha": "4a7913c976040ede40dfa86340af75eb498348030c9bb917c663dfcca2bb7bf2"
+  },
+  {
+   "status": "completed",
+   "est": 1.0785410870197527e-05,
+   "seconds": 21.353074399987236,
+   "updates": 90,
+   "id": "front_910141_sfr",
+   "sha": "62aa2ce37c621ed2b5dce83b626a652265f30a3f970639849c6f9f66923bda8f"
+  },
+  {
+   "status": "completed",
+   "est": 0.0006408825845259812,
+   "seconds": 21.147927599959075,
+   "updates": 91,
+   "id": "front_910141_gate",
+   "sha": "02d2efcac33f04adf3ab79b19023db768438dd82a2cd65a8b2ff8fb9f76c8274"
+  }
+ ],
+ "finished": 1797702489.5760949
+}

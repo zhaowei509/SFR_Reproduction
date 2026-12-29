@@ -1,0 +1,478 @@
+{
+  "revision": "469ac8f61eac433e65ea7c8d47307fd096637680",
+  "upstream": {
+    "scripts/config/config_bur1d.yaml": "565d7f8a10a2c7ccff6f0e94c4741bdd70e8bfaa07f7b24d51bc72bc948a3f56",
+    "scripts/config/config_default.yaml": "ceaa07dfe7181c90f12a95aa87dac455bba17d041aef0e9c31358cfa5ba1590c",
+    "scripts/env.py": "0f488932ad5b87b1151ac0d3484bee130ed46583053c35323ab95ada5f7b9db9",
+    "scripts/run_default.py": "d090fb97cd546e072f8b641c990649a28acea551d1a8d879cb2fa6b4df516dc3",
+    "src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/core/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "src/core/pinn/__init__.py": "a51a8ccea39e747ef1141ccba40d868260c783bd4909194befd97f2ad19c3418",
+    "src/core/pinn/configure.py": "073ee87e7621310d67472a55a173fc8dc0a227fc58f477d16ea46a0bddf5c2f5",
+    "src/core/pinn/pde/example.py": "8f74a2108eac136aaf0ab8a909323ebb32c9b83a937b5017d059393eba9fa974",
+    "src/core/pinn/pde/loss.py": "eb6381516134261d799859e60d5fb4cab987d101bd092fba0e5abc63db0ebbd2",
+    "src/core/pinn/pde/pde.py": "8f613c4062e574e4b14d9cd0f15309820f241858f5a8d9a7d31bb47c14856716",
+    "src/core/pinn/trainset.py": "21eee237e0a4a3b4924d2210a75bd528370d199e3805e3358a6f009877b236d3",
+    "src/core/sdtm/configure.py": "de7eed5233e59160c03ccbde2d23636202142399b22a704ac7a59f9e0007da83",
+    "src/core/sdtm/pde/example.py": "00047ae96f384508dc752b6573fd8b5661363a060721a7937a73927142397221",
+    "src/core/sdtm/pde/loss.py": "cb6a5901684331c0ff9ab3d6430565e79e1fbc56a0cc86ad4c61ef99e32e6a33",
+    "src/core/sdtm/pde/pde.py": "55f61cc606d79f6dd1422111d25320d761e915647485b3aea20acfb47f190230",
+    "src/core/sdtm/pde/spatial_dis.py": "6043496faafa490186c3f8b29930e280a834c4ccd3e4f73912d9e9a3e50ade7c",
+    "src/core/sdtm/pde/timestepper.py": "48e197d2e57ef21ca396ab6a8cf30a2501aa530bc78a38a675cba98d9842e487",
+    "src/core/sdtm/temporal_dis.py": "533bca18f2b5077f22eb2e2662779bd151840a0c440c8c4c5a466d998e58248d",
+    "src/core/sdtm/trainset.py": "7366b639dd2e2cfc3da5276ce5b5a1c2020ee38720ea9503b70fbbc0bd1516ec",
+    "src/data/dataset.py": "06810ff2a10b4c73c409d19822c1e4ceb27d8079841e5e76c20643c687c5d30e",
+    "src/data/loaders/interpolation.py": "82abb982b0eb35bcdf4ca4d7881c299ffb5aef03b353c2cb91790d49e4686752",
+    "src/models/__init__.py": "3bcc46506fe3417148f6dfa441036b738d274437558f5c3a5fad5927857e655a",
+    "src/models/layers.py": "dea17182e6036491e2057bf0b62be59a7704f0a5c1593dffd620d5ccd011a843",
+    "src/models/model.py": "76247bdd3381597085865b4293a90f47926ac45e669065e2b47cf7643cc82508",
+    "src/models/pou.py": "e2adaaee1f8fbeca23c456d3bdc61d9c85024885b9ff2744284e8c3b020cff81",
+    "src/tools/__init__.py": "2325853d1bb7271d8849127c5501ab6aff9840013a5546474c434ae14f8f7103",
+    "src/tools/activation.py": "8dbe408d2d45975b49639499fc0689ef7115fc58c78e5b9e1b3277bcce843d7f",
+    "src/tools/callback.py": "dcacb9e4ac7182a0fe3b212afcfd0b162ce56465966c6543c44f50bf336a2f0e",
+    "src/tools/criterion.py": "d28a9c3b6408e5316065cda92d76d550554fe49ed7227a60a0d51a13caa75d7f",
+    "src/tools/grad.py": "9e143af791ec2391cc3e4d94cae3ac2ed6dadc2ad50c8b88dcf21aa21385682e",
+    "src/tools/initialization.py": "c795c34f1ae3ca8199dfb689236f70b73505d03095fbb34ed939f8f109781ed6",
+    "src/tools/jacobi.py": "dbc5a610b030bbcd9a3a2c3970c2c40038ac7932db2d9831d76f358e474a2ea7",
+    "src/tools/optim.py": "e814b9476184de908ef75d1bf9fcdeb7d4a675d9c0d62c93ab079ffa87578f93",
+    "src/utils/__init__.py": "f824b4ff61c3790249328f7db9c5cdace2d21eab4ba15c76b6a98e1742fffd05",
+    "src/utils/log.py": "1aac8324aa586aa87a71bf9755309eb94998f30c061625dd78fcb4b2f3fc1924",
+    "src/utils/utils.py": "602a14a09fd652e4576769e8ccca4065314e73a3df4477f67a66e05f727cb874",
+    "src/utils/visualization.py": "02771a5322f89551cbb5c6f9bed6b36bec86647c771a98a0e01fce6495fdd231"
+  },
+  "additions": {
+    "scripts/check_solver_regressions.py": "7ba34c994c2e8cfb15d01308510bedcb5a1d765f8abdc5f6ba567964bce8ce87",
+    "scripts/exp_cases.py": "7fbd4ea9b966699a53cbd9022da56baa49f60c46e0f30b43b6cb40ac2fe95064",
+    "scripts/parameter_robustness.py": "627db3b76ccff407e13f97d73f5da049a9cf207c574bb88916ec773a06d9f10d",
+    "src/core/sdtm/trainset_optimized.py": "3e6340c1d4c12a35138fbcc3cd529db4389cf5b8027c73bc35185b17d39b5ec9",
+    "src/tools/burgers_reference.py": "a0496307fba062b1dcda8e2aaeb909f88ada3b6fc70a008085b1824b3873f555",
+    "src/tools/feature_evolver.py": "b877a940099b1eaadd19c51d62ade8094458186fab955a67ab7156df19e47217",
+    "src/tools/feature_evolver_improved.py": "b951ac3979700e1ce825c8fe1038510f1ffa0d8745752b8519483430265b4947",
+    "src/tools/feature_evolver_improved_fused.py": "efd1c7124a3861608ce633ed1e3987a85c5a83b3d08e0491a928713f3bbfacb6",
+    "src/tools/jacobi_outlayer_optimized.py": "ada35bd42916f9d7e22854226f97795c7efd005e8076868483d582bd097c3b8d",
+    "src/tools/linear_solve.py": "ff52969bb66f6e1844ccabfaf00fb1fe80488409f4b2b631c43be8c3bb2f5333",
+    "src/tools/omp_qr.py": "fcf07bc8e6df78025228908b11e16127815e69833558d10bfb03bb07965a235e",
+    "src/tools/robustness_evolver.py": "158ded1a2fa6a2f63e0dc648eec2a355e423b9034c77111da0d88839db6aee8b",
+    "src/tools/spatial_features_1d.py": "f3a9971070e128a9b9107d484fd4b0e3caf39e95cbae18c96cef476a5ed8a4f6"
+  },
+  "edits": {
+    "scripts/run_default_optimized.py": {
+      "base": "scripts/run_default.py",
+      "replace": [
+        [
+          1,
+          3,
+          [
+            "import math\n",
+            "from pathlib import Path\n",
+            "\n"
+          ]
+        ],
+        [
+          4,
+          4,
+          [
+            "from src.core.sdtm.trainset_optimized import OptimizedTrainer\n",
+            6,
+            5
+          ]
+        ],
+        [
+          5,
+          8,
+          [
+            "from src.utils import Config\n"
+          ]
+        ],
+        [
+          9,
+          10,
+          [
+            "SCRIPT_DIR = Path(__file__).resolve().parent\n",
+            "CONFIG_DIR = SCRIPT_DIR / \"config\"\n"
+          ]
+        ],
+        [
+          11,
+          12,
+          [
+            "config = Config(str(CONFIG_DIR / \"config_default.yaml\"))\n"
+          ]
+        ],
+        [
+          13,
+          14,
+          [
+            "\n",
+            "def _refresh_callback_savepaths(callbacks):\n",
+            56,
+            "        return\n",
+            "    if isinstance(callbacks, CallbackList):\n",
+            "        for callback in callbacks.callbacks:\n",
+            "            callback.mkdir()\n",
+            "        return\n",
+            "    if isinstance(callbacks, Callback):\n",
+            "        callbacks.mkdir()\n",
+            "\n",
+            "\n",
+            "def get_trainer(config, Trainer=OptimizedTrainer, callbacks=None):\n",
+            "    duration = config.pde.domain[-1] - config.pde.domain[-2]\n",
+            "    if config.stepper.get(\"startup\", {}).get(\"method\") == \"cole_hopf\":\n",
+            "        if config.pde.type != \"bur1d\" or config.pde.domain[-2] != 0:\n",
+            "            raise ValueError(\"cole_hopf startup requires bur1d with initial time zero\")\n",
+            "    eval_intervals = duration / (config.stepper.dt * config.eval.evalgap)\n",
+            "    if not math.isclose(eval_intervals, round(eval_intervals), rel_tol=0, abs_tol=1e-8):\n",
+            "        raise ValueError(\"T must be divisible by dt*evalgap for the uniform test-time grid\")\n",
+            "    set_savedir(config.common.savedir, suffix=config.pde.type + \"_\" + config.model.type)\n"
+          ]
+        ],
+        [
+          25,
+          26,
+          [
+            "        stepper_config=config.stepper,\n"
+          ]
+        ],
+        [
+          31,
+          35,
+          [
+            "        layers=config.model.layers,\n",
+            "        act=config.model.act,\n",
+            42,
+            "        **config.model.aux_kw,\n"
+          ]
+        ],
+        [
+          48,
+          50,
+          [
+            "        # SFR scores predictions separately. Build coordinates without SDTM test labels.\n",
+            "        u_fn=lambda x: x[..., :0],\n",
+            "        mesh_sample=[\n",
+            "            config.data.mesh_test\n",
+            "        ] * (len(config.pde.domain) // 2 - 1)\n",
+            "        + [\n",
+            "            round(eval_intervals) + 1\n",
+            "        ],\n"
+          ]
+        ],
+        [
+          58,
+          64,
+          [
+            "            [\n",
+            "                LossCallback(),\n",
+            "                EarlyStoppingCallback(savemodel=config.eval.savemodel),\n",
+            "                SDTM1DEvalCallback(\n",
+            "                    ffteval=config.eval.fft,\n",
+            "                    makegif=config.eval.makegif,\n",
+            "                    plot=config.eval.plot,\n",
+            "                    record_label=config.eval.record_label,\n",
+            "                ),\n",
+            "                DistCallback(makegif=config.eval.makegif),\n",
+            "            ]\n"
+          ]
+        ],
+        [
+          65,
+          65,
+          [
+            "    else:\n",
+            "        _refresh_callback_savepaths(callbacks)\n"
+          ]
+        ],
+        [
+          69,
+          82,
+          [
+            "        model=model,\n",
+            "        traindata=traindata,\n",
+            "        testdata=testdata,\n",
+            "        optim=optim,\n",
+            "        epoches=config.optim.epoches,\n",
+            "        pde=pde,\n",
+            "        T=config.pde.domain[-1] - config.pde.domain[-2],\n",
+            43,
+            "        evalgap=config.eval.evalgap,\n",
+            "        callback=callbacks,\n",
+            "        adapt_kw=config.optim.adapt_kw,\n",
+            "        init_kw=config.init,\n",
+            "        weight=config.optim.weight,\n",
+            "        solver_kw=config.optim.get(\"linear_solver\", {\"cache\": True}),\n",
+            "        startup_kw=config.stepper.get(\"startup\", {\"method\": \"reference\"}),\n",
+            "        diagnostics_kw=config.eval.get(\"diagnostics\", {\"refresh\": True}),\n"
+          ]
+        ],
+        [
+          85,
+          86,
+          [
+            "\n",
+            "if __name__ == \"__main__\":\n"
+          ]
+        ],
+        [
+          87,
+          88,
+          [
+            "    trainer.train(method=config.optim.method, log=config.eval.log)\n"
+          ]
+        ]
+      ]
+    },
+    "src/core/sdtm/trainset.py": {
+      "base": "src/core/sdtm/trainset.py",
+      "replace": [
+        [
+          5,
+          5,
+          [
+            "from ...tools.feature_evolver import FeaturePoolEvolver\n",
+            "from ...tools.feature_evolver_improved import ImprovedFeaturePoolEvolver\n"
+          ]
+        ],
+        [
+          9,
+          9,
+          [
+            "from ...tools.linear_solve import LeastSquaresSolver, require_finite, NumericalFailure\n"
+          ]
+        ],
+        [
+          30,
+          30,
+          [
+            "        solver_kw=None,\n",
+            "        startup_kw=None,\n",
+            "        diagnostics_kw=None,\n"
+          ]
+        ],
+        [
+          42,
+          42,
+          [
+            "        self.testerrors_rel_label = []\n",
+            "        self.testerrors_abs_label = []\n"
+          ]
+        ],
+        [
+          57,
+          57,
+          [
+            "        omp_kw = adapt_kw.get(\"omp\", {})\n",
+            "        evolver_mode = str(omp_kw.get(\"version\", omp_kw.get(\"mode\", \"mvp\"))).lower()\n",
+            "        if evolver_mode in {\"improved\", \"v2\", \"enhanced\"}:\n",
+            "            self.feature_evolver = ImprovedFeaturePoolEvolver(omp_kw)\n",
+            52,
+            "            self.feature_evolver = FeaturePoolEvolver(omp_kw)\n",
+            "        self.refresh_history = []\n",
+            "        self._latest_linear_system = None\n",
+            "        self.linear_solver = LeastSquaresSolver(**dict(solver_kw or {}))\n",
+            "        self.startup_kw = dict(startup_kw or {\"method\": \"reference\"})\n",
+            "        self.diagnostics_kw = dict(diagnostics_kw or {})\n",
+            "        self.status = \"not_started\"\n",
+            "        self.completed_steps = -1\n",
+            "        self.failure = None\n",
+            "        # Rollback configuration kept below for quick restore if needed:\n",
+            "        # self.rollback_on_refresh_failure = bool(\n",
+            "        #     omp_kw.get(\"rollback_on_refresh_failure\", True)\n",
+            "        # )\n",
+            "        # self.refresh_acceptance_ratio = float(\n",
+            "        #     omp_kw.get(\"refresh_acceptance_ratio\", 1.0)\n",
+            "        # )\n"
+          ]
+        ],
+        [
+          79,
+          83,
+          [
+            "        self.status = \"running\"\n",
+            "        try:\n",
+            "            if self.T < 0 or self.pde.stepper.dt <= 0:\n",
+            "                raise ValueError(\"require T>=0 and dt>0\")\n",
+            "            steps = self.T / self.pde.stepper.dt\n",
+            "            self.expected_steps = round(steps)\n",
+            "            if not np.isclose(steps, self.expected_steps, rtol=0, atol=1e-8):\n",
+            "                raise ValueError(\"T must be an integer multiple of dt\")\n",
+            "            self.callbacks.on_train_begin()\n",
+            "            self.init_model(**self.init_kw)\n",
+            "            for i in range(self.expected_steps + 1):\n"
+          ]
+        ],
+        [
+          94,
+          94,
+          [
+            "                    self.maybe_refresh_features(log=kwargs.get(\"log\", True))\n"
+          ]
+        ],
+        [
+          97,
+          105,
+          [
+            "                self.completed_steps = i\n",
+            "            self.callbacks.on_train_end()\n",
+            "            self.status = \"completed\"\n",
+            "        except Exception as exc:\n",
+            "            self.status = \"failed\"\n",
+            "            self.failure = {\"step\": self.t, \"type\": type(exc).__name__, \"message\": str(exc)}\n",
+            "            logging.exception(\"training failed at step %s\", self.t)\n",
+            "            raise\n"
+          ]
+        ],
+        [
+          252,
+          252,
+          [
+            "    def _startup_step(self, data, model=None, **kwargs):\n",
+            "        method = self.startup_kw.get(\"method\", \"reference\")\n",
+            "        if method == \"reference\":\n",
+            "            return self.pde.stepper._exact_step(\n",
+            "                data, model, t=self.t * self.pde.stepper.dt)\n",
+            "        if method == \"rk4\":\n",
+            "            # Pointwise neural features permit identical RK4 stages in chunks.\n",
+            "            # Detach each completed chunk so eighth-order spatial AD graphs\n",
+            "            # (diffusion + four RK stages) do not accumulate across the mesh.\n",
+            "            if type(self.loss_fn).__name__ != \"SuperviseLoss\":\n",
+            "                raise ValueError(\"chunked RK4 startup supports value fitting only\")\n",
+            "            size = int(self.startup_kw.get(\"batch_size\", 64))\n",
+            "            if size < 1:\n",
+            "                raise ValueError(\"startup batch_size must be positive\")\n",
+            "            values = []\n",
+            "            for chunk in data.split(size):\n",
+            "                points = chunk.detach().clone().requires_grad_(True)\n",
+            "                value = self.pde.stepper._rk4_step(\n",
+            "                    points, self.model if model is None else model,\n",
+            "                    model_former=self.models[-1], du_fn=self.pde.eq.explicit)\n",
+            "                values.append(value.detach())\n",
+            "                del value\n",
+            "            return torch.cat(values)\n",
+            "        if method == \"cole_hopf\":\n",
+            "            if type(self.pde.eq).__name__ != \"Bur1d\":\n",
+            "                raise ValueError(\"cole_hopf startup only supports periodic Bur1D\")\n",
+            "            from ...tools.burgers_reference import burgers_cole_hopf\n",
+            "            values = burgers_cole_hopf(\n",
+            "                data.detach().cpu().numpy().reshape(-1),\n",
+            "                self.t * self.pde.stepper.dt, nu=float(self.pde.eq.nu),\n",
+            "                nodes=int(self.startup_kw.get(\"nodes\", 256)))\n",
+            "            return torch.as_tensor(values, dtype=data.dtype, device=data.device).reshape(-1, 1)\n",
+            "        raise ValueError(f\"unknown BDF startup method: {method}\")\n",
+            "\n"
+          ]
+        ],
+        [
+          273,
+          280,
+          [
+            "                    self.pde.label = lambda *args, **kw: self._startup_step(*args, **kw)\n"
+          ]
+        ],
+        [
+          299,
+          306,
+          [
+            "                    self.pde.label = lambda *args, **kw: self._startup_step(*args, **kw)\n"
+          ]
+        ],
+        [
+          360,
+          372,
+          [
+            "        theta, A, b = self.linear_solver.solve(\n",
+            "            A, b, weight=float(self.weight),\n",
+            "            allow_cache=model is self.model and loss_fn is None)\n",
+            "        theta = theta.reshape(-1)\n"
+          ]
+        ],
+        [
+          373,
+          377,
+          [
+            "            logging.info(\"lstsq shape=%s residual=%.3e\", tuple(A.shape),\n",
+            "                         torch.linalg.vector_norm(A @ theta - b.reshape(-1)).item())\n"
+          ]
+        ],
+        [
+          378,
+          384,
+          [
+            "        with torch.no_grad():\n",
+            "            for param in model.parameters():\n",
+            "                if param.requires_grad:\n",
+            "                    num = param.numel()\n",
+            "                    param.copy_(theta[index_l:index_l + num].view_as(param))\n",
+            "                    index_l += num\n",
+            "        if model is self.model and loss_fn is None:\n",
+            "            self._latest_linear_system = {\"A\": A, \"b\": b, \"step\": self.t}\n"
+          ]
+        ],
+        [
+          386,
+          386,
+          [
+            "\n",
+            "    def _refresh_probe(self):\n",
+            "        # A fixed test grid (it may share nodes with the training grid).\n",
+            "        if not hasattr(self, \"_diagnostic_points\"):\n",
+            "            coords, _ = self.testdata[:]\n",
+            "            self._diagnostic_points = coords[..., 0, :-1].reshape(\n",
+            "                -1, coords.shape[-1] - 1).detach().clone()\n",
+            "        x = self._diagnostic_points.clone().requires_grad_(True)\n",
+            "        u = self.model(x)\n",
+            "        require_finite(u, \"refresh probe state\")\n",
+            "        f = self.pde.eq.explicit(x, u, u)\n",
+            "        require_finite(f, \"refresh probe operator\")\n",
+            "        return u.detach(), f.detach()\n",
+            "\n",
+            "    def maybe_refresh_features(self, log=True):\n",
+            "        current = self.trainloss[-1] if self.trainloss else self.compute_loss()\n",
+            "        metric = float(current)\n",
+            "        if not np.isfinite(metric):\n",
+            "            raise NumericalFailure(\"non-finite refresh trigger loss\")\n",
+            "        if not self.feature_evolver.should_refresh(self.t, current_loss=metric):\n",
+            "            return None\n",
+            "        cached = self._latest_linear_system\n",
+            "        if cached is not None and cached[\"step\"] == self.t:\n",
+            "            A, b = cached[\"A\"], cached[\"b\"]\n",
+            52,
+            "            A, b, _ = self._lstsq(return_lin_sys=True, log=log)\n",
+            "        probe = self.diagnostics_kw.get(\"refresh\", True)\n",
+            "        before = self._refresh_probe() if probe else None\n",
+            "        # Numerical failures abort the run and are reported as failures. Finite\n",
+            "        # changes are only observed; no untested acceptance rule is introduced.\n",
+            "        report = self.feature_evolver.refresh(\n",
+            "            self.model, A, b, current_loss=metric, step=self.t)\n",
+            "        self._lstsq(log=log)\n",
+            "        post = self.compute_loss()\n",
+            "        require_finite(post, \"post-refresh loss\")\n",
+            "        post = float(post)\n",
+            "        report.update(step=self.t, trigger_index=len(self.refresh_history) + 1,\n",
+            "                      trigger_count=len(self.refresh_history) + 1,\n",
+            "                      trigger_metric=metric, pre_refresh_loss=metric,\n",
+            "                      post_refresh_loss=post, loss_delta=post - metric,\n",
+            "                      loss_ratio=post / metric if metric else None,\n",
+            "                      rollback_applied=False, refresh_accepted=True)\n",
+            "        if before is not None:\n",
+            "            after = self._refresh_probe()\n",
+            "            delta_u = torch.linalg.vector_norm(after[0] - before[0]).item()\n",
+            "            delta_f_dt = self.pde.stepper.dt * torch.linalg.vector_norm(\n",
+            "                after[1] - before[1]).item()\n",
+            "            count = before[0].numel()\n",
+            "            report.update(delta_u_l2=delta_u, dt_delta_f_l2=delta_f_dt,\n",
+            "                          delta_u_rms=delta_u / sqrt(count),\n",
+            "                          dt_delta_f_rms=delta_f_dt / sqrt(count),\n",
+            "                          diagnostic_points=int(before[0].shape[0]),\n",
+            "                          diagnostic_norm=\"unweighted discrete Euclidean\",\n",
+            "                          diagnostic_grid=\"fixed test grid including endpoints\")\n",
+            "        self.refresh_history.append(report)\n",
+            "        logging.info(\"refresh step=%s loss=%.3e -> %.3e delta_u=%s dt_delta_F=%s\",\n",
+            "                     self.t, metric, post, report.get(\"delta_u_l2\"),\n",
+            "                     report.get(\"dt_delta_f_l2\"))\n",
+            "        return report\n"
+          ]
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "commit": "02a82bbbd6d66cf61f46928090cc154d1c6d1fe6",
+  "files": {
+    "AC_2D/CA-Resample/Logs/ca-resample-300k-f2-lr2-s1/ca-resample-f2-s1--rel_l2.txt": {
+      "size": 7800,
+      "sha256": "6cce94dbf836530a219ea949e93b9d12a03e26eec8bf98d9d77aefa627785121"
+    },
+    "AC_2D/CA-Resample/Models/ca-resample-300k-f2-lr2-s1/ca-resample-f2-s1-_300k.pth": {
+      "size": 381371,
+      "sha256": "8c1f73ee060f72c1aff661071e654b3c9ca8e6c28ae2b053bc5cc9b8a13a4254"
+    },
+    "AC_2D/CA-Resample/ac_2d-ca-300k-resample-f2-lr2-s1.ipynb": {
+      "size": 6210418,
+      "sha256": "1e2f0cba075f4aa429f9b55957eaeb2d1f1a63fc0b4443ed9982f709e9931f1e"
+    },
+    "AC_2D/ac_2d.txt": {
+      "size": 32791433,
+      "sha256": "d96f48c382295d9c1a23fb5d4769d4083fa8e0dc3f6e4735481bee501b797aa8"
+    },
+    "AC_3D/CA-Resample/Logs/ca-resample-300k-f1-s1/ca-f1-s1--rel_l2.txt": {
+      "size": 7800,
+      "sha256": "4bc9517f6ec4b3eed606af94fe6a161112be2ec6e38ceb0c7173463890e4539e"
+    },
+    "AC_3D/CA-Resample/Models/ca-resample-300k-f1-s1/ca-f1-s1-_300k.pth": {
+      "size": 386833,
+      "sha256": "7f2c8255ddeb7416252cf4cb1759f7b1c791c6340c5869bd17f61954f634e1d0"
+    },
+    "AC_3D/CA-Resample/ac_3d-ca-resample-300k-f1-s1.ipynb": {
+      "size": 5258079,
+      "sha256": "296bd8d3debc66237b7852e7e17c22e145a95b0e48bda0132b2b81b54f6986ce"
+    }
+  },
+  "logs": {
+    "2": {
+      "notebook": "AC_2D/CA-Resample/ac_2d-ca-300k-resample-f2-lr2-s1.ipynb",
+      "line": "iteration:300000/300000\tloss_r:2.705e-07\tloss_i:3.827e-10\ttime: 45992.76"
+    },
+    "3": {
+      "notebook": "AC_3D/CA-Resample/ac_3d-ca-resample-300k-f1-s1.ipynb",
+      "line": "iteration:300000/300000\tloss_r:1.661e-06\tloss_i:8.311e-10\ttime: 119073.90"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+ "python": "3.10.15",
+ "platform": "Windows",
+ "machine": "AMD64",
+ "packages": {
+  "torch": "2.4.1+cu121",
+  "numpy": "2.1.2",
+  "scipy": "1.15.2",
+  "h5py": "3.16.0",
+  "omegaconf": "2.3.0",
+  "matplotlib": "3.10.1",
+  "pillow": "11.0.0",
+  "pyDOE": "0.3.8",
+  "pyDOE2": null,
+  "pytz": "2025.2",
+  "scikit-learn": "1.7.2",
+  "sympy": "1.13.1",
+  "imageio": null,
+  "pyyaml": "6.0.3",
+  "tensorboard": null,
+  "pandas": "2.3.3",
+  "tqdm": "4.67.1"
+ }
+}

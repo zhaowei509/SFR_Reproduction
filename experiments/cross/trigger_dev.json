@@ -1,0 +1,430 @@
+{
+ "study": "trigger_dev",
+ "device": "cuda",
+ "seconds": 5600,
+ "until": 1797471800,
+ "per_case": 560,
+ "max_fail": 3,
+ "raw": true,
+ "aim": "Post-hoc development test, seeds excluded from verification. Compare the allowed deletion loss eta * J(full) with eta * N_x * tau for exactly the same other parameters (eta=9999). Never replace main records.",
+ "source": {
+  "sdtm_omp.py": "b196fd86be58b1dd0ad4661650d9855db6a282129317a3e69935766d1bc9b3fc",
+  "sdtm_run.py": "374107ff1f99bf66a19b6333e75994fab6dde0c682b7e72674add615fd3b272b",
+  "sdtm_check.py": "414c23ac5891face947fe6c9c08a7d02d7cb6c6eef557206882fe50944080edd",
+  "select_cols.py": "822f2e27693ff95e07f932c11a8c2e9f9a6da58ca57244641feafd71a80e5773",
+  "features.py": "41a770281707f7f71b40474e2e6ea8eddf40aab93999ce00b4f633d8e14ceffd",
+  "reference.py": "2a1182664167b5276d1794ae3eef66a26a383c39007c89c70ef945e06f898ba9",
+  "residual_omp.py": "b9ffbc27cc9fce84b8ef9a9895f20bce1425e68646b3ec74284c492da557c9d8",
+  "trigger_omp.py": "fbc65ba50f10a99cb1945d48377b873df8b11c558cccec1e72e25824d83eae89"
+ },
+ "cases": [
+  {
+   "id": "Bt500_914201_trigger",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "trigger9999",
+    "tau": 1e-21,
+    "seed": 914201
+   }
+  },
+  {
+   "id": "Bt500_914201_relative",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-21,
+    "seed": 914201
+   }
+  },
+  {
+   "id": "Bm500_914201_relative",
+   "config": {
+    "problem": "burgers",
+    "net": "ms",
+    "width": 500,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-21,
+    "seed": 914201
+   }
+  },
+  {
+   "id": "Bm500_914201_trigger",
+   "config": {
+    "problem": "burgers",
+    "net": "ms",
+    "width": 500,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "trigger9999",
+    "tau": 1e-21,
+    "seed": 914201
+   }
+  },
+  {
+   "id": "At250_914201_trigger",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "trigger9999",
+    "tau": 1e-20,
+    "seed": 914201
+   }
+  },
+  {
+   "id": "At250_914201_relative",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20,
+    "seed": 914201
+   }
+  },
+  {
+   "id": "Ag250_914201_relative",
+   "config": {
+    "problem": "ac",
+    "net": "gaussian",
+    "width": 250,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20,
+    "seed": 914201
+   }
+  },
+  {
+   "id": "Ag250_914201_trigger",
+   "config": {
+    "problem": "ac",
+    "net": "gaussian",
+    "width": 250,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "trigger9999",
+    "tau": 1e-20,
+    "seed": 914201
+   }
+  },
+  {
+   "id": "Am250_914201_trigger",
+   "config": {
+    "problem": "ac",
+    "net": "ms",
+    "width": 250,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "trigger9999",
+    "tau": 1e-20,
+    "seed": 914201
+   }
+  },
+  {
+   "id": "Am250_914201_relative",
+   "config": {
+    "problem": "ac",
+    "net": "ms",
+    "width": 250,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20,
+    "seed": 914201
+   }
+  },
+  {
+   "id": "Tt500_914201_relative",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-20,
+    "seed": 914201
+   }
+  },
+  {
+   "id": "Tt500_914201_trigger",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "trigger9999",
+    "tau": 1e-20,
+    "seed": 914201
+   }
+  },
+  {
+   "id": "Bt500_914207_relative",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-21,
+    "seed": 914207
+   }
+  },
+  {
+   "id": "Bt500_914207_trigger",
+   "config": {
+    "problem": "burgers",
+    "net": "tanh",
+    "width": 500,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "trigger9999",
+    "tau": 1e-21,
+    "seed": 914207
+   }
+  },
+  {
+   "id": "Bm500_914207_trigger",
+   "config": {
+    "problem": "burgers",
+    "net": "ms",
+    "width": 500,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "trigger9999",
+    "tau": 1e-21,
+    "seed": 914207
+   }
+  },
+  {
+   "id": "Bm500_914207_relative",
+   "config": {
+    "problem": "burgers",
+    "net": "ms",
+    "width": 500,
+    "arm": "omp",
+    "gap": 20,
+    "sigma": 0.06,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-21,
+    "seed": 914207
+   }
+  },
+  {
+   "id": "At250_914207_relative",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20,
+    "seed": 914207
+   }
+  },
+  {
+   "id": "At250_914207_trigger",
+   "config": {
+    "problem": "ac",
+    "net": "tanh",
+    "width": 250,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "trigger9999",
+    "tau": 1e-20,
+    "seed": 914207
+   }
+  },
+  {
+   "id": "Ag250_914207_trigger",
+   "config": {
+    "problem": "ac",
+    "net": "gaussian",
+    "width": 250,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "trigger9999",
+    "tau": 1e-20,
+    "seed": 914207
+   }
+  },
+  {
+   "id": "Ag250_914207_relative",
+   "config": {
+    "problem": "ac",
+    "net": "gaussian",
+    "width": 250,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20,
+    "seed": 914207
+   }
+  },
+  {
+   "id": "Am250_914207_relative",
+   "config": {
+    "problem": "ac",
+    "net": "ms",
+    "width": 250,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "relative9999",
+    "tau": 1e-20,
+    "seed": 914207
+   }
+  },
+  {
+   "id": "Am250_914207_trigger",
+   "config": {
+    "problem": "ac",
+    "net": "ms",
+    "width": 250,
+    "arm": "omp",
+    "gap": 10,
+    "sigma": 0.12,
+    "r": 1,
+    "keep": 1,
+    "K": 250,
+    "backend": "trigger9999",
+    "tau": 1e-20,
+    "seed": 914207
+   }
+  },
+  {
+   "id": "Tt500_914207_trigger",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "trigger9999",
+    "tau": 1e-20,
+    "seed": 914207
+   }
+  },
+  {
+   "id": "Tt500_914207_relative",
+   "config": {
+    "problem": "transport",
+    "net": "tanh",
+    "width": 500,
+    "arm": "omp",
+    "gap": 40,
+    "sigma": 0.08,
+    "r": 1,
+    "keep": 1,
+    "K": 500,
+    "backend": "relative9999",
+    "tau": 1e-20,
+    "seed": 914207
+   }
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "Bt500_fixed": {
+  "study": "main500",
+  "cases": [
+   "Bt500_987745_fixed",
+   "Bt500_902468_fixed",
+   "Bt500_142378_fixed",
+   "Bt500_138541_fixed",
+   "Bt500_841201_fixed",
+   "Bt500_485701_fixed",
+   "Bt500_610776_fixed",
+   "Bt500_933040_fixed",
+   "Bt500_527806_fixed",
+   "Bt500_678908_fixed"
+  ],
+  "output": [
+   50
+  ]
+ },
+ "Bt500_fft": {
+  "study": "main500",
+  "cases": [
+   "Bt500_987745_fft",
+   "Bt500_902468_fft",
+   "Bt500_142378_fft",
+   "Bt500_138541_fft",
+   "Bt500_841201_fft",
+   "Bt500_485701_fft",
+   "Bt500_610776_fft",
+   "Bt500_933040_fft",
+   "Bt500_527806_fft",
+   "Bt500_678908_fft"
+  ],
+  "output": [
+   50
+  ]
+ },
+ "Bt500_omp": {
+  "study": "main500",
+  "cases": [
+   "Bt500_987745_omp",
+   "Bt500_902468_omp",
+   "Bt500_142378_omp",
+   "Bt500_138541_omp",
+   "Bt500_841201_omp",
+   "Bt500_485701_omp",
+   "Bt500_610776_omp",
+   "Bt500_933040_omp",
+   "Bt500_527806_omp",
+   "Bt500_678908_omp"
+  ],
+  "output": [
+   50
+  ]
+ },
+ "At500_fixed": {
+  "study": "main500",
+  "cases": [
+   "At500_987745_fixed",
+   "At500_902468_fixed",
+   "At500_142378_fixed",
+   "At500_138541_fixed",
+   "At500_841201_fixed",
+   "At500_485701_fixed",
+   "At500_610776_fixed",
+   "At500_933040_fixed",
+   "At500_527806_fixed",
+   "At500_678908_fixed"
+  ],
+  "output": [
+   100
+  ]
+ },
+ "At500_fft": {
+  "study": "main500",
+  "cases": [
+   "At500_987745_fft",
+   "At500_902468_fft",
+   "At500_142378_fft",
+   "At500_138541_fft",
+   "At500_841201_fft",
+   "At500_485701_fft",
+   "At500_610776_fft",
+   "At500_933040_fft",
+   "At500_527806_fft",
+   "At500_678908_fft"
+  ],
+  "output": [
+   100
+  ]
+ },
+ "At500_omp": {
+  "study": "main500",
+  "cases": [
+   "At500_987745_omp",
+   "At500_902468_omp",
+   "At500_142378_omp",
+   "At500_138541_omp",
+   "At500_841201_omp",
+   "At500_485701_omp",
+   "At500_610776_omp",
+   "At500_933040_omp",
+   "At500_527806_omp",
+   "At500_678908_omp"
+  ],
+  "output": [
+   100
+  ]
+ },
+ "Tt500_fixed": {
+  "study": "main500",
+  "cases": [
+   "Tt500_987745_fixed",
+   "Tt500_902468_fixed",
+   "Tt500_142378_fixed",
+   "Tt500_138541_fixed",
+   "Tt500_841201_fixed",
+   "Tt500_485701_fixed",
+   "Tt500_610776_fixed",
+   "Tt500_933040_fixed",
+   "Tt500_527806_fixed",
+   "Tt500_678908_fixed"
+  ],
+  "output": [
+   100
+  ]
+ },
+ "Tt500_fft": {
+  "study": "main500",
+  "cases": [
+   "Tt500_987745_fft",
+   "Tt500_902468_fft",
+   "Tt500_142378_fft",
+   "Tt500_138541_fft",
+   "Tt500_841201_fft",
+   "Tt500_485701_fft",
+   "Tt500_610776_fft",
+   "Tt500_933040_fft",
+   "Tt500_527806_fft",
+   "Tt500_678908_fft"
+  ],
+  "output": [
+   100
+  ]
+ },
+ "Tt500_omp": {
+  "study": "main500",
+  "cases": [
+   "Tt500_987745_omp",
+   "Tt500_902468_omp",
+   "Tt500_142378_omp",
+   "Tt500_138541_omp",
+   "Tt500_841201_omp",
+   "Tt500_485701_omp",
+   "Tt500_610776_omp",
+   "Tt500_933040_omp",
+   "Tt500_527806_omp",
+   "Tt500_678908_omp"
+  ],
+  "output": [
+   100
+  ]
+ }
+}

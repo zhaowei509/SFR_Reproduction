@@ -1,0 +1,6 @@
+# Some input records and solver files have CRLF by design. Preserve original bytes.
+* -text
+*.npy binary
+*.npz binary
+*.h5 binary
+*.z binary

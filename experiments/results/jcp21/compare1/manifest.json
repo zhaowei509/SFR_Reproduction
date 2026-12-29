@@ -1,0 +1,202 @@
+{
+ "source": {
+  "cross/sdtm_run.py": "374107ff1f99bf66a19b6333e75994fab6dde0c682b7e72674add615fd3b272b",
+  "cross/sdtm_omp.py": "b196fd86be58b1dd0ad4661650d9855db6a282129317a3e69935766d1bc9b3fc",
+  "cross/residual_omp.py": "b9ffbc27cc9fce84b8ef9a9895f20bce1425e68646b3ec74284c492da557c9d8",
+  "cross/jcp21/ddad.py": "0e660d9f45e91c527c047ee196a5c47f09aed078191cdea8e32f0b8c6319230f",
+  "cross/reference.py": "2a1182664167b5276d1794ae3eef66a26a383c39007c89c70ef945e06f898ba9",
+  "cross/jcp21/benchmark.py": "8458569bf4ef9ad0f5bd12f97106e3e0a4d490a77c3eb4f7c7ad90aa7d4fbd93",
+  "cross/jcp21/study.py": "2d8ba46b06b6377bfe55e110ebe5cbba30edea048415864910e713047eeaaeb3"
+ },
+ "plan": [
+  {
+   "id": "ddad_541231_1000",
+   "solver": "ddad",
+   "seed": 541231,
+   "N": 1000
+  },
+  {
+   "id": "sfr_541231_10000",
+   "solver": "sfr",
+   "seed": 541231,
+   "N": 10000
+  },
+  {
+   "id": "sfr_541232_10000",
+   "solver": "sfr",
+   "seed": 541232,
+   "N": 10000
+  },
+  {
+   "id": "ddad_541232_1000",
+   "solver": "ddad",
+   "seed": 541232,
+   "N": 1000
+  },
+  {
+   "id": "ddad_541233_1000",
+   "solver": "ddad",
+   "seed": 541233,
+   "N": 1000
+  },
+  {
+   "id": "sfr_541233_10000",
+   "solver": "sfr",
+   "seed": 541233,
+   "N": 10000
+  },
+  {
+   "id": "sfr_541234_10000",
+   "solver": "sfr",
+   "seed": 541234,
+   "N": 10000
+  },
+  {
+   "id": "ddad_541234_1000",
+   "solver": "ddad",
+   "seed": 541234,
+   "N": 1000
+  },
+  {
+   "id": "ddad_541235_1000",
+   "solver": "ddad",
+   "seed": 541235,
+   "N": 1000
+  },
+  {
+   "id": "sfr_541235_10000",
+   "solver": "sfr",
+   "seed": 541235,
+   "N": 10000
+  }
+ ],
+ "tests": {
+  "fd": -0.11551020671851653,
+  "gradient": -0.11551020644884569,
+  "local_errors": [
+   0.00011931192195361288,
+   1.5063408600541822e-05,
+   1.8923466484606526e-06
+  ],
+  "derivatives": "complex step",
+  "qr": "independent SVD",
+  "cole_hopf_max": 1.9012569296705806e-15,
+  "ac_odd_max": 1.5543122344752192e-15,
+  "transport_alt": 3.3306690738754696e-16,
+  "transport_pde": 4.408103815583578e-15,
+  "shear_invariant": 1.1102230246251565e-16,
+  "endpoint": 1.8765790500035805e-16,
+  "solver": "18afadce4cd44f09bd7777063f7a0676905ca09dab24a5fcb93c4ca6ea2b7905",
+  "torch": "2.4.1+cu121",
+  "gpu": "NVIDIA GeForce RTX 4060 Ti",
+  "cpu": "Intel64 Family 6 Model 191 Stepping 2, GenuineIntel",
+  "scipy": "1.15.2",
+  "numpy": "2.1.2",
+  "options": {
+   "m": 700,
+   "n": 1500,
+   "r0": 4.0,
+   "lo": 0.25,
+   "hi": 150.0,
+   "boundary": 100.0,
+   "lr": 0.5,
+   "adam_steps": 15,
+   "ridge": 1e-07,
+   "adam_eps": 1e-08,
+   "tauk": 0.5,
+   "taul": 0.5,
+   "eps": 2e-14,
+   "start": "IMEX Euler",
+   "scheme": "IMEX BDF2 explicit nonlinear extrapolation",
+   "nodes": "uniform interior",
+   "rank": "eps*max(shape)*abs(R11)",
+   "device": "cuda+single-thread CPU"
+  },
+  "sfr": "SFR 5 steps passed"
+ },
+ "started": 1797745787.3953805,
+ "status": "complete",
+ "runs": [
+  {
+   "status": "completed",
+   "est": 1.602984068133794e-05,
+   "seconds": 119.40038820006885,
+   "updates": 135,
+   "id": "ddad_541231_1000",
+   "sha": "efc34dcd532cfedf3560e6255330baa5e444fe0f207cb4ea2bb77e902384a7e9"
+  },
+  {
+   "status": "completed",
+   "est": 3.254614955709291e-09,
+   "seconds": 30.976403899956495,
+   "updates": 59,
+   "id": "sfr_541231_10000",
+   "sha": "118db4cb9166c2dee269100673e0f65c641fd4a866a2830c16f4d492cef26104"
+  },
+  {
+   "status": "completed",
+   "est": 3.2643303105059988e-09,
+   "seconds": 29.985505799995735,
+   "updates": 55,
+   "id": "sfr_541232_10000",
+   "sha": "0f61fdb8ab4da10a14f2daa63285d56c3b105b6fa74b4d9025e881478f4e9172"
+  },
+  {
+   "status": "completed",
+   "est": 1.4199445202225143e-05,
+   "seconds": 122.55252759996802,
+   "updates": 135,
+   "id": "ddad_541232_1000",
+   "sha": "174364e224bea619cc0702db15af17fee6551088c909f75d8c5827677925faa3"
+  },
+  {
+   "status": "completed",
+   "est": 1.66325210640722e-05,
+   "seconds": 116.16208340006415,
+   "updates": 126,
+   "id": "ddad_541233_1000",
+   "sha": "5ffbae042e609b9e23b3854910064e0e82b5e98911e01a410c144f8ca08e4c91"
+  },
+  {
+   "status": "completed",
+   "est": 3.7763217194943534e-09,
+   "seconds": 29.950168499955907,
+   "updates": 52,
+   "id": "sfr_541233_10000",
+   "sha": "8dc03c80d72e1cf40a4e91a9e0d78fe28c35747ca30b6e45ae85d66fe0d86d76"
+  },
+  {
+   "status": "completed",
+   "est": 3.974121948469385e-09,
+   "seconds": 31.944575399975292,
+   "updates": 71,
+   "id": "sfr_541234_10000",
+   "sha": "589454638fc048495f12579a0dfaa5e4e44c4354a4782390d18832950caad56b"
+  },
+  {
+   "status": "completed",
+   "est": 3.2629812280500324e-05,
+   "seconds": 107.81966610008385,
+   "updates": 121,
+   "id": "ddad_541234_1000",
+   "sha": "3ef3d47da3196afeb6d9cd7e09b450262f22430b3c9077339ff4303acba3734f"
+  },
+  {
+   "status": "completed",
+   "est": 3.299354804658771e-05,
+   "seconds": 120.48688109999057,
+   "updates": 133,
+   "id": "ddad_541235_1000",
+   "sha": "7b14b6b4fd9f372be64e2ae121922342af417368085747b3d11ee0723e7cbc23"
+  },
+  {
+   "status": "completed",
+   "est": 3.1856703716339266e-09,
+   "seconds": 32.375951900030486,
+   "updates": 74,
+   "id": "sfr_541235_10000",
+   "sha": "bbc75b88d1c46ece9c3dc2d0953153ea0974c5f4b540e92d68b3011ea187aebb"
+  }
+ ],
+ "finished": 1797746529.5425432
+}
